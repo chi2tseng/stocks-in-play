@@ -1,8 +1,63 @@
 {
   "date": "2026-11-30",
-  "scanTime": "22:06",
-  "scanTimestamp": "2026-11-28T22:06",
+  "scanTime": "21:06",
+  "scanTimestamp": "2026-11-29T21:06",
   "stocks": {
+    "POM": {
+      "symbol": "POM",
+      "name": "Pomdoctor Ltd Cls A",
+      "type": "?",
+      "earningsReaction": false,
+      "catalyst": "",
+      "newsDetail": null,
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=POM"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/POM"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-POM/news/"
+        }
+      ],
+      "publishedAt": null,
+      "publishedTimezone": null,
+      "sources": null,
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 2.85,
+          "chgPct": -8.61,
+          "volume": 862955,
+          "session": "post",
+          "direction": "down",
+          "name": "Pomdoctor Ltd Cls A",
+          "sessionDate": "2026-11-27",
+          "targetDate": "2026-11-30"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "down",
+      "last": 2.85,
+      "chgPct": -8.61,
+      "volume": 862955,
+      "tv": null,
+      "shortFloat": null,
+      "shortRatio": 0.04,
+      "marketCap_M": 26.02,
+      "floatShares_M": null,
+      "perf1M": 73.33,
+      "perf3M": -1.5,
+      "perf6M": -50.1,
+      "perfYTD": -82.37,
+      "perf12M": -98.67,
+      "prevOhlcv": null
+    },
     "RETO": {
       "symbol": "RETO",
       "name": "Reto Eco-Solutions Inc",
@@ -216,9 +271,9 @@
       "perf12M": -73.8,
       "prevOhlcv": null
     },
-    "POM": {
-      "symbol": "POM",
-      "name": "Pomdoctor Ltd Cls A",
+    "GDEV": {
+      "symbol": "GDEV",
+      "name": "Gdev Inc",
       "type": "?",
       "earningsReaction": false,
       "catalyst": "",
@@ -226,15 +281,15 @@
       "newsLinks": [
         {
           "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=POM"
+          "url": "https://finviz.com/quote.ashx?t=GDEV"
         },
         {
           "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/POM"
+          "url": "https://finance.yahoo.com/quote/GDEV"
         },
         {
           "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-POM/news/"
+          "url": "https://www.tradingview.com/symbols/NASDAQ-GDEV/news/"
         }
       ],
       "publishedAt": null,
@@ -244,31 +299,31 @@
       "milanAnalysis": null,
       "sessions": [
         {
-          "last": 2.85,
-          "chgPct": -8.61,
-          "volume": 862955,
+          "last": 7.8,
+          "chgPct": 4.0,
+          "volume": 126489,
           "session": "post",
-          "direction": "down",
-          "name": "Pomdoctor Ltd Cls A",
+          "direction": "up",
+          "name": "Gdev Inc",
           "sessionDate": "2026-11-27",
           "targetDate": "2026-11-30"
         }
       ],
       "primarySession": "post",
-      "primaryDirection": "down",
-      "last": 2.85,
-      "chgPct": -8.61,
-      "volume": 862955,
+      "primaryDirection": "up",
+      "last": 7.8,
+      "chgPct": 4.0,
+      "volume": 126489,
       "tv": null,
-      "shortFloat": null,
-      "shortRatio": 0.04,
-      "marketCap_M": 26.02,
-      "floatShares_M": null,
-      "perf1M": 73.33,
-      "perf3M": -1.5,
-      "perf6M": -50.1,
-      "perfYTD": -82.37,
-      "perf12M": -98.67,
+      "shortFloat": 0.05,
+      "shortRatio": 0.39,
+      "marketCap_M": 136.32,
+      "floatShares_M": 2.09,
+      "perf1M": -25.37,
+      "perf3M": -31,
+      "perf6M": -47.95,
+      "perfYTD": -50,
+      "perf12M": -59.46,
       "prevOhlcv": null
     },
     "AEHL": {
@@ -337,61 +392,6 @@
       "perf6M": -33.91,
       "perfYTD": -92.41,
       "perf12M": -96.13,
-      "prevOhlcv": null
-    },
-    "GDEV": {
-      "symbol": "GDEV",
-      "name": "Gdev Inc",
-      "type": "?",
-      "earningsReaction": false,
-      "catalyst": "",
-      "newsDetail": null,
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=GDEV"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/GDEV"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-GDEV/news/"
-        }
-      ],
-      "publishedAt": null,
-      "publishedTimezone": null,
-      "sources": null,
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 7.8,
-          "chgPct": 4.0,
-          "volume": 126489,
-          "session": "post",
-          "direction": "up",
-          "name": "Gdev Inc",
-          "sessionDate": "2026-11-27",
-          "targetDate": "2026-11-30"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "up",
-      "last": 7.8,
-      "chgPct": 4.0,
-      "volume": 126489,
-      "tv": null,
-      "shortFloat": 0.05,
-      "shortRatio": 0.39,
-      "marketCap_M": 136.32,
-      "floatShares_M": 2.09,
-      "perf1M": -25.37,
-      "perf3M": -31,
-      "perf6M": -47.95,
-      "perfYTD": -50,
-      "perf12M": -59.46,
       "prevOhlcv": null
     }
   },
