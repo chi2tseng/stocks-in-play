@@ -1,118 +1,8 @@
 {
   "date": "2026-11-30",
-  "scanTime": "21:06",
-  "scanTimestamp": "2026-11-29T21:06",
+  "scanTime": "22:06",
+  "scanTimestamp": "2026-11-29T22:06",
   "stocks": {
-    "POM": {
-      "symbol": "POM",
-      "name": "Pomdoctor Ltd Cls A",
-      "type": "?",
-      "earningsReaction": false,
-      "catalyst": "",
-      "newsDetail": null,
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=POM"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/POM"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-POM/news/"
-        }
-      ],
-      "publishedAt": null,
-      "publishedTimezone": null,
-      "sources": null,
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 2.85,
-          "chgPct": -8.61,
-          "volume": 862955,
-          "session": "post",
-          "direction": "down",
-          "name": "Pomdoctor Ltd Cls A",
-          "sessionDate": "2026-11-27",
-          "targetDate": "2026-11-30"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "down",
-      "last": 2.85,
-      "chgPct": -8.61,
-      "volume": 862955,
-      "tv": null,
-      "shortFloat": null,
-      "shortRatio": 0.04,
-      "marketCap_M": 26.02,
-      "floatShares_M": null,
-      "perf1M": 73.33,
-      "perf3M": -1.5,
-      "perf6M": -50.1,
-      "perfYTD": -82.37,
-      "perf12M": -98.67,
-      "prevOhlcv": null
-    },
-    "RETO": {
-      "symbol": "RETO",
-      "name": "Reto Eco-Solutions Inc",
-      "type": "?",
-      "earningsReaction": false,
-      "catalyst": "",
-      "newsDetail": null,
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=RETO"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/RETO"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-RETO/news/"
-        }
-      ],
-      "publishedAt": null,
-      "publishedTimezone": null,
-      "sources": null,
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 5.0,
-          "chgPct": -8.76,
-          "volume": 379914,
-          "session": "post",
-          "direction": "down",
-          "name": "Reto Eco-Solutions Inc",
-          "sessionDate": "2026-11-27",
-          "targetDate": "2026-11-30"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "down",
-      "last": 5.0,
-      "chgPct": -8.76,
-      "volume": 379914,
-      "tv": null,
-      "shortFloat": 1.4,
-      "shortRatio": 0.26,
-      "marketCap_M": 10.5,
-      "floatShares_M": 7.29,
-      "perf1M": -13.38,
-      "perf3M": -97.34,
-      "perf6M": -98.46,
-      "perfYTD": -99.55,
-      "perf12M": -99.7,
-      "prevOhlcv": null
-    },
     "STAK": {
       "symbol": "STAK",
       "name": "Stak Inc",
@@ -166,6 +56,61 @@
       "perf6M": 127.6,
       "perfYTD": 447.76,
       "perf12M": 345.92,
+      "prevOhlcv": null
+    },
+    "GDEV": {
+      "symbol": "GDEV",
+      "name": "Gdev Inc",
+      "type": "?",
+      "earningsReaction": false,
+      "catalyst": "",
+      "newsDetail": null,
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=GDEV"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/GDEV"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-GDEV/news/"
+        }
+      ],
+      "publishedAt": null,
+      "publishedTimezone": null,
+      "sources": null,
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 7.8,
+          "chgPct": 4.0,
+          "volume": 126489,
+          "session": "post",
+          "direction": "up",
+          "name": "Gdev Inc",
+          "sessionDate": "2026-11-27",
+          "targetDate": "2026-11-30"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "up",
+      "last": 7.8,
+      "chgPct": 4.0,
+      "volume": 126489,
+      "tv": null,
+      "shortFloat": 0.05,
+      "shortRatio": 0.39,
+      "marketCap_M": 136.32,
+      "floatShares_M": 2.09,
+      "perf1M": -25.37,
+      "perf3M": -31,
+      "perf6M": -47.95,
+      "perfYTD": -50,
+      "perf12M": -59.46,
       "prevOhlcv": null
     },
     "UFG": {
@@ -271,9 +216,9 @@
       "perf12M": -73.8,
       "prevOhlcv": null
     },
-    "GDEV": {
-      "symbol": "GDEV",
-      "name": "Gdev Inc",
+    "POM": {
+      "symbol": "POM",
+      "name": "Pomdoctor Ltd Cls A",
       "type": "?",
       "earningsReaction": false,
       "catalyst": "",
@@ -281,15 +226,15 @@
       "newsLinks": [
         {
           "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=GDEV"
+          "url": "https://finviz.com/quote.ashx?t=POM"
         },
         {
           "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/GDEV"
+          "url": "https://finance.yahoo.com/quote/POM"
         },
         {
           "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-GDEV/news/"
+          "url": "https://www.tradingview.com/symbols/NASDAQ-POM/news/"
         }
       ],
       "publishedAt": null,
@@ -299,31 +244,31 @@
       "milanAnalysis": null,
       "sessions": [
         {
-          "last": 7.8,
-          "chgPct": 4.0,
-          "volume": 126489,
+          "last": 2.85,
+          "chgPct": -8.61,
+          "volume": 862955,
           "session": "post",
-          "direction": "up",
-          "name": "Gdev Inc",
+          "direction": "down",
+          "name": "Pomdoctor Ltd Cls A",
           "sessionDate": "2026-11-27",
           "targetDate": "2026-11-30"
         }
       ],
       "primarySession": "post",
-      "primaryDirection": "up",
-      "last": 7.8,
-      "chgPct": 4.0,
-      "volume": 126489,
+      "primaryDirection": "down",
+      "last": 2.85,
+      "chgPct": -8.61,
+      "volume": 862955,
       "tv": null,
-      "shortFloat": 0.05,
-      "shortRatio": 0.39,
-      "marketCap_M": 136.32,
-      "floatShares_M": 2.09,
-      "perf1M": -25.37,
-      "perf3M": -31,
-      "perf6M": -47.95,
-      "perfYTD": -50,
-      "perf12M": -59.46,
+      "shortFloat": null,
+      "shortRatio": 0.04,
+      "marketCap_M": 26.02,
+      "floatShares_M": null,
+      "perf1M": 73.33,
+      "perf3M": -1.5,
+      "perf6M": -50.1,
+      "perfYTD": -82.37,
+      "perf12M": -98.67,
       "prevOhlcv": null
     },
     "AEHL": {
@@ -392,6 +337,61 @@
       "perf6M": -33.91,
       "perfYTD": -92.41,
       "perf12M": -96.13,
+      "prevOhlcv": null
+    },
+    "RETO": {
+      "symbol": "RETO",
+      "name": "Reto Eco-Solutions Inc",
+      "type": "?",
+      "earningsReaction": false,
+      "catalyst": "",
+      "newsDetail": null,
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=RETO"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/RETO"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-RETO/news/"
+        }
+      ],
+      "publishedAt": null,
+      "publishedTimezone": null,
+      "sources": null,
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 5.0,
+          "chgPct": -8.76,
+          "volume": 379914,
+          "session": "post",
+          "direction": "down",
+          "name": "Reto Eco-Solutions Inc",
+          "sessionDate": "2026-11-27",
+          "targetDate": "2026-11-30"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "down",
+      "last": 5.0,
+      "chgPct": -8.76,
+      "volume": 379914,
+      "tv": null,
+      "shortFloat": 1.4,
+      "shortRatio": 0.26,
+      "marketCap_M": 10.5,
+      "floatShares_M": 7.29,
+      "perf1M": -13.38,
+      "perf3M": -97.34,
+      "perf6M": -98.46,
+      "perfYTD": -99.55,
+      "perf12M": -99.7,
       "prevOhlcv": null
     }
   },
