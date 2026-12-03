@@ -124,7 +124,7 @@ def fetch_one(sym, fetch_from_iso, fetch_to_iso):
     p2 = min(NOW_TS, _iso_to_ts(fetch_to_iso) + 2 * 86400)
     if p2 <= p1:
         return None
-    url = f'https://query1.finance.yahoo.com/v8/finance/chart/{sym}?period1={p1}&period2={p2}&interval=1d'
+    url = f'https://query1.finance.yahoo.com/v8/finance/chart/{sym.replace('.', '-')}?period1={p1}&period2={p2}&interval=1d'
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
     try:
         with urllib.request.urlopen(req, timeout=15) as r:
