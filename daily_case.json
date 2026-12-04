@@ -1783,7 +1783,42 @@
     "catalyst": "",
     "score": 4.3
    },
-   "written_at": "2026-12-03T08:26-05:00"
+   "written_at": "2026-12-03T08:26-05:00",
+   "actual": {
+    "prev_close": 192.37,
+    "open": 172.44,
+    "high": 183.14,
+    "low": 167.88,
+    "close": 182.88,
+    "volume": 25199600,
+    "gap_pct": -10.36,
+    "day_pct": -4.93,
+    "intra_pct": 6.05,
+    "hi_pct": -4.8,
+    "lo_pct": -12.73
+   },
+   "result": "HIT",
+   "intraday_result": "MISS",
+   "cause": "FY27 財測下修(營收/EPS 指引低於華爾街預估)開盤跳空 -10.4%,但開盤後承接買盤進場、盤中反彈 +6%,收 -4.9%",
+   "lesson": "大型股財測下修跳空 >10% 時,方向對但開盤追空風險高;錯殺反彈 setup(10:30 承接)比開盤放空更符合實際走勢",
+   "analyzed_at": "2026-12-04T08:14-05:00"
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "S",
+   "direction": "up",
+   "thesis": "第三季 EPS 與營收優於預期、首度宣布庫藏股並上調 FY27 營收預測,盤前 +10%;AI 晶片股被 OpenAI 報導拖累時,資金轉往有獲利改善與後量子資安題材的軟體股,財報跳空有基本面撐腰",
+   "premarket": {
+    "symbol": "S",
+    "mcap_M": 10200,
+    "avg_dollar_vol_M": 270.8,
+    "gap": 11.44,
+    "predDay": 11.2,
+    "type": "policy",
+    "catalyst": "NSA 與 OpenAI、Anthropic、Google、微軟、蘋果、Cloudflare 等 12/2 聯合示警 AI 讓現行加密面臨風險、呼籲加速改用後量",
+    "score": 7.8
+   },
+   "written_at": "2026-12-04T08:18-05:00"
   }
  ]
 }

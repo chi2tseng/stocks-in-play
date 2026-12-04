@@ -1,647 +1,547 @@
 {
- "MSTR": {
+ "PATH": {
+  "Type": "guidance",
+  "Catalyst": "第三季營收 4.61 億美元(+12%)、EPS 0.21 美元皆優於預期,但第四季 ARR 指引隱含淨新增 ARR 從 6,000 萬降到 4,700~5,200 萬美元,盤後 −12%",
+  "EarningsReaction": true
+ },
+ "GWRE": {
+  "Type": "guidance",
+  "Catalyst": "第一季營收 3.81 億美元(+15%)、EPS 0.90 美元優於預期,但第二季營收指引 4.03~4.09 億、全年中值 17.08 億皆低於華爾街預估,盤後 −15%",
+  "EarningsReaction": true
+ },
+ "S": {
+  "Type": "earnings",
+  "Catalyst": "第三季營收 3.15 億美元(+22%)、EPS 0.11 美元優於預期,全年營收上修至約 12.09 億,首度宣布 3 億美元庫藏股,盤前 +10%",
+  "EarningsReaction": true
+ },
+ "VEEV": {
+  "Type": "guidance",
+  "Catalyst": "第三季營收 9.53 億美元(+18%)、EPS 2.40 美元優於預期,但第四季 EPS 指引約 2.29 美元低於預期、訂閱成長放緩,盤前 −8.5%",
+  "EarningsReaction": true
+ },
+ "PD": {
+  "Type": "earnings",
+  "Catalyst": "第三季營收 1.26 億美元、EPS 0.42 美元(預估 0.36)優於預期,全年營收上修至 4.955~4.975 億,盤前 +14%",
+  "EarningsReaction": true
+ },
+ "DOCU": {
+  "Type": "earnings",
+  "Catalyst": "第三季營收 8.97 億美元(+9.6%)、EPS 1.25 美元優於預期,全年營收上修至 35.13~35.15 億,盤前 +8%",
+  "EarningsReaction": true
+ },
+ "SWBI": {
+  "Type": "earnings",
+  "Catalyst": "第二財季營收 1.52 億美元(+21.8%)、調整後 EPS 0.15 美元優於預期,全年營收成長指引從 5~7% 上調至約 30%(含 Savage 併購),盤前 +12%",
+  "EarningsReaction": true
+ },
+ "CHPT": {
+  "Type": "earnings",
+  "Catalyst": "第三季營收 1.21 億美元(+14%),調整後 EBITDA 首度轉正 130 萬美元,盤前 +20%",
+  "EarningsReaction": true
+ },
+ "VSXY": {
+  "Type": "earnings",
+  "Catalyst": "第三季營收 16.4 億美元(+11%),上修全年營收展望並收掉 Adore Me,盤前 +4%",
+  "EarningsReaction": true
+ },
+ "ULTA": {
+  "Type": "earnings",
+  "Catalyst": "第三季財報優於預期並上調全年 EPS 指引,盤前 +3%",
+  "EarningsReaction": true
+ },
+ "ARM": {
   "Type": "macro",
-  "Catalyst": "CISA/NSA 聯合科技巨頭呼籲加速改用後量子加密、AI 已找到部分加密弱點,比特幣重挫約 13% 至 5.2 萬美元;持幣大戶首當其衝,盤前約 −18%",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
   "EarningsReaction": false
  },
- "GLXY": {
+ "AXTI": {
   "Type": "macro",
-  "Catalyst": "CISA/NSA 聯合科技巨頭呼籲加速改用後量子加密、AI 已找到部分加密弱點,比特幣重挫約 13% 至 5.2 萬美元;隨加密股重挫",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
   "EarningsReaction": false
  },
- "COIN": {
+ "CBRS": {
   "Type": "macro",
-  "Catalyst": "CISA/NSA 聯合科技巨頭呼籲加速改用後量子加密、AI 已找到部分加密弱點,比特幣重挫約 13% 至 5.2 萬美元;交易所隨幣價重挫",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
   "EarningsReaction": false
  },
- "CRCL": {
-  "Type": "analyst",
-  "Catalyst": "Seaport 今日降評至中立,加上CISA/NSA 聯合科技巨頭呼籲加速改…比特幣重挫 13%",
-  "EarningsReaction": false
- },
- "HOOD": {
+ "COHR": {
   "Type": "macro",
-  "Catalyst": "加密交易占比高,隨比特幣重挫 13% 走低(後量子加密恐慌)",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
   "EarningsReaction": false
  },
- "DFDV": {
+ "AEHR": {
   "Type": "macro",
-  "Catalyst": "持幣型/加密金融股,隨比特幣單日重挫約 13%(後量子加密恐慌)下跌",
-  "EarningsReaction": false
- },
- "SBET": {
-  "Type": "macro",
-  "Catalyst": "持幣型/加密金融股,隨比特幣單日重挫約 13%(後量子加密恐慌)下跌",
-  "EarningsReaction": false
- },
- "USDE": {
-  "Type": "macro",
-  "Catalyst": "持幣型/加密金融股,隨比特幣單日重挫約 13%(後量子加密恐慌)下跌",
-  "EarningsReaction": false
- },
- "PURR": {
-  "Type": "macro",
-  "Catalyst": "持幣型/加密金融股,隨比特幣單日重挫約 13%(後量子加密恐慌)下跌",
-  "EarningsReaction": false
- },
- "XXI": {
-  "Type": "macro",
-  "Catalyst": "持幣型/加密金融股,隨比特幣單日重挫約 13%(後量子加密恐慌)下跌",
-  "EarningsReaction": false
- },
- "FWDI": {
-  "Type": "macro",
-  "Catalyst": "持幣型/加密金融股,隨比特幣單日重挫約 13%(後量子加密恐慌)下跌",
-  "EarningsReaction": false
- },
- "BMNR": {
-  "Type": "macro",
-  "Catalyst": "持幣型/加密金融股,隨比特幣單日重挫約 13%(後量子加密恐慌)下跌",
-  "EarningsReaction": false
- },
- "BNC": {
-  "Type": "macro",
-  "Catalyst": "持幣型/加密金融股,隨比特幣單日重挫約 13%(後量子加密恐慌)下跌",
-  "EarningsReaction": false
- },
- "BLSH": {
-  "Type": "macro",
-  "Catalyst": "持幣型/加密金融股,隨比特幣單日重挫約 13%(後量子加密恐慌)下跌",
-  "EarningsReaction": false
- },
- "BKKT": {
-  "Type": "macro",
-  "Catalyst": "持幣型/加密金融股,隨比特幣單日重挫約 13%(後量子加密恐慌)下跌",
-  "EarningsReaction": false
- },
- "ASST": {
-  "Type": "macro",
-  "Catalyst": "持幣型/加密金融股,隨比特幣單日重挫約 13%(後量子加密恐慌)下跌",
-  "EarningsReaction": false
- },
- "BTDR": {
-  "Type": "macro",
-  "Catalyst": "比特幣礦商,隨比特幣單日重挫約 13% 至 5.2 萬美元下跌",
-  "EarningsReaction": false
- },
- "MARA": {
-  "Type": "macro",
-  "Catalyst": "比特幣礦商,隨比特幣單日重挫約 13% 至 5.2 萬美元下跌",
-  "EarningsReaction": false
- },
- "CLSK": {
-  "Type": "macro",
-  "Catalyst": "比特幣礦商,隨比特幣單日重挫約 13% 至 5.2 萬美元下跌",
-  "EarningsReaction": false
- },
- "ABTC": {
-  "Type": "macro",
-  "Catalyst": "比特幣礦商,隨比特幣單日重挫約 13% 至 5.2 萬美元下跌",
-  "EarningsReaction": false
- },
- "DGXX": {
-  "Type": "macro",
-  "Catalyst": "比特幣礦商,隨比特幣單日重挫約 13% 至 5.2 萬美元下跌",
-  "EarningsReaction": false
- },
- "CIFR": {
-  "Type": "macro",
-  "Catalyst": "比特幣礦商,隨比特幣單日重挫約 13% 至 5.2 萬美元下跌",
-  "EarningsReaction": false
- },
- "HUT": {
-  "Type": "macro",
-  "Catalyst": "比特幣礦商,隨比特幣單日重挫約 13% 至 5.2 萬美元下跌",
-  "EarningsReaction": false
- },
- "RIOT": {
-  "Type": "macro",
-  "Catalyst": "比特幣礦商,隨比特幣單日重挫約 13% 至 5.2 萬美元下跌",
-  "EarningsReaction": false
- },
- "IREN": {
-  "Type": "macro",
-  "Catalyst": "比特幣礦商,隨比特幣單日重挫約 13% 至 5.2 萬美元下跌",
-  "EarningsReaction": false
- },
- "WULF": {
-  "Type": "macro",
-  "Catalyst": "比特幣礦商,隨比特幣單日重挫約 13% 至 5.2 萬美元下跌",
-  "EarningsReaction": false
- },
- "SDOT": {
-  "Type": "momentum",
-  "Catalyst": "查無個股新聞;盤前隨小型股與加密族群走弱",
-  "EarningsReaction": false
- },
- "SECZ": {
-  "Type": "macro",
-  "Catalyst": "查無個股新聞;疑隨加密股重挫走弱",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
   "EarningsReaction": false
  },
  "LAES": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "CRDO": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "ALAB": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "SMTC": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "GDS": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "OUST": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "TER": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "AAOI": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "APLD": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "MTSI": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "NVTS": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "MRVL": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "SKHY": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "BE": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "ENTG": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "UMC": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "FCEL": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "INTC": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "NOK": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "KLAC": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "LRCX": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "WDC": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "AMKR": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "NRG": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "AMAT": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "ICHR": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "VSH": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "POET": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "GLW": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "VRT": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "P": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "SMR": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "SNDK": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "FRMI": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "SMCI": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "DELL": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "ON": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "SHAZ": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "NUAI": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "BW": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,個股無當日新聞、跟著族群下跌",
+  "EarningsReaction": false
+ },
+ "LITE": {
+  "Type": "macro",
+  "Catalyst": "WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫;Marvell 全股票收購案仍在進行",
+  "EarningsReaction": false
+ },
+ "CRWV": {
   "Type": "news",
-  "Catalyst": "CISA/NSA 12/2 晚呼籲各機構加速遷移後量子加密(PQC),量子與資安族群全面上漲;自家推出 QS7001 後量子評估套件,盤前 +45%",
+  "Catalyst": "雲端算力業者(neocloud)營收高度仰賴 OpenAI;WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫",
   "EarningsReaction": false
  },
- "ARQQ": {
-  "Type": "policy",
-  "Catalyst": "CISA/NSA 12/2 晚呼籲各機構加速遷移後量子加密(PQC),量子與資安族群全面上漲;後量子加密純題材股,盤前 +42%",
-  "EarningsReaction": false
- },
- "WQEY": {
-  "Type": "policy",
-  "Catalyst": "SEALSQ 母公司,跟漲後量子加密題材(CISA/NSA 遷移呼籲)",
-  "EarningsReaction": false
- },
- "QBTS": {
-  "Type": "policy",
-  "Catalyst": "CISA/NSA 12/2 晚呼籲各機構加速遷移後量子加密(PQC),量子與資安族群全面上漲",
-  "EarningsReaction": false
- },
- "RGTI": {
-  "Type": "policy",
-  "Catalyst": "CISA/NSA 12/2 晚呼籲各機構加速遷移後量子加密(PQC),量子與資安族群全面上漲",
-  "EarningsReaction": false
- },
- "QUBT": {
-  "Type": "policy",
-  "Catalyst": "CISA/NSA 12/2 晚呼籲各機構加速遷移後量子加密(PQC),量子與資安族群全面上漲",
-  "EarningsReaction": false
- },
- "IONQ": {
-  "Type": "contract",
-  "Catalyst": "CISA/NSA 12/2 晚呼籲各機構加速遷移後量子加密(PQC),量子與資安族群全面上漲;另與印度 C-DAC 簽合作備忘錄",
-  "EarningsReaction": false
- },
- "QXL": {
+ "NBIS": {
   "Type": "news",
-  "Catalyst": "發布新聞稿呼應美國政府抗量子政策,展示以 IBM/IonQ 技術的加密成果",
+  "Catalyst": "雲端算力業者(neocloud)營收高度仰賴 OpenAI;WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫",
   "EarningsReaction": false
  },
- "BKYI": {
-  "Type": "policy",
-  "Catalyst": "疑跟漲後量子/資安題材;無個股新聞,12/1 已送 S-1/A 待增發",
-  "EarningsReaction": false
- },
- "SOUN": {
-  "Type": "momentum",
-  "Catalyst": "查無個股新聞;隨那斯達克期貨走弱",
-  "EarningsReaction": false
- },
- "CCTG": {
-  "Type": "momentum",
-  "Catalyst": "盤前大漲逾 80%,查無新聞稿或 6-K(MT Newswires 列盤前漲幅榜但原因不明)",
-  "EarningsReaction": false
- },
- "LICN": {
-  "Type": "momentum",
-  "Catalyst": "查無利多;昨晚 6-K 僅為以股抵償執行長 23 萬美元債務",
-  "EarningsReaction": false
- },
- "ISPC": {
+ "IREN": {
   "Type": "news",
-  "Catalyst": "連發新聞稿推出 AI 代理(疾病排序、3D 突變定位)",
-  "EarningsReaction": false
- },
- "LBGJ": {
-  "Type": "momentum",
-  "Catalyst": "查無利多;昨晚 6-K 為每單位 0.40 美元私募結案(稀釋)",
-  "EarningsReaction": false
- },
- "JEM": {
-  "Type": "momentum",
-  "Catalyst": "前一日 +127% 後回吐;今晨僅有供應鏈基金非約束性 MOU",
-  "EarningsReaction": false
- },
- "EZGO": {
-  "Type": "offering",
-  "Catalyst": "12/2 宣布 82.5 萬美元私募結案(稀釋)",
-  "EarningsReaction": false
- },
- "INLF": {
-  "Type": "momentum",
-  "Catalyst": "查無個股新聞;11/27 剛完成 1 拆 16 併股",
-  "EarningsReaction": false
- },
- "BIAF": {
-  "Type": "momentum",
-  "Catalyst": "查無今日新聞(12/1 加拿大專利獲准、S-1 已生效)",
-  "EarningsReaction": false
- },
- "NVDA": {
-  "Type": "news",
-  "Catalyst": "執行長黃仁勳今日出席參議院銀行委員會作證,晶片轉運中國與出口管制收緊疑慮拖累半導體",
-  "EarningsReaction": false
- },
- "META": {
-  "Type": "news",
-  "Catalyst": "傳將以約 5 年期租用約 375MW 的 Google TPU 算力;隨大盤走低",
-  "EarningsReaction": false
- },
- "GOOGL": {
-  "Type": "news",
-  "Catalyst": "傳 Meta 將租用 Google TPU 算力,另宣布在喬治亞州投資 170 億美元建資料中心",
-  "EarningsReaction": false
- },
- "TSLA": {
-  "Type": "news",
-  "Catalyst": "傳取消自研 AI4.5 自駕晶片(記憶體頻寬問題)",
+  "Catalyst": "雲端算力業者(neocloud)營收高度仰賴 OpenAI;WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫",
   "EarningsReaction": false
  },
  "ORCL": {
   "Type": "news",
-  "Catalyst": "紐約法官准許其 180 億美元發債案的集體訴訟繼續進行",
+  "Catalyst": "OpenAI 是甲骨文雲端合約大客戶;WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,盤前 −6%",
   "EarningsReaction": false
  },
- "COST": {
+ "NVDA": {
   "Type": "news",
-  "Catalyst": "11 月同店銷售 +9.7%,第一財季營收 +12.7%",
+  "Catalyst": "OpenAI 10GW 合作夥伴,WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫;黃仁勳 12/3 參院作證遭兩黨質詢出口管制,川普稱「很容易改變主意」,盤前 −4.5%",
   "EarningsReaction": false
  },
- "NVO": {
-  "Type": "FDA",
-  "Catalyst": "FDA 核准 25 毫克口服 Ozempic,預計 2027 年 1 月在美上市",
-  "EarningsReaction": false
- },
- "CTAS": {
+ "AMD": {
   "Type": "news",
-  "Catalyst": "FTC、多州與加拿大競爭局提告阻止其 55 億美元收購 UniFirst",
+  "Catalyst": "與 OpenAI 有 6GW GPU 供貨合約;WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,盤前 −5%",
   "EarningsReaction": false
  },
- "WMB": {
-  "Type": "contract",
-  "Catalyst": "Argo 專案:為超大型雲端客戶興建 2.5GW 燃氣發電",
-  "EarningsReaction": false
- },
- "CNM": {
-  "Type": "M&A",
-  "Catalyst": "12/3 盤前宣布以 20.5 億美元現金收購 Harrington Process Solutions,可服務市場擴大 50%",
-  "EarningsReaction": false
- },
- "RY": {
-  "Type": "earnings",
-  "Catalyst": "第四財季獲利與營收成長、調升季配息;隨銀行股走弱",
-  "EarningsReaction": true
- },
- "TD": {
-  "Type": "earnings",
-  "Catalyst": "第四季調整後 EPS 2.44 加幣略低於預估 2.48;隨銀行股走弱",
-  "EarningsReaction": true
- },
- "KR": {
-  "Type": "earnings",
-  "Catalyst": "第三財季調整後 EPS 1.23 美元優於預期、全年 EPS 財測上調至 5.20–5.35 美元,但同店銷售僅 +0.1%,財務長稱全年同店與營業利益落在財測低端",
-  "EarningsReaction": true
- },
- "BF.B": {
-  "Type": "earnings",
-  "Catalyst": "今晨公布財報(細節待確認);隨大盤走弱",
-  "EarningsReaction": true
- },
- "CSCO": {
-  "Type": "policy",
-  "Catalyst": "盤前 +5% 逆勢上漲,隨後量子加密示警帶動的資安族群走高;查無 Cisco 當日自身消息(12/2 加州裁員約 182 人屬小事)",
-  "EarningsReaction": false
- },
- "TLYS": {
-  "Type": "earnings",
-  "Catalyst": "第三季 EPS 0.10 美元略優於預期、營收 1.519 億美元小幅不及;第四季營收與 EPS 財測明顯低於華爾街預估",
-  "EarningsReaction": true
- },
- "BLBD": {
-  "Type": "earnings",
-  "Catalyst": "第四財季調整後 EPS 1.48 美元符合、營收 6.03 億美元優於預期,但稱 FY27 為「投資年」(約 8,000 萬美元支出),獲利展望令人失望",
-  "EarningsReaction": true
- },
- "AEO": {
-  "Type": "earnings",
-  "Catalyst": "第三季營收 14.3 億美元不及預期,調整後 EPS 0.53 美元略優;AE 品牌同店 −1%、Aerie +18%",
-  "EarningsReaction": true
- },
- "FIVE": {
-  "Type": "earnings",
-  "Catalyst": "第三季 EPS 1.55 美元大幅優於預期 1.18 美元、營收 13.0 億美元優於預期,同店 +15.9%,上調全年 EPS 財測至 10.57–10.81 美元",
-  "EarningsReaction": true
- },
- "DG": {
-  "Type": "earnings",
-  "Catalyst": "第三季 EPS 1.49 美元優於預期、營收 111.3 億美元與預期持平略低,同店 +3.1%;全年 EPS 財測上調至 7.90–8.00 美元",
-  "EarningsReaction": true
- },
- "HRL": {
-  "Type": "earnings",
-  "Catalyst": "第四季調整後 EPS 0.34 美元不及預期 0.38、營收 31.0 億美元年減 2.6%;FY27 EPS 財測 1.32–1.42 美元遠低於預估約 1.53",
-  "EarningsReaction": true
- },
- "CSIQ": {
-  "Type": "earnings",
-  "Catalyst": "第三季每股虧損 4.92 美元(含 2.63 億美元減損)遠差於預期;第四季營收財測 17–19 億美元低於預估",
-  "EarningsReaction": true
- },
- "SGHC": {
+ "AVGO": {
   "Type": "news",
-  "Catalyst": "年度常規股利調高至每股 0.60 美元",
+  "Catalyst": "與 OpenAI 合作 10GW 客製加速器;WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,富邦證券目標價從 600 降至 450 美元,盤前 −4.5%",
   "EarningsReaction": false
  },
- "DJT": {
+ "MSFT": {
+  "Type": "news",
+  "Catalyst": "OpenAI 最大股東與雲端夥伴;WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,盤前 −2.4%",
+  "EarningsReaction": false
+ },
+ "MU": {
+  "Type": "news",
+  "Catalyst": "記憶體為 AI 資料中心核心供應鏈;WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,盤前 −4%",
+  "EarningsReaction": false
+ },
+ "TSM": {
+  "Type": "news",
+  "Catalyst": "AI 晶片代工龍頭;WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,盤前 −3.7%",
+  "EarningsReaction": false
+ },
+ "BTDR": {
   "Type": "macro",
-  "Catalyst": "持有比特幣,隨比特幣重挫約 13% 下跌",
+  "Catalyst": "比特幣礦商兼 AI 算力業者;WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,BTC 在後量子加密疑慮下續弱至約 5.1 萬美元",
   "EarningsReaction": false
  },
- "SOFI": {
+ "WULF": {
   "Type": "macro",
-  "Catalyst": "無個股新聞;隨加密與金融科技族群走弱",
+  "Catalyst": "比特幣礦商兼 AI 算力業者;WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,BTC 在後量子加密疑慮下續弱至約 5.1 萬美元",
   "EarningsReaction": false
  },
- "XYZ": {
+ "CIFR": {
   "Type": "macro",
-  "Catalyst": "無個股新聞;比特幣重挫拖累 Block 與金融科技族群",
+  "Catalyst": "比特幣礦商兼 AI 算力業者;WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,BTC 在後量子加密疑慮下續弱至約 5.1 萬美元",
   "EarningsReaction": false
  },
- "BB": {
-  "Type": "policy",
-  "Catalyst": "NSA 發布抗量子加密採購建議,BlackBerry 安全通訊產品被視為受惠股",
+ "HUT": {
+  "Type": "macro",
+  "Catalyst": "比特幣礦商兼 AI 算力業者;WSJ 12/3 深夜報導 OpenAI 11 月年化營收約 500 億美元、兩個月持平、比內部目標低約 20%,AI 晶片與資料中心族群盤前全面重挫,BTC 在後量子加密疑慮下續弱至約 5.1 萬美元",
   "EarningsReaction": false
  },
- "AESI": {
-  "Type": "momentum",
-  "Catalyst": "前一日因 Zacks 調升評級加軋空大漲,今日無新消息",
+ "IONQ": {
+  "Type": "macro",
+  "Catalyst": "量子股前兩天因後量子加密示警大漲,今天隨 AI/風險資產賣壓回吐,個股無當日新聞",
   "EarningsReaction": false
  },
- "URGN": {
+ "RGTI": {
+  "Type": "macro",
+  "Catalyst": "量子股前兩天因後量子加密示警大漲,今天隨 AI/風險資產賣壓回吐,個股無當日新聞",
+  "EarningsReaction": false
+ },
+ "QUBT": {
+  "Type": "macro",
+  "Catalyst": "量子股前兩天因後量子加密示警大漲,今天隨 AI/風險資產賣壓回吐,個股無當日新聞",
+  "EarningsReaction": false
+ },
+ "INFQ": {
+  "Type": "macro",
+  "Catalyst": "量子股前兩天因後量子加密示警大漲,今天隨 AI/風險資產賣壓回吐,個股無當日新聞",
+  "EarningsReaction": false
+ },
+ "ARQQ": {
+  "Type": "macro",
+  "Catalyst": "量子股前兩天因後量子加密示警大漲,今天隨 AI/風險資產賣壓回吐,個股無當日新聞",
+  "EarningsReaction": false
+ },
+ "QNT": {
+  "Type": "macro",
+  "Catalyst": "量子股前兩天因後量子加密示警大漲,今天隨 AI/風險資產賣壓回吐,個股無當日新聞",
+  "EarningsReaction": false
+ },
+ "QXL": {
   "Type": "news",
-  "Catalyst": "無今日新消息;延續 12/1 公布的 UGN-103 三期數據(12 個月緩解持續率 85.6%)",
-  "EarningsReaction": false
- },
- "BLMN": {
-  "Type": "momentum",
-  "Catalyst": "查無個股新聞",
-  "EarningsReaction": false
- },
- "PCAR": {
-  "Type": "momentum",
-  "Catalyst": "查無個股新聞",
-  "EarningsReaction": false
- },
- "BG": {
-  "Type": "momentum",
-  "Catalyst": "查無個股新聞",
-  "EarningsReaction": false
- },
- "TLRY": {
-  "Type": "momentum",
-  "Catalyst": "查無個股新聞",
-  "EarningsReaction": false
- },
- "RXRX": {
-  "Type": "momentum",
-  "Catalyst": "查無個股新聞",
-  "EarningsReaction": false
- },
- "ADTN": {
-  "Type": "momentum",
-  "Catalyst": "查無個股新聞",
-  "EarningsReaction": false
- },
- "OMH": {
-  "Type": "momentum",
-  "Catalyst": "查無個股新聞",
+  "Catalyst": "12/3 宣布加密技術突破並申請專利,但隨量子族群回吐下跌",
   "EarningsReaction": false
  },
  "USAS": {
   "Type": "macro",
-  "Catalyst": "比特幣重挫與 AI 資安疑慮引發避險買盤,金價 +2.1% 至 3,758 美元、銀價 +2.9% 至 46 美元(兩週高)",
-  "EarningsReaction": false
- },
- "AG": {
-  "Type": "macro",
-  "Catalyst": "比特幣重挫與 AI 資安疑慮引發避險買盤,金價 +2.1% 至 3,758 美元、銀價 +2.9% 至 46 美元(兩週高)",
+  "Catalyst": "白銀盤前約 −5%、黃金 −2.3%,貴金屬礦業股跟跌,個股無當日新聞",
   "EarningsReaction": false
  },
  "EXK": {
   "Type": "macro",
-  "Catalyst": "比特幣重挫與 AI 資安疑慮引發避險買盤,金價 +2.1% 至 3,758 美元、銀價 +2.9% 至 46 美元(兩週高)",
+  "Catalyst": "白銀盤前約 −5%、黃金 −2.3%,貴金屬礦業股跟跌,個股無當日新聞",
   "EarningsReaction": false
  },
- "EGO": {
+ "VZLA": {
   "Type": "macro",
-  "Catalyst": "比特幣重挫與 AI 資安疑慮引發避險買盤,金價 +2.1% 至 3,758 美元、銀價 +2.9% 至 46 美元(兩週高)",
+  "Catalyst": "白銀盤前約 −5%、黃金 −2.3%,貴金屬礦業股跟跌,個股無當日新聞",
   "EarningsReaction": false
  },
- "HL": {
-  "Type": "macro",
-  "Catalyst": "比特幣重挫與 AI 資安疑慮引發避險買盤,金價 +2.1% 至 3,758 美元、銀價 +2.9% 至 46 美元(兩週高)",
+ "F": {
+  "Type": "analyst",
+  "Catalyst": "Morgan Stanley 升評至「優於大盤」,盤前 +1%",
   "EarningsReaction": false
  },
- "ASM": {
-  "Type": "macro",
-  "Catalyst": "比特幣重挫與 AI 資安疑慮引發避險買盤,金價 +2.1% 至 3,758 美元、銀價 +2.9% 至 46 美元(兩週高)",
+ "ALVO": {
+  "Type": "FDA",
+  "Catalyst": "FDA 核准 Eylea 生物相似藥 AVT06(JYELEI,可互換),合作夥伴 Teva,盤前 +16%",
   "EarningsReaction": false
  },
- "GFI": {
-  "Type": "macro",
-  "Catalyst": "比特幣重挫與 AI 資安疑慮引發避險買盤,金價 +2.1% 至 3,758 美元、銀價 +2.9% 至 46 美元(兩週高);另 12/2 加碼收購 Northern Star 提案",
+ "CGON": {
+  "Type": "FDA",
+  "Catalyst": "12/2 發表三期 PIVOT-006 完整數據(復發風險降 68%),延續漲勢 +4%",
   "EarningsReaction": false
  },
- "VSXY": {
-  "Type": "earnings",
-  "Catalyst": "Victoria's Secret 第三季調整後損益兩平、上調全年財測,但宣布結束 Adore Me 品牌,盤前 −20%",
-  "EarningsReaction": true
- },
- "SLSN": {
+ "VBIO": {
   "Type": "news",
-  "Catalyst": "12/2 盤後宣布重新符合 Nasdaq 最低股價規定",
+  "Catalyst": "宣布退出 CDMO 業務、關閉並擬出售 Velocity Bioworks,轉型純生物製劑公司,年化營運費用約減半",
+  "EarningsReaction": false
+ },
+ "BCTX": {
+  "Type": "offering",
+  "Catalyst": "以每股 2.00 美元增發 320 萬股、募資 640 萬美元,盤後 −36%",
+  "EarningsReaction": false
+ },
+ "RETO": {
+  "Type": "split",
+  "Catalyst": "宣布 1 比 8 反向分割(今年多次),盤前 −27%~−49%",
+  "EarningsReaction": false
+ },
+ "JEM": {
+  "Type": "news",
+  "Catalyst": "12/3 與 Lingcrest 簽非約束性備忘錄擬設成衣供應鏈基金(金額未定),當日從 31.94 崩到 2.02 後反彈",
+  "EarningsReaction": false
+ },
+ "SXTP": {
+  "Type": "news",
+  "Catalyst": "與 Knight 修訂債轉協議,完成合格交易即免除 1,000 萬美元或有付款;12/2 起 1 比 7 反向分割",
+  "EarningsReaction": false
+ },
+ "CYPH": {
+  "Type": "news",
+  "Catalyst": "持有的 Zcash 因抗量子升級逆勢大漲,帶動股價",
+  "EarningsReaction": false
+ },
+ "ASST": {
+  "Type": "momentum",
+  "Catalyst": "12/3 隨 BTC 重挫 −19.8% 後跌深反彈,查無個股新聞",
+  "EarningsReaction": false
+ },
+ "LICN": {
+  "Type": "momentum",
+  "Catalyst": "12/3 盤中 +65~70% 後續強,12/2 發行股票抵償債務,查無新催化劑",
   "EarningsReaction": false
  },
  "FOFO": {
   "Type": "offering",
-  "Catalyst": "以每股 4 美元私募 600 萬美元(香港家族辦公室,稀釋)",
+  "Catalyst": "12/2 擬以每股 4 美元私募 600 萬美元並入股 XOX 30%(皆未簽約)",
   "EarningsReaction": false
  },
- "SLXN": {
-  "Type": "news",
-  "Catalyst": "SIL204 二/三期試驗新增 Sheba 醫學中心為試驗點",
-  "EarningsReaction": false
- },
- "SXTP": {
+ "EZGO": {
   "Type": "momentum",
-  "Catalyst": "1 拆 7 反向分割後(12/2 生效)續跌",
+  "Catalyst": "12/2 完成每股 0.33 美元、82.5 萬美元私募,查無當日新聞",
   "EarningsReaction": false
  },
- "INFQ": {
-  "Type": "policy",
-  "Catalyst": "科技巨頭支持美國後量子加密標準,量子股齊漲",
+ "ISPC": {
+  "Type": "news",
+  "Catalyst": "12/2-3 宣布 AI 疾病蛋白 Agent 上線,下跌原因查無",
   "EarningsReaction": false
  },
- "WYFI": {
-  "Type": "macro",
-  "Catalyst": "查無個股新聞;疑隨加密/AI 族群拋售走弱",
+ "SDOT": {
+  "Type": "news",
+  "Catalyst": "12/2 TradeOS 平台更新,尚無營收、第三季有持續經營疑慮",
   "EarningsReaction": false
  },
  "UMAC": {
-  "Type": "momentum",
-  "Catalyst": "無人機股,12/1 執行長買股、12/2 +7% 後今日回吐,無新消息",
-  "EarningsReaction": false
- },
- "VGAS": {
-  "Type": "momentum",
-  "Catalyst": "12/1 宣布每股 0.54 美元特別股息後回吐(除息日 12/21)",
-  "EarningsReaction": false
- },
- "TWG": {
-  "Type": "momentum",
-  "Catalyst": "查無今日個股新聞",
-  "EarningsReaction": false
- },
- "SMX": {
-  "Type": "momentum",
-  "Catalyst": "查無今日個股新聞",
-  "EarningsReaction": false
- },
- "BYAH": {
-  "Type": "momentum",
-  "Catalyst": "查無今日個股新聞",
+  "Type": "news",
+  "Catalyst": "12/3 盤後 Investor Day,揭示第四季營收目標 2,500 萬美元",
   "EarningsReaction": false
  },
  "BNAI": {
   "Type": "momentum",
-  "Catalyst": "查無今日個股新聞",
+  "Catalyst": "12/3 公告 12/7 財報電話會,盤後 −15% 原因查無",
   "EarningsReaction": false
  },
- "BFRG": {
+ "EHGO": {
   "Type": "momentum",
-  "Catalyst": "查無今日個股新聞",
+  "Catalyst": "微型股大幅波動,查無個股新聞",
+  "EarningsReaction": false
+ },
+ "SXTC": {
+  "Type": "momentum",
+  "Catalyst": "微型股大幅波動,查無個股新聞",
+  "EarningsReaction": false
+ },
+ "BDRX": {
+  "Type": "momentum",
+  "Catalyst": "微型股大幅波動,查無個股新聞",
+  "EarningsReaction": false
+ },
+ "CCTG": {
+  "Type": "momentum",
+  "Catalyst": "微型股大幅波動,查無個股新聞",
   "EarningsReaction": false
  },
  "AKAN": {
   "Type": "momentum",
-  "Catalyst": "查無今日個股新聞",
+  "Catalyst": "微型股大幅波動,查無個股新聞",
   "EarningsReaction": false
  },
- "GDHG": {
+ "SMX": {
   "Type": "momentum",
-  "Catalyst": "查無今日個股新聞",
+  "Catalyst": "微型股大幅波動,查無個股新聞",
   "EarningsReaction": false
  },
- "SHAZ": {
+ "FCDH": {
   "Type": "momentum",
-  "Catalyst": "查無今日個股新聞",
+  "Catalyst": "微型股大幅波動,查無個股新聞",
   "EarningsReaction": false
  },
- "RETO": {
+ "BIAF": {
   "Type": "momentum",
-  "Catalyst": "查無今日個股新聞",
+  "Catalyst": "微型股大幅波動,查無個股新聞",
   "EarningsReaction": false
  },
- "ASPI": {
+ "GLBS": {
   "Type": "momentum",
-  "Catalyst": "查無今日個股新聞",
+  "Catalyst": "微型股大幅波動,查無個股新聞",
   "EarningsReaction": false
  },
- "BULL": {
+ "OMH": {
   "Type": "momentum",
-  "Catalyst": "查無今日個股新聞",
+  "Catalyst": "微型股大幅波動,查無個股新聞",
   "EarningsReaction": false
  },
- "NTSK": {
-  "Type": "earnings",
-  "Catalyst": "第三季營收 2.334 億美元優於自家財測與預期、調整後每股虧 0.01 美元優於預期,全年營收財測上調至 8.99–9.01 億美元;加上資安族群走強",
-  "EarningsReaction": true
- },
- "CRM": {
-  "Type": "earnings",
-  "Catalyst": "第三季營收 116.3 億美元、EPS 4.14 美元皆優於預期,但第四季營收財測 121.4–122.9 億、EPS 3.39–3.41 美元均低於預期,AI 競爭疑慮再起",
-  "EarningsReaction": true
- },
- "SNOW": {
-  "Type": "earnings",
-  "Catalyst": "第三季營收 17.4 億美元優於預期 16.5 億,全年產品營收財測上調至 62.3 億美元、營業利益率 15%;調整後 EPS 0.57 美元略低於預期",
-  "EarningsReaction": true
- },
- "AI": {
-  "Type": "earnings",
-  "Catalyst": "C3.ai 第二財季營收 5,320 萬美元持平預期、虧損收窄,但撤回全年財測,第三季營收財測中值低於預期",
-  "EarningsReaction": true
- },
- "NET": {
-  "Type": "news",
-  "Catalyst": "NSA 與 OpenAI、Anthropic、Google、微軟、蘋果、Cloudflare 等 12/2 聯合示警 AI 讓現行加密面臨風險、呼籲加速改用後量子加密,資安族群全面走高;Cloudflare 執行長本人是示警者之一,稱遷移「刻不容緩」",
+ "FPS": {
+  "Type": "momentum",
+  "Catalyst": "微型股大幅波動,查無個股新聞",
   "EarningsReaction": false
  },
- "PANW": {
-  "Type": "policy",
-  "Catalyst": "NSA 與 OpenAI、Anthropic、Google、微軟、蘋果、Cloudflare 等 12/2 聯合示警 AI 讓現行加密面臨風險、呼籲加速改用後量子加密,資安族群全面走高",
-  "EarningsReaction": false
- },
- "CRWD": {
-  "Type": "policy",
-  "Catalyst": "NSA 與 OpenAI、Anthropic、Google、微軟、蘋果、Cloudflare 等 12/2 聯合示警 AI 讓現行加密面臨風險、呼籲加速改用後量子加密,資安族群全面走高;另有全股票收購 Zscaler 案進行中",
-  "EarningsReaction": false
- },
- "ZS": {
-  "Type": "policy",
-  "Catalyst": "NSA 與 OpenAI、Anthropic、Google、微軟、蘋果、Cloudflare 等 12/2 聯合示警 AI 讓現行加密面臨風險、呼籲加速改用後量子加密,資安族群全面走高;已同意被 CrowdStrike 全股票收購,股價連動 CRWD",
-  "EarningsReaction": false
- },
- "FTNT": {
-  "Type": "policy",
-  "Catalyst": "NSA 與 OpenAI、Anthropic、Google、微軟、蘋果、Cloudflare 等 12/2 聯合示警 AI 讓現行加密面臨風險、呼籲加速改用後量子加密,資安族群全面走高",
-  "EarningsReaction": false
- },
- "OKTA": {
-  "Type": "policy",
-  "Catalyst": "NSA 與 OpenAI、Anthropic、Google、微軟、蘋果、Cloudflare 等 12/2 聯合示警 AI 讓現行加密面臨風險、呼籲加速改用後量子加密,資安族群全面走高(Q3 財報為 12/1 盤後公布,EPS 1.04 美元優於預期)",
-  "EarningsReaction": false
- },
- "S": {
-  "Type": "policy",
-  "Catalyst": "NSA 與 OpenAI、Anthropic、Google、微軟、蘋果、Cloudflare 等 12/2 聯合示警 AI 讓現行加密面臨風險、呼籲加速改用後量子加密,資安族群全面走高;無個股新聞",
-  "EarningsReaction": false
- },
- "TENB": {
-  "Type": "policy",
-  "Catalyst": "NSA 與 OpenAI、Anthropic、Google、微軟、蘋果、Cloudflare 等 12/2 聯合示警 AI 讓現行加密面臨風險、呼籲加速改用後量子加密,資安族群全面走高;無個股新聞",
-  "EarningsReaction": false
- },
- "RBRK": {
-  "Type": "policy",
-  "Catalyst": "NSA 與 OpenAI、Anthropic、Google、微軟、蘋果、Cloudflare 等 12/2 聯合示警 AI 讓現行加密面臨風險、呼籲加速改用後量子加密,資安族群全面走高;無個股新聞",
-  "EarningsReaction": false
- },
- "SAIL": {
-  "Type": "policy",
-  "Catalyst": "NSA 與 OpenAI、Anthropic、Google、微軟、蘋果、Cloudflare 等 12/2 聯合示警 AI 讓現行加密面臨風險、呼籲加速改用後量子加密,資安族群全面走高;無個股新聞",
-  "EarningsReaction": false
- },
- "FSLY": {
-  "Type": "policy",
-  "Catalyst": "跟隨 Cloudflare 與資安族群上漲(後量子加密示警);無個股新聞",
-  "EarningsReaction": false
- },
- "AKAM": {
-  "Type": "policy",
-  "Catalyst": "跟隨 Cloudflare 與資安族群上漲(後量子加密示警);無個股新聞",
-  "EarningsReaction": false
- },
- "IBM": {
-  "Type": "policy",
-  "Catalyst": "後量子加密示警帶動量子族群上漲,IBM 隨量子運算概念走高",
-  "EarningsReaction": false
- },
- "QNT": {
-  "Type": "news",
-  "Catalyst": "12/2 發表 GPU 即時解碼容錯邏輯運算論文,加上後量子加密示警推升量子族群",
-  "EarningsReaction": false
- },
- "RMBS": {
-  "Type": "policy",
-  "Catalyst": "查無個股新聞;疑受後量子加密安全 IP 題材帶動(Argus 12/2 調高目標價至 93 美元)",
-  "EarningsReaction": false
- },
- "LSCC": {
-  "Type": "policy",
-  "Catalyst": "查無個股新聞;隨今日科技題材股走高",
+ "FUN": {
+  "Type": "momentum",
+  "Catalyst": "查無實質新聞(僅樂園獎項新聞稿),空單占比約 25%",
   "EarningsReaction": false
  }
 }
