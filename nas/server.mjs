@@ -3,11 +3,14 @@
 // Also the one shared Studies store: the same /api/studies/* endpoints as sidecar.py, kept in
 // SIPS_STORE (outside the git checkout, so a sync never touches it). The NAS site, GitHub Pages
 // and the local dashboard all read and write this one copy. A dated backup is kept per day.
+// Reading is open; writing needs the edit password (header X-SIPS-Key) once one has been set
+// with POST /api/key/set. Only its SHA-256 is kept, in a file next to the store.
 // Started by nas/docker-compose.yml. Local test: `node nas/server.mjs` with SIPS_NO_SYNC=1.
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
+import crypto from 'node:crypto';
 import { execFile } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
@@ -26,7 +29,11 @@ const STUDIES_JSON = path.join(STORE, 'studies.json');
 const BACKUPS = path.join(STORE, 'backup');
 const IMG_EXT = ['png', 'jpg', 'webp', 'gif'];
 const CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET,POST,DELETE,OPTIONS',
-  'Access-Control-Allow-Headers': 'Content-Type' };
+  'Access-Control-Allow-Headers': 'Content-Type, X-SIPS-Key' };
+const KEY_FILE = STORE + '.key';                 // outside STORE, so /studies/* can never serve it
+const sha = (s) => crypto.createHash('sha256').update(String(s)).digest();
+const keyHash = () => (fs.existsSync(KEY_FILE) ? Buffer.from(fs.readFileSync(KEY_FILE, 'utf8').trim(), 'hex') : null);
+const keyOk = (req) => { const h = keyHash(); return !!h && h.length === 32 && crypto.timingSafeEqual(h, sha(req.headers['x-sips-key'] || '')); };
 
 // First run: seed the store from the copy committed in git.
 fs.mkdirSync(IMAGES, { recursive: true });
@@ -56,7 +63,15 @@ async function api(req, res, p) {
   if (req.method === 'GET' && p === '/api/health') {
     const studies = JSON.parse(fs.readFileSync(STUDIES_JSON, 'utf8'));
     return sendJson(res, 200, { ok: true, writable: true, studiesCount: Array.isArray(studies) ? studies.length : 0,
-      imagesCount: Object.keys(imageIndex()).length, studiesMtime: fs.statSync(STUDIES_JSON).mtimeMs / 1000, store: 'nas' });
+      imagesCount: Object.keys(imageIndex()).length, studiesMtime: fs.statSync(STUDIES_JSON).mtimeMs / 1000, store: 'nas',
+      needsKey: !!keyHash(), keyOk: keyOk(req) });
+  }
+  if (keyHash() && !keyOk(req)) return sendJson(res, 401, { ok: false, error: 'edit password required' });
+  if (req.method === 'POST' && p === '/api/key/set') {          // first call sets it; later calls need the current one
+    const { key = '' } = JSON.parse(await readBody(req, 4096));
+    if (String(key).length < 8) return sendJson(res, 400, { ok: false, error: 'password must be at least 8 characters' });
+    atomic(KEY_FILE, sha(key).toString('hex'));
+    return sendJson(res, 200, { ok: true });
   }
   if (req.method === 'POST' && p === '/api/studies/save') {
     const arr = JSON.parse(await readBody(req, 20e6));

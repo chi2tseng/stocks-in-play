@@ -1553,6 +1553,7 @@ body.readonly-mode .studies-btn-danger { display: none !important; }
 }
 body.dark .readonly-badge { color: #ffce6a; background: rgba(255, 206, 106, 0.10); border-color: rgba(255, 206, 106, 0.35); }
 body.readonly-mode .readonly-badge { display: inline-flex; }
+body.studies-locked .readonly-badge { cursor: pointer; }
 .studies-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(440px, 1fr)); gap: 12px; }
 .study-card {
   background: var(--canvas); border: 1px solid var(--hairline); border-radius: var(--r-lg);
@@ -3295,7 +3296,7 @@ td.sym a { transition: background 140ms ease, color 140ms ease; }
       <div id="gs-results" class="gs-results"></div>
     </div>
     <div class="topbar-right" id="topbar-right">
-      <span class="readonly-badge" title="Sidecar (local Python server) not detected — viewing the committed snapshot. Run `py D:/SIPs/sidecar.py` to edit.">&#128274; View only</span>
+      <span class="readonly-badge" title="View only. Click to enter the edit password.">&#128274; View only</span>
       <button class="topbar-iconbtn" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
         <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
         <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
@@ -3324,7 +3325,7 @@ const STATE = { date: null, dates: [], data: null,
   //   true  → Studies edits write through to disk (dashboard/studies/*).
   //   false → hosted GitHub Pages: read-only, all edit affordances disabled.
   // Detected once on boot via GET /api/health.
-  sidecar: { available: false, checked: false, info: null, base: '' },
+  sidecar: { available: false, checked: false, info: null, base: '', locked: false },
   // Image-path index built by sidecar: { imgKey: 'imgKey.png' }. Used in read-only
   // mode to render <img src="studies/images/<filename>"> without probing extensions.
   imgIndex: null,
@@ -3431,12 +3432,19 @@ function formatLabelHint(isoDate) {
 // The NAS holds the one shared Studies library: the NAS site, GitHub Pages and the local
 // dashboard all read and write that copy (nas/server.mjs speaks the sidecar API, CORS open).
 // NAS unreachable → a same-origin sidecar if there is one (local, offline) → else read-only.
+// Editing the NAS copy needs the edit password, typed once per browser (kept in localStorage):
+// without it the page is view-only and the "View only" badge asks for it when clicked.
 const NAS_ORIGIN = 'https://sips.chi2tseng.synology.me:8443';
+const NAS_KEY_LS = 'sips-nas-key';
+function studiesHeaders(extra) {
+  const k = localStorage.getItem(NAS_KEY_LS);
+  return k ? {...(extra || {}), 'X-SIPS-Key': k} : (extra || {});
+}
 async function probeStudiesApi(base) {
   const ctl = new AbortController();
   const timer = setTimeout(() => ctl.abort(), 3000);
   try {
-    const r = await fetch(base + '/api/health', {cache: 'no-store', signal: ctl.signal});
+    const r = await fetch(base + '/api/health', {cache: 'no-store', signal: ctl.signal, headers: studiesHeaders()});
     if (!r.ok) return null;
     const info = await r.json();
     return info.ok && info.writable ? info : null;
@@ -3448,12 +3456,27 @@ async function detectSidecar() {
   let base = location.origin === NAS_ORIGIN ? '' : NAS_ORIGIN;
   let info = await probeStudiesApi(base);
   if (!info && base) { base = ''; info = await probeStudiesApi(''); }
-  STATE.sidecar.available = !!info;
+  STATE.sidecar.locked = !!(info && info.needsKey && !info.keyOk);
+  STATE.sidecar.available = !!info && !STATE.sidecar.locked;
   STATE.sidecar.info = info;
   STATE.sidecar.base = info ? base : '';
+  document.body.classList.toggle('studies-locked', STATE.sidecar.locked);
   STATE.sidecar.checked = true;
   document.body.classList.toggle('readonly-mode', !STATE.sidecar.available);
 }
+
+async function unlockStudies() {
+  const k = (prompt('輸入 Studies 編輯密碼') || '').trim();
+  if (!k) return;
+  localStorage.setItem(NAS_KEY_LS, k);
+  const info = await probeStudiesApi(STATE.sidecar.base);
+  if (info && info.keyOk) { location.reload(); return; }
+  localStorage.removeItem(NAS_KEY_LS);
+  alert('密碼不對');
+}
+document.addEventListener('click', (e) => {
+  if (STATE.sidecar.locked && e.target.closest && e.target.closest('.readonly-badge')) unlockStudies();
+});
 
 async function hydrateStudiesFromDisk() {
   // Pull the canonical studies file written by sidecar (or committed by /SIPs Phase 11).
@@ -6984,7 +7007,7 @@ async function putImg(key, dataUrl) {
     try {
       const r = await fetch(STATE.sidecar.base + '/api/studies/image', {
         method: 'POST',
-        headers: {'Content-Type': 'application/json'},
+        headers: studiesHeaders({'Content-Type': 'application/json'}),
         body: JSON.stringify({ key, dataUrl }),
       });
       if (r.ok) {
@@ -7032,7 +7055,7 @@ async function delImg(key) {
   });
   if (STATE.sidecar.available) {
     try {
-      await fetch(`${STATE.sidecar.base}/api/studies/image/${encodeURIComponent(key)}`, {method: 'DELETE'});
+      await fetch(`${STATE.sidecar.base}/api/studies/image/${encodeURIComponent(key)}`, {method: 'DELETE', headers: studiesHeaders()});
       if (STATE.imgIndex) delete STATE.imgIndex[key];
     } catch (e) { console.warn('[sidecar] delImg failed', e); }
   }
@@ -7194,7 +7217,7 @@ async function postStudiesToDisk(arr) {
   try {
     await fetch(STATE.sidecar.base + '/api/studies/save', {
       method: 'POST',
-      headers: {'Content-Type': 'application/json'},
+      headers: studiesHeaders({'Content-Type': 'application/json'}),
       body: JSON.stringify(arr),
     });
   } catch (e) { console.warn('[sidecar] saveStudies failed', e); }
@@ -7438,7 +7461,7 @@ function renderStudies() {
   app.innerHTML = `
     <h2 class="page-title">My Studies</h2>
     <div class="studies-toolbar">
-      <span class="readonly-badge" title="Sidecar (local Python server) not detected — viewing the committed snapshot. Run &quot;py D:/SIPs/sidecar.py&quot; to edit.">&#128274; View only</span>
+      <span class="readonly-badge" title="View only. Click to enter the edit password.">&#128274; View only</span>
       <div class="studies-search-wrap">
         <input type="text" class="studies-search" id="studies-search"
                placeholder="Add ticker — search past scans or create new" autocomplete="off" spellcheck="false">

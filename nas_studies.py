@@ -6,14 +6,18 @@ The NAS (https://sips.chi2tseng.synology.me:8443) holds the one Studies library 
 site edits (NAS site, GitHub Pages, local dashboard). This folder is a mirror of it: what
 build_dashboard.py backfills, what /update-studies edits, and what git snapshots.
 
-  py nas_studies.py        sync now (build_dashboard.py also calls sync() on every build)
+  py nas_studies.py              sync now (build_dashboard.py also calls sync() on every build)
+  py nas_studies.py setkey [NEW] set or change the edit password (random if NEW is omitted)
+
+Writing to the NAS needs the edit password. It is kept in .nas_key (gitignored) — that file
+is also where to look it up when a new browser asks for it.
 
 Which way: compare both sides with the hash recorded at the last sync (.studies_sync.json).
 Only the NAS changed -> pull. Only this folder changed -> push. Both changed -> the newer
 file wins and the other is kept as studies.json.conflict.bak. Images: copy whatever is
 missing on either side. NAS unreachable -> skip, never fatal.
 """
-import base64, hashlib, json, os, sys, urllib.request
+import base64, hashlib, json, os, secrets, sys, urllib.request
 
 DIR = os.path.dirname(os.path.abspath(__file__))
 NAS = os.environ.get('SIPS_NAS', 'https://sips.chi2tseng.synology.me:8443')
@@ -21,13 +25,16 @@ SDIR = os.path.join(DIR, 'dashboard', 'studies')
 SJ = os.path.join(SDIR, 'studies.json')
 IDIR = os.path.join(SDIR, 'images')
 STATE = os.path.join(DIR, '.studies_sync.json')
+KEY_FILE = os.path.join(DIR, '.nas_key')
 MIME = {'png': 'png', 'jpg': 'jpeg', 'webp': 'webp', 'gif': 'gif'}
 
 
 def _req(path, payload=None):
     data = json.dumps(payload, ensure_ascii=False).encode('utf-8') if payload is not None else None
-    req = urllib.request.Request(NAS + path, data=data,
-                                 headers={'Content-Type': 'application/json', 'User-Agent': 'sips-studies-sync'})
+    headers = {'Content-Type': 'application/json', 'User-Agent': 'sips-studies-sync'}
+    if os.path.exists(KEY_FILE):
+        headers['X-SIPS-Key'] = open(KEY_FILE, encoding='utf-8').read().strip()
+    req = urllib.request.Request(NAS + path, data=data, headers=headers)
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read()
 
@@ -102,5 +109,17 @@ def sync(verbose=True):
         return 'skip'
 
 
+def setkey(new=None):
+    abc = 'abcdefghjkmnpqrstuvwxyz23456789'                       # no look-alikes (0/o, 1/l/i)
+    new = new or '-'.join(''.join(secrets.choice(abc) for _ in range(4)) for _ in range(3))
+    _req('/api/key/set', {'key': new})                            # sends the current key, if any
+    with open(KEY_FILE, 'w', encoding='utf-8') as f:
+        f.write(new)
+    print('[studies-sync] edit password set; it is in %s' % KEY_FILE)
+
+
 if __name__ == '__main__':
-    sys.exit(0 if sync() != 'skip' else 1)
+    if sys.argv[1:2] == ['setkey']:
+        setkey(sys.argv[2] if len(sys.argv) > 2 else None)
+    else:
+        sys.exit(0 if sync() != 'skip' else 1)
