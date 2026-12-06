@@ -3569,6 +3569,15 @@ async function loadDateData(d) {
     return await r.json();
   } catch (e) { return null; }
 }
+// Walk many day files: fetch 16 at a time, then call fn(data, dateEntry) in the given order.
+// One-by-one fetching costs a network round trip per day (140 days = 25s blank page on a remote host).
+async function eachDateData(dates, fn) {
+  for (let i = 0; i < dates.length; i += 16) {
+    const chunk = dates.slice(i, i + 16);
+    const datas = await Promise.all(chunk.map(d => loadDateData(d.date)));
+    datas.forEach((data, j) => fn(data, chunk[j]));
+  }
+}
 // Cache previous-day data to flag "new today" vs "repeated" stocks
 const __prevCache = {};
 async function getPrevDateData() {
@@ -3591,13 +3600,12 @@ async function buildSymbolIndex() {
   const m = new Map();
   // Walk newest → oldest so the first match per symbol is the freshest snapshot.
   const sortedDates = [...STATE.dates].sort((a, b) => b.date.localeCompare(a.date));
-  for (const d of sortedDates) {
-    const data = await loadDateData(d.date);
-    if (!data || !data.stocks) continue;
+  await eachDateData(sortedDates, (data, d) => {
+    if (!data || !data.stocks) return;
     for (const [sym, snap] of Object.entries(data.stocks)) {
       if (!m.has(sym)) m.set(sym, { snapshot: snap, scanDate: d.date });
     }
-  }
+  });
   __symbolIndex = m;
   return m;
 }
@@ -3609,10 +3617,9 @@ async function getEarlierSymbolsSet() {
   const idx = STATE.dates.findIndex(d => d.date === STATE.date);
   const earlier = STATE.dates.slice(idx + 1);
   const s = new Set();
-  for (const d of earlier) {
-    const data = await loadDateData(d.date);
+  await eachDateData(earlier, (data) => {
     if (data && data.stocks) Object.keys(data.stocks).forEach(k => s.add(k));
-  }
+  });
   __prevSymbolsSet = s;
   return s;
 }
@@ -3627,13 +3634,12 @@ async function getSymbolFirstSeenMap() {
   const m = new Map();
   // Walk ALL dates (oldest → newest) so the first hit wins
   const sortedDates = [...STATE.dates].sort((a, b) => a.date.localeCompare(b.date));
-  for (const d of sortedDates) {
-    const data = await loadDateData(d.date);
-    if (!data || !data.stocks) continue;
+  await eachDateData(sortedDates, (data, d) => {
+    if (!data || !data.stocks) return;
     Object.keys(data.stocks).forEach(sym => {
       if (!m.has(sym)) m.set(sym, d.date);
     });
-  }
+  });
   __firstSeenMap = m;
   return m;
 }
@@ -5566,12 +5572,11 @@ function fmtPublishedAt(isoTs, tzLabel) {
 
 async function buildNewsHistory(sym) {
   const out = [];
-  for (const dEntry of STATE.dates) {
-    const data = await loadDateData(dEntry.date);
-    if (!data) continue;
+  await eachDateData(STATE.dates, (data, dEntry) => {
+    if (!data) return;
     const s = data.stocks && data.stocks[sym];
-    if (!s) continue;
-    if (!s.catalyst && !s.newsDetail) continue;
+    if (!s) return;
+    if (!s.catalyst && !s.newsDetail) return;
     out.push({
       date: dEntry.date,
       scanTime: data.scanTime,
@@ -5583,7 +5588,7 @@ async function buildNewsHistory(sym) {
       type: s.type,
       chgPct: s.chgPct,
     });
-  }
+  });
   return out.sort((a, b) => b.date.localeCompare(a.date));
 }
 
