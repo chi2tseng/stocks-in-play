@@ -53,6 +53,20 @@ repo root from the parent `/SIPs` skill — just call them.
 
 ---
 
+## § Phase 0 — Pull the shared library from the NAS first
+
+Studies are edited on the NAS copy (the NAS site, GitHub Pages and the local dashboard all
+write to `https://sips.chi2tseng.synology.me:8443`); `dashboard/studies/` is a mirror of it.
+Before reading anything:
+
+```bash
+cd /d/SIPs && py nas_studies.py
+```
+
+This pulls the user's latest edits into `dashboard/studies/`. The `py build_dashboard.py` at
+the end of the run pushes your changes back to the NAS. If it prints `skipped`, the NAS is
+unreachable — carry on with the local file; the next build syncs.
+
 ## § Phase 1 — Read + classify
 
 1. `Read` `D:\SIPs\dashboard\studies\studies.json`. If missing or unparseable, ABORT
