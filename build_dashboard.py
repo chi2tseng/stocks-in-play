@@ -250,6 +250,13 @@ if os.path.exists(prev_ohlcv_path):
 # derive across the user's whole Studies library on every /SIPs run, without re-typing
 # yesterday's bar for each ticker.
 studies_json_path = os.path.join(DIR, 'dashboard', 'studies', 'studies.json')
+# Studies live on the NAS (one shared copy, edited from every site); this folder mirrors it.
+try:
+    import nas_studies
+    nas_studies.sync()
+except Exception as e:
+    nas_studies = None
+    print(f'[studies-sync] skipped (non-fatal): {e}')
 if prev_ohlcv_raw and os.path.exists(studies_json_path):
     try:
         with open(studies_json_path, 'r', encoding='utf-8') as f:
@@ -283,6 +290,8 @@ if prev_ohlcv_raw and os.path.exists(studies_json_path):
                     json.dump(studies_arr, f, ensure_ascii=False, indent=2)
                 os.replace(tmp, studies_json_path)
                 print(f'[prev_ohlcv] backfilled {sum(1 for s in studies_arr if (s.get("ohlcv") or {}).get("open") is not None)} studies in dashboard/studies/studies.json')
+                if nas_studies:
+                    nas_studies.sync()
     except Exception as e:
         print(f'[prev_ohlcv] backfill skipped (non-fatal): {e}')
 
@@ -3315,7 +3324,7 @@ const STATE = { date: null, dates: [], data: null,
   //   true  → Studies edits write through to disk (dashboard/studies/*).
   //   false → hosted GitHub Pages: read-only, all edit affordances disabled.
   // Detected once on boot via GET /api/health.
-  sidecar: { available: false, checked: false, info: null },
+  sidecar: { available: false, checked: false, info: null, base: '' },
   // Image-path index built by sidecar: { imgKey: 'imgKey.png' }. Used in read-only
   // mode to render <img src="studies/images/<filename>"> without probing extensions.
   imgIndex: null,
@@ -3419,16 +3428,29 @@ function formatLabelHint(isoDate) {
    Either way, on boot we try to load `studies/studies.json` + `studies/images/index.json` so
    the user's most-recently-committed library shows up — that's what makes hosted Pages a
    "personal backup viewable on phone" rather than an empty shell. */
-async function detectSidecar() {
+// The NAS holds the one shared Studies library: the NAS site, GitHub Pages and the local
+// dashboard all read and write that copy (nas/server.mjs speaks the sidecar API, CORS open).
+// NAS unreachable → a same-origin sidecar if there is one (local, offline) → else read-only.
+const NAS_ORIGIN = 'https://sips.chi2tseng.synology.me:8443';
+async function probeStudiesApi(base) {
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), 3000);
   try {
-    const r = await fetch('/api/health', {cache: 'no-store'});
-    if (!r.ok) throw new Error('non-200');
+    const r = await fetch(base + '/api/health', {cache: 'no-store', signal: ctl.signal});
+    if (!r.ok) return null;
     const info = await r.json();
-    STATE.sidecar.available = !!info.ok && !!info.writable;
-    STATE.sidecar.info = info;
-  } catch (_) {
-    STATE.sidecar.available = false;
-  }
+    return info.ok && info.writable ? info : null;
+  } catch (_) { return null; } finally { clearTimeout(timer); }
+}
+// Studies files (studies.json, images) come from wherever the API lives.
+function studiesUrl(rel) { return (STATE.sidecar.base ? STATE.sidecar.base + '/' : '') + rel; }
+async function detectSidecar() {
+  let base = location.origin === NAS_ORIGIN ? '' : NAS_ORIGIN;
+  let info = await probeStudiesApi(base);
+  if (!info && base) { base = ''; info = await probeStudiesApi(''); }
+  STATE.sidecar.available = !!info;
+  STATE.sidecar.info = info;
+  STATE.sidecar.base = info ? base : '';
   STATE.sidecar.checked = true;
   document.body.classList.toggle('readonly-mode', !STATE.sidecar.available);
 }
@@ -3437,7 +3459,7 @@ async function hydrateStudiesFromDisk() {
   // Pull the canonical studies file written by sidecar (or committed by /SIPs Phase 11).
   // Disk wins over localStorage: this is the "phone shows what my desktop saved last" path.
   try {
-    const r = await fetch('studies/studies.json', {cache: 'no-store'});
+    const r = await fetch(studiesUrl('studies/studies.json'), {cache: 'no-store'});
     if (!r.ok) return;
     const arr = await r.json();
     if (Array.isArray(arr) && arr.length > 0) {
@@ -3453,7 +3475,7 @@ async function hydrateStudiesFromDisk() {
   } catch (_) { /* file may not exist yet — fine */ }
   // Image index (key → filename) so we can render <img> in read-only mode without probing.
   try {
-    const r = await fetch('studies/images/index.json', {cache: 'no-store'});
+    const r = await fetch(studiesUrl('studies/images/index.json'), {cache: 'no-store'});
     if (r.ok) STATE.imgIndex = await r.json();
   } catch (_) { /* no index yet */ }
 }
@@ -6960,7 +6982,7 @@ async function putImg(key, dataUrl) {
   // Write through to sidecar disk so /SIPs Phase 11 commit picks it up.
   if (STATE.sidecar.available) {
     try {
-      const r = await fetch('/api/studies/image', {
+      const r = await fetch(STATE.sidecar.base + '/api/studies/image', {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
         body: JSON.stringify({ key, dataUrl }),
@@ -6989,13 +7011,13 @@ async function getImg(key) {
   // 2. Fall back to disk-served image (covers read-only hosted + post-IDB-clear cases).
   //    Returns the URL string — the caller uses it as <img src>.
   if (STATE.imgIndex && STATE.imgIndex[key]) {
-    return `studies/images/${STATE.imgIndex[key]}`;
+    return studiesUrl(`studies/images/${STATE.imgIndex[key]}`);
   }
   // 3. Last-ditch extension probe (only the formats we save).
   for (const ext of ['png', 'jpg', 'webp', 'gif']) {
     try {
-      const r = await fetch(`studies/images/${key}.${ext}`, {method: 'HEAD'});
-      if (r.ok) return `studies/images/${key}.${ext}`;
+      const r = await fetch(studiesUrl(`studies/images/${key}.${ext}`), {method: 'HEAD'});
+      if (r.ok) return studiesUrl(`studies/images/${key}.${ext}`);
     } catch (_) {}
   }
   return null;
@@ -7010,7 +7032,7 @@ async function delImg(key) {
   });
   if (STATE.sidecar.available) {
     try {
-      await fetch(`/api/studies/image/${encodeURIComponent(key)}`, {method: 'DELETE'});
+      await fetch(`${STATE.sidecar.base}/api/studies/image/${encodeURIComponent(key)}`, {method: 'DELETE'});
       if (STATE.imgIndex) delete STATE.imgIndex[key];
     } catch (e) { console.warn('[sidecar] delImg failed', e); }
   }
@@ -7170,7 +7192,7 @@ let __studiesFlushPending = null;
 async function postStudiesToDisk(arr) {
   if (!STATE.sidecar.available) return;
   try {
-    await fetch('/api/studies/save', {
+    await fetch(STATE.sidecar.base + '/api/studies/save', {
       method: 'POST',
       headers: {'Content-Type': 'application/json'},
       body: JSON.stringify(arr),
