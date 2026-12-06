@@ -1,0 +1,15 @@
+# 在 Synology NAS(Container Manager → 專案)跑 SIPs dashboard:唯讀網站、不用登入。
+# 容器啟動時從 GitHub clone chi2tseng/stocks-in-play 到旁邊的 data 資料夾(要先建好這個資料夾),
+# 之後每 2 分鐘自動抓 main 的新 commit — /SIPs 每次 push 完約 2 分鐘內網站就更新,不用重啟。
+# 重啟容器 = 連伺服器程式(nas/server.mjs)一起更新。目前版本看 /nas-status。
+services:
+  sips:
+    image: node:22-alpine
+    command: sh -c "apk add --no-cache git >/dev/null && git config --global --add safe.directory '*' && (git -C /data/repo rev-parse HEAD >/dev/null 2>&1 || (rm -rf /data/repo && git clone --depth 1 https://github.com/chi2tseng/stocks-in-play.git /data/repo)) && exec node /data/repo/nas/server.mjs"
+    environment:
+      PORT: 8791
+    volumes:
+      - ./data:/data
+    ports:
+      - "8791:8791"
+    restart: unless-stopped
