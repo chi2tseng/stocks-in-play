@@ -1,29 +1,29 @@
 {
- "date": "2026-12-07",
- "written_at": "2026-12-07T08:23-05:00",
+ "date": "2026-12-08",
+ "written_at": "2026-12-08T08:25-05:00",
  "ideas": [
   {
    "rank": 1,
-   "symbol": "ANNX",
-   "setup": "dtc_fade",
-   "direction": "short",
-   "thesis": "Annexon 盤前 +4.3%(3.65 美元),查不到任何個股新聞;回補天數 7.9 天、空單占流通股約 18%。12/2 收 5.24 美元後兩天大跌,今天的跳空沒有消息撐腰,較像空單回補推升,盤中容易回吐。",
-   "entry": "10:30 ET 放空;09:30 開盤先複核 gap 仍 ≥+2%,不符就作廢;借不到券就放棄",
-   "target": "收盤回補",
-   "stop": "進場價 +5%",
-   "backtest_note": "dtc_fade 次主力:live 29 筆 avgR +0.03(邊際很薄),倉位維持標準以下。"
+   "symbol": "BKV",
+   "setup": "beaten_squeeze_go",
+   "direction": "long",
+   "thesis": "BKV 12/7 晚間撤回 4.75 億美元增資,原本壓在股價上的稀釋疑慮解除,盤前 +13%(12.93 美元)。近一月跌 26%、空單占流通股 32%、回補天數 4.7 天,TradingView 下一季營收預估年增 +30.4%,五個條件全數符合。",
+   "entry": "09:30 開盤買進;開盤先複核 gap 仍 ≥+5%,不符就作廢",
+   "target": "13:30 ET 前了結,不留倉",
+   "stop": "進場價 −5%",
+   "backtest_note": "BeatenSqueezeGo 候補 setup:全庫 n=45、勝率 58%、+0.59R;7 月有集群風險,倉位用標準的一半。fwd_rev 30.4% 剛好壓線。"
   },
   {
    "rank": 2,
-   "symbol": "QBTS",
+   "symbol": "TMC",
    "setup": "dtc_fade",
    "direction": "short",
-   "thesis": "D-Wave 盤前 +5.1%(10.0 美元),漲因是量子股族群題材(OpenAI/Anthropic 12/5 表示加速導入後量子加密),本身沒有新消息;回補天數 5.04 天剛過門檻、空單約 24%。族群題材延續的跳空,10:30 後較易回落。",
-   "entry": "10:30 ET 放空;開盤複核 gap ≥+2%;若盤中出現 D-Wave 自身合約/訂單消息則作廢",
+   "thesis": "TMC 盤前 +5.5%(2.25 美元),查不到 12/7-12/8 個股新聞,只有等待 NOAA 商業採礦許可的舊題材;回補天數 7.0 天、空單占流通股 16%,無消息跳空較像空單回補推升。",
+   "entry": "10:30 ET 放空;09:30 先複核 gap 仍 ≥+2%,不符作廢;借不到券就放棄",
    "target": "收盤回補",
    "stop": "進場價 +5%",
-   "backtest_note": "dtc_fade;DTC 僅略高於 5、族群題材仍熱,倉位減半。"
+   "backtest_note": "dtc_fade 次主力:live 邊際很薄(前次記錄 29 筆 avgR +0.03),倉位維持標準以下。"
   }
  ],
- "no_trade_notes": "大合約 fade:IONQ 英國 1,290 萬英鎊合約只漲約 4%,未達 gap ≥+15%,不適用。BeatenSqueezeGo:OMH(+8%、一個月 −80%)為市值不到 1,000 萬美元的微型股,落入 avoid_rules,不做。MOD(+48%)是收購傳聞(未簽約),M&A 傳聞日不做多空。今日無財報股,beatdip 不適用;TSLA/NVDA/MU 等大型股下跌是消息面(合併破局、內控缺陷、降評),不是財報錯殺。"
+ "no_trade_notes": "錯殺反彈(beatdip):TOL 是 EPS 年減 10% 的真 miss、OLLI 市值 51 億不到 100 億、JNJ 是指引下修非財報,均不適用。大合約 fade:今日沒有合約型 gap ≥+15%。USNA(+25%)市值 3.5 億落入微型中段無回補買盤家族,不做多;CRE/FRSX/YMAT/TWG 等無消息低價急拉一律跳過。VEEA 換股併購日不建方向部位。"
 }
