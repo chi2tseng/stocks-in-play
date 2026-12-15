@@ -258,10 +258,10 @@
   "reasoning": "增發定價日,跌幅取決於定價折讓,資訊不足"
  },
  "YMAT": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "adj": 0,
   "confidence": "low",
-  "reasoning": "微型股炒作,不可預測。"
+  "reasoning": "微型股無新聞,不可預測。"
  },
  "NCPL": {
   "date": "2026-10-30",
@@ -1194,10 +1194,10 @@
   "reasoning": "併購後財測比較基礎不同,方向不易判斷。"
  },
  "TSLA": {
-  "date": "2026-12-07",
-  "adj": 1,
+  "date": "2026-12-15",
+  "adj": 0,
   "confidence": "low",
-  "reasoning": "超大型股消息面跳空 −9%,盤中常有逢低買盤;但合併題材消失是結構性利空,只給小幅上修"
+  "reasoning": "監管利多屬題材型,隨大盤成分高,無額外資訊。"
  },
  "RUN": {
   "date": "2026-11-05",
@@ -1752,10 +1752,10 @@
   "reasoning": "資安族群題材跳空,無自身新聞;大盤走弱日承接力有限"
  },
  "NET": {
-  "date": "2026-12-03",
-  "adj": -2,
+  "date": "2026-12-15",
+  "adj": 0,
   "confidence": "medium",
-  "reasoning": "漲因是政策示警而非營運數字;大盤期貨 −1% 的環境下,千億級大型股的題材跳空盤中常回吐一部分"
+  "reasoning": "合約金額大但伴隨 23 億資本支出、財測未調,上週已有升評大漲,預期部分已反映,無明確偏離量化基準的理由。"
  },
  "SITM": {
   "date": "2026-11-06",
@@ -1818,10 +1818,10 @@
   "reasoning": "今日主因是周四暴跌後的族群反彈或個股事件已反映在跳空,沒有足以偏離量化基準的資訊;微型股本質難預測,不做方向調整。"
  },
  "ORCL": {
-  "date": "2026-12-04",
-  "adj": -1,
-  "confidence": "low",
-  "reasoning": "WSJ OpenAI 營收停滯屬新增負面資訊,但大型股常在開盤後有逢低買盤,僅小幅下調"
+  "date": "2026-12-15",
+  "adj": 2,
+  "confidence": "medium",
+  "reasoning": "超大型股好財報+跌深(1M −17%)+大盤科技反彈三重順風,量化基準只看 gap,低估跌深股財報後的延續;但盤前 +5.6% 已反映部分,上修幅度保守。"
  },
  "WULF": {
   "date": "2026-11-06",
@@ -2826,10 +2826,10 @@
   "reasoning": "大型股財報+展望上修,慣性為主"
  },
  "CMCSA": {
-  "date": "2026-12-08",
+  "date": "2026-12-15",
   "adj": 0,
-  "confidence": "medium",
-  "reasoning": "大型股單一券商升評,慣性為主"
+  "confidence": "low",
+  "reasoning": "單一升評,溫和走勢,不調整。"
  },
  "USNA": {
   "date": "2026-12-08",
@@ -3084,10 +3084,10 @@
   "reasoning": "無消息微型股,不可預測"
  },
  "CNEY": {
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "adj": 0,
   "confidence": "low",
-  "reasoning": "近月已漲 248% 的投機股,不可預測"
+  "reasoning": "微型股無新聞。"
  },
  "COST": {
   "date": "2026-12-11",
@@ -3120,9 +3120,87 @@
   "reasoning": "合約細節未揭露,小型股方向難判,不調整。"
  },
  "XPON": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "adj": 0,
   "confidence": "low",
-  "reasoning": "市值僅數百萬美元、跳空逾 50% 屬無回補買盤家族,不可預測。"
+  "reasoning": "微型股處分事業,不可預測。"
+ },
+ "KMTS": {
+  "date": "2026-12-15",
+  "adj": 1,
+  "confidence": "low",
+  "reasoning": "營收成長 50% 本身不差,跌點在財測調幅太小;DTC 約 10 天,空單回補可能讓收盤高於跳空點,小幅上調。"
+ },
+ "BP": {
+  "date": "2026-12-15",
+  "adj": 0,
+  "confidence": "low",
+  "reasoning": "策略日反應不明確,不調整。"
+ },
+ "RLAY": {
+  "date": "2026-12-15",
+  "adj": -2,
+  "confidence": "medium",
+  "reasoning": "DTC 15.7、short float 27% 的生技利多跳空,回補分多日完成,歷史上 10:30 後易回落;但數據是真的,下修幅度保守。"
+ },
+ "AUUD": {
+  "date": "2026-12-15",
+  "adj": 0,
+  "confidence": "low",
+  "reasoning": "微型股 +150% 無新聞,屬無回補買盤家族,不可預測。"
+ },
+ "SPWH": {
+  "date": "2026-12-15",
+  "adj": 0,
+  "confidence": "low",
+  "reasoning": "微型股翻倍無新聞,不可預測。"
+ },
+ "PPCB": {
+  "date": "2026-12-15",
+  "adj": 0,
+  "confidence": "low",
+  "reasoning": "微型股無新聞連漲,不可預測。"
+ },
+ "ABSI": {
+  "date": "2026-12-15",
+  "adj": 0,
+  "confidence": "low",
+  "reasoning": "−35% 原因未證實,資訊不足不調整。"
+ },
+ "PLAY": {
+  "date": "2026-12-15",
+  "adj": 0,
+  "confidence": "low",
+  "reasoning": "市值 2 億、gap +19% 落在無回補買盤家族,不可預測。"
+ },
+ "YSXT": {
+  "date": "2026-12-15",
+  "adj": 0,
+  "confidence": "low",
+  "reasoning": "微型股無新聞,不可預測。"
+ },
+ "YAAS": {
+  "date": "2026-12-15",
+  "adj": 0,
+  "confidence": "low",
+  "reasoning": "微型股無新聞,不可預測。"
+ },
+ "ZCMD": {
+  "date": "2026-12-15",
+  "adj": 0,
+  "confidence": "low",
+  "reasoning": "微型股無新聞。"
+ },
+ "ESYN": {
+  "date": "2026-12-15",
+  "adj": 0,
+  "confidence": "low",
+  "reasoning": "微型股無新聞。"
+ },
+ "SMHI": {
+  "date": "2026-12-15",
+  "adj": 0,
+  "confidence": "low",
+  "reasoning": "現金收購價 9.50 美元釘住股價,波動歸零。"
  }
 }
