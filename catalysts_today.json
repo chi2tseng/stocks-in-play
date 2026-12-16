@@ -1,187 +1,302 @@
 {
- "AUUD": {
-  "Type": "momentum",
-  "EarningsReaction": false,
-  "Catalyst": "盤前 +158%,查無個股新聞;低價微型股、無量能根據的暴衝"
+ "JBL": {
+  "Type": "earnings",
+  "EarningsReaction": true,
+  "Catalyst": "12/16 盤前公布 FY27 Q1:營收 $12.5B(年增 51%)、核心 EPS $4.96 遠超預估 $4.05;全年營收財測上修到 $50.4B、EPS $22.25,AI 相關營收約 $27.6B"
  },
- "SPWH": {
+ "WOR": {
+  "Type": "earnings",
+  "EarningsReaction": true,
+  "Catalyst": "12/15 盤後公布 FY27 Q2:調整後 EPS $0.90 優於預估 $0.71,營收 $381.1M(年增 16.4%)優於預估 $356M,調整後 EBITDA 年增 33%"
+ },
+ "HEI.A": {
+  "Type": "earnings",
+  "EarningsReaction": true,
+  "Catalyst": "12/15 盤後 HEICO FY26 Q4 營收 $1.459B(+21%)、EPS $1.77 雙雙優於預期,但沒給 FY27 數字財測,盤後下跌"
+ },
+ "STM": {
+  "Type": "contract",
+  "EarningsReaction": false,
+  "Catalyst": "12/16 與 AWS 簽第二筆數十億美元多年期磷化銦雷射供應合約(AI 資料中心光互連),AWS 取得最多 1,360 萬股認股權"
+ },
+ "XENE": {
+  "Type": "FDA",
+  "EarningsReaction": false,
+  "Catalyst": "12/16 公布 azetukalner 三期 X-NOVA2(重度憂鬱症)達主要終點:第 6 週 HAMD-17 比安慰劑多降約 3.9 分,第 1 週即顯著"
+ },
+ "ALKS": {
+  "Type": "FDA",
+  "EarningsReaction": false,
+  "Catalyst": "12/16 公布 alixorexton 二期 Vibrance-3(特發性嗜睡症,n=141)正面:24mg 分次給藥 ESS 比安慰劑 -5.3(p<0.0001),將啟動三期"
+ },
+ "EXK": {
+  "Type": "M&A",
+  "EarningsReaction": false,
+  "Catalyst": "12/16 First Majestic(AG)宣布以全股票約 $26 億收購 Endeavour Silver,每股約 $8.85、溢價 32%,預計 2027 Q2 完成"
+ },
+ "AG": {
+  "Type": "M&A",
+  "EarningsReaction": false,
+  "Catalyst": "12/16 宣布以全股票約 $26 億收購 Endeavour Silver(EXK),溢價 32%,EXK 股東合併後持股約 31%(稀釋)"
+ },
+ "LAES": {
+  "Type": "news",
+  "EarningsReaction": false,
+  "Catalyst": "12/15 宣布 $1.5 億 registered direct 增資(5,000 萬股、每股 $3.00),Class D 權證行使價由 $9.25 降到 $5.60,稀釋"
+ },
+ "TMC": {
+  "Type": "policy",
+  "EarningsReaction": false,
+  "Catalyst": "12/15 盤後 NOAA 認證 TMC USA 的 USA-A 探勘執照與商業開採許可合併申請(程序里程碑,尚非核准)"
+ },
+ "TGEN": {
+  "Type": "contract",
+  "EarningsReaction": false,
+  "Catalyst": "12/15 盤後宣布與 Opus Bloom Capital 合作,取得最高 $1.5 億「能源即服務」融資"
+ },
+ "NXL": {
+  "Type": "news",
+  "EarningsReaction": false,
+  "Catalyst": "12/15 盤後大漲,一手來源查無;聚合站稱與中風認知數據有關(未證實);12/8 有 S-1 稀釋"
+ },
+ "AMD": {
+  "Type": "policy",
+  "EarningsReaction": false,
+  "Catalyst": "盤前 +6.8%:川習 12/15 晚邁阿密會談同意加強晶片合作(新華社),晶片股從 12/15 大跌反彈;另 12/16 宣布與 Deloitte 建立企業 AI 策略合作"
+ },
+ "MU": {
+  "Type": "policy",
+  "EarningsReaction": false,
+  "Catalyst": "川習 12/15 晚邁阿密會談同意加強晶片合作(新華社),晶片股從 12/15 大跌反彈;12/17 盤後財報前卡位,公司先前重啟 $351.6 億庫藏股"
+ },
+ "LRCX": {
+  "Type": "policy",
+  "EarningsReaction": false,
+  "Catalyst": "川習 12/15 晚邁阿密會談同意加強晶片合作(新華社),晶片股從 12/15 大跌反彈,查無個股新聞"
+ },
+ "MRVL": {
+  "Type": "policy",
+  "EarningsReaction": false,
+  "Catalyst": "川習 12/15 晚邁阿密會談同意加強晶片合作(新華社),晶片股從 12/15 大跌反彈,查無個股新聞"
+ },
+ "ARM": {
+  "Type": "policy",
+  "EarningsReaction": false,
+  "Catalyst": "川習 12/15 晚邁阿密會談同意加強晶片合作(新華社),晶片股從 12/15 大跌反彈,查無個股新聞"
+ },
+ "CRDO": {
+  "Type": "policy",
+  "EarningsReaction": false,
+  "Catalyst": "川習 12/15 晚邁阿密會談同意加強晶片合作(新華社),晶片股從 12/15 大跌反彈,查無個股新聞"
+ },
+ "UMC": {
+  "Type": "policy",
+  "EarningsReaction": false,
+  "Catalyst": "川習 12/15 晚邁阿密會談同意加強晶片合作(新華社),晶片股從 12/15 大跌反彈,查無個股新聞"
+ },
+ "ASX": {
+  "Type": "policy",
+  "EarningsReaction": false,
+  "Catalyst": "川習 12/15 晚邁阿密會談同意加強晶片合作(新華社),晶片股從 12/15 大跌反彈,查無個股新聞"
+ },
+ "WOLF": {
+  "Type": "policy",
+  "EarningsReaction": false,
+  "Catalyst": "川習 12/15 晚邁阿密會談同意加強晶片合作(新華社),晶片股從 12/15 大跌反彈,查無個股新聞"
+ },
+ "AAOI": {
+  "Type": "policy",
+  "EarningsReaction": false,
+  "Catalyst": "川習 12/15 晚邁阿密會談同意加強晶片合作(新華社),晶片股從 12/15 大跌反彈,查無個股新聞"
+ },
+ "AXTI": {
+  "Type": "policy",
+  "EarningsReaction": false,
+  "Catalyst": "川習 12/15 晚邁阿密會談同意加強晶片合作(新華社),晶片股從 12/15 大跌反彈,查無個股新聞"
+ },
+ "SKHY": {
+  "Type": "policy",
+  "EarningsReaction": false,
+  "Catalyst": "記憶體股跟漲:川習 12/15 晚邁阿密會談同意加強晶片合作(新華社),晶片股從 12/15 大跌反彈,加上 MU 12/17 財報前卡位"
+ },
+ "CBRS": {
   "Type": "momentum",
   "EarningsReaction": false,
-  "Catalyst": "盤後+盤前翻倍,查無 12/14-15 新聞;12/9 Q3 財報稱 11 月同店銷售雙位數成長、上調全年營收財測(舊聞)"
+  "Catalyst": "查無個股新聞;AI 基建/電力類股跟著晶片股與大盤反彈(QQQ 盤前 +1.4%)"
+ },
+ "CRWV": {
+  "Type": "momentum",
+  "EarningsReaction": false,
+  "Catalyst": "查無個股新聞;AI 基建/電力類股跟著晶片股與大盤反彈(QQQ 盤前 +1.4%)"
+ },
+ "APLD": {
+  "Type": "momentum",
+  "EarningsReaction": false,
+  "Catalyst": "查無個股新聞;AI 基建/電力類股跟著晶片股與大盤反彈(QQQ 盤前 +1.4%)"
+ },
+ "BE": {
+  "Type": "momentum",
+  "EarningsReaction": false,
+  "Catalyst": "查無個股新聞;AI 基建/電力類股跟著晶片股與大盤反彈(QQQ 盤前 +1.4%)"
+ },
+ "FLNC": {
+  "Type": "momentum",
+  "EarningsReaction": false,
+  "Catalyst": "查無個股新聞;AI 基建/電力類股跟著晶片股與大盤反彈(QQQ 盤前 +1.4%)"
+ },
+ "DELL": {
+  "Type": "momentum",
+  "EarningsReaction": false,
+  "Catalyst": "查無個股新聞;AI 基建/電力類股跟著晶片股與大盤反彈(QQQ 盤前 +1.4%)"
+ },
+ "TTD": {
+  "Type": "momentum",
+  "EarningsReaction": false,
+  "Catalyst": "逆勢盤前 -4%,查無 12/15-16 個股新聞或評等變動"
+ },
+ "TDC": {
+  "Type": "momentum",
+  "EarningsReaction": false,
+  "Catalyst": "12/15 盤後 -5.4%,查無個股新聞或 8-K"
+ },
+ "CABO": {
+  "Type": "momentum",
+  "EarningsReaction": false,
+  "Catalyst": "12/11 付約 $1,000 萬利息後股價暴漲 168%,隨後回吐;12/15 盤後續跌,查無新 8-K"
+ },
+ "AMRX": {
+  "Type": "momentum",
+  "EarningsReaction": false,
+  "Catalyst": "12/15 盤後 +7%,查無當日新聞(12/11 上市碳酸氫鈉 IV 袋屬舊聞)"
+ },
+ "BKD": {
+  "Type": "momentum",
+  "EarningsReaction": false,
+  "Catalyst": "12/15 盤後 -7%,查無新聞或 8-K;最近一則為 12/8 公布 11 月入住率 83.3%"
+ },
+ "NHP": {
+  "Type": "news",
+  "EarningsReaction": false,
+  "Catalyst": "12/15 盤後下跌原因查無;12/14 完成出售 56 棟醫療辦公樓,約 $3.3 億"
+ },
+ "ASST": {
+  "Type": "momentum",
+  "EarningsReaction": false,
+  "Catalyst": "12/15 盤後 -4%,查無當日新聞;12/14 宣布再買 99 顆比特幣,持有 44,310 顆"
+ },
+ "GYRE": {
+  "Type": "momentum",
+  "EarningsReaction": false,
+  "Catalyst": "盤前 +18%,查無公司消息"
+ },
+ "ABSI": {
+  "Type": "momentum",
+  "EarningsReaction": false,
+  "Catalyst": "12/15 公布 ABS-201 掉髮期中數據後暴跌 36-48%,今天為技術性反彈,查無新消息"
  },
  "PPCB": {
   "Type": "momentum",
   "EarningsReaction": false,
-  "Catalyst": "盤後 +50%/盤前 +33%,查無個股新聞;最近一則為 11/30 財報與 PPC-001 一期進度"
+  "Catalyst": "查無 12/15-16 個股新聞;9/30 現金僅 $25.8 萬,持續靠權證籌資"
  },
- "ABSI": {
-  "Type": "news",
-  "EarningsReaction": false,
-  "Catalyst": "盤前 −35%(量 350 萬股),查無當日公告;市場原等待禿髮新藥 ABS-201 年底概念驗證數據,原因未證實"
- },
- "YSXT": {
+ "HCAI": {
   "Type": "momentum",
   "EarningsReaction": false,
-  "Catalyst": "盤後 +26%,查無個股新聞"
+  "Catalyst": "盤前 +51%,查無當日新聞;10 月剛做 1 拆 20 反分割,低流通微型股"
  },
- "YAAS": {
+ "NWGL": {
   "Type": "momentum",
   "EarningsReaction": false,
-  "Catalyst": "盤後 −22%,查無個股新聞;6 月已有上限 1 億美元的隨市增資計畫"
+  "Catalyst": "盤後 -21%、盤前續跌,查無當日新聞;10 月有 $2 億 ATM 增資"
  },
  "YMAT": {
-  "Type": "news",
-  "EarningsReaction": false,
-  "Catalyst": "盤後 +15%,查無當日新聞;前次公告評估收購休士頓 530 萬美元廠房"
- },
- "KMTS": {
-  "Type": "earnings",
-  "EarningsReaction": true,
-  "Catalyst": "Q2 FY27 營收 3,380 萬美元(年增 50%)、毛利率 58.2%,但淨損擴大到 3,600 萬;全年營收財測只從 1.41 億小調到 1.43 億,盤前 −17%"
- },
- "PLAY": {
-  "Type": "earnings",
-  "EarningsReaction": true,
-  "Catalyst": "Q3 營收 4.49 億美元(年增 0.4%)、同店銷售 −2.9%、調整後每股虧 1.46 美元;找出約 4,500 萬美元可省成本、近幾週來客回溫,盤前 +19%"
- },
- "XPON": {
-  "Type": "M&A",
-  "EarningsReaction": false,
-  "Catalyst": "以約 200 萬美元現金+最多 400 萬業績對價出售鋰電池業務給 Solidion,轉型油氣;盤前 −13%"
- },
- "ZCMD": {
   "Type": "momentum",
   "EarningsReaction": false,
-  "Catalyst": "盤前 −13%,查無個股新聞"
+  "Catalyst": "盤前 +17%,查無當日新聞;12/7 剛做 1 拆 10 合股"
+ },
+ "EEIQ": {
+  "Type": "momentum",
+  "EarningsReaction": false,
+  "Catalyst": "盤前 -11%,查無當日新聞"
  },
  "CNEY": {
   "Type": "momentum",
   "EarningsReaction": false,
-  "Catalyst": "盤前 +11%,查無當日新聞;12/10 約 210 萬美元活性碳合約為舊聞"
+  "Catalyst": "盤後 +8%,查無當日新聞;12/10 約 $210 萬活性碳合約屬舊聞"
  },
- "ESYN": {
+ "YAAS": {
   "Type": "momentum",
   "EarningsReaction": false,
-  "Catalyst": "盤前 −11%,查無個股新聞;12/11 曾遭 Nasdaq 暫停交易"
+  "Catalyst": "盤前 +6%,查無當日新聞;12/11 以每股 $0.8 私募 $200 萬"
  },
- "SMHI": {
-  "Type": "M&A",
+ "NUAI": {
+  "Type": "momentum",
   "EarningsReaction": false,
-  "Catalyst": "Britoil 以每股 9.50 美元現金收購,股權價值約 2.61 億美元,預計 2027 上半年完成;股價貼近收購價"
+  "Catalyst": "盤前 +5%,查無當日新聞"
  },
- "CABO": {
+ "TSM": {
   "Type": "news",
   "EarningsReaction": false,
-  "Catalyst": "查無當日新聞;12/15 為 CoBank 融資違約寬限到期日,公司 12/11 已表示會補付遲延的 1,000 萬美元利息(未證實為漲因)"
- },
- "MSAI": {
-  "Type": "momentum",
-  "EarningsReaction": false,
-  "Catalyst": "盤前 −9%,查無個股新聞"
- },
- "BBNX": {
-  "Type": "momentum",
-  "EarningsReaction": false,
-  "Catalyst": "盤後 −8%,查無個股新聞;最近一則為 12/7 iLet 樞紐試驗啟動"
- },
- "ELVA": {
-  "Type": "earnings",
-  "EarningsReaction": true,
-  "Catalyst": "FY26 營收 7,050 萬美元(年增約 10%),但 Q4 營收 1,920 萬年減約 6%;FY27 營收財測 7,500-8,500 萬美元,盤後 −8%"
- },
- "NET": {
-  "Type": "contract",
-  "EarningsReaction": false,
-  "Catalyst": "和一家未具名美國 AI 公司簽下 7 年、超過 86 億美元合約(CPU 運算約 79 億+雲端服務 7.5 億),需額外資本支出約 23 億;盤前 +7%"
- },
- "RLAY": {
-  "Type": "FDA",
-  "EarningsReaction": false,
-  "Catalyst": "ASH 公布 zovegalisib 二期數據緩解率 75%,FDA 確認 PROS/淋巴管畸形適應症可走加速核准,盤前 +11%"
- },
- "FOFO": {
-  "Type": "momentum",
-  "EarningsReaction": false,
-  "Catalyst": "盤前 −7%,查無當日新聞;12/2 曾以每股 4 美元私募 600 萬美元"
- },
- "TROO": {
-  "Type": "momentum",
-  "EarningsReaction": false,
-  "Catalyst": "盤後 −6%,查無個股新聞"
- },
- "GENI": {
-  "Type": "momentum",
-  "EarningsReaction": false,
-  "Catalyst": "盤後 −6%,查無個股新聞"
- },
- "TVGN": {
-  "Type": "momentum",
-  "EarningsReaction": false,
-  "Catalyst": "盤前 −5%,查無當日新聞;Q3 底現金僅 14.5 萬美元、已三度延遲發薪"
- },
- "GPC": {
-  "Type": "momentum",
-  "EarningsReaction": false,
-  "Catalyst": "盤後 −5% 但盤前已回平,查無 12/14 個股新聞;12/8 法說重申 2026 EPS 7.50-7.75 美元"
- },
- "XLAB": {
-  "Type": "momentum",
-  "EarningsReaction": false,
-  "Catalyst": "盤前 −5%,查無個股新聞"
- },
- "ORCL": {
-  "Type": "earnings",
-  "EarningsReaction": true,
-  "Catalyst": "FQ2 調整後 EPS 2.04 美元(預估 1.89)、營收年增 38% 至 220.9 億美元,新簽雲端合約 420 億,FQ3 營收展望優於預期;盤前 +5.6%"
- },
- "BB": {
-  "Type": "momentum",
-  "EarningsReaction": false,
-  "Catalyst": "盤前 +5%,查無個股新聞;12/18 將公布財報"
- },
- "NTNX": {
-  "Type": "momentum",
-  "EarningsReaction": false,
-  "Catalyst": "盤後 +4%,查無個股新聞;11/24 財報後已宣布執行長卸任"
- },
- "KODK": {
-  "Type": "momentum",
-  "EarningsReaction": false,
-  "Catalyst": "延續前一日漲勢,盤前再漲約 15%;題材為 12/8 宣布恢復生產微縮膠片(舊聞延燒)"
- },
- "UCAR": {
-  "Type": "momentum",
-  "EarningsReaction": false,
-  "Catalyst": "查無個股新聞"
+  "Catalyst": "12/16 WSJ:台積電選定德州設 $226 億晶片廠園區;同時受惠川習 12/15 晚邁阿密會談同意加強晶片合作(新華社),晶片股從 12/15 大跌反彈"
  },
  "TSLA": {
   "Type": "news",
   "EarningsReaction": false,
-  "Catalyst": "歐盟各國投票通過 Tesla 輔助駕駛系統可在全歐推行(Reuters),盤前 +2.4%"
+  "Catalyst": "12/16 歐盟核准特斯拉自動駕駛系統(FSD 監督版)上路"
  },
- "BP": {
-  "Type": "guidance",
-  "EarningsReaction": true,
-  "Catalyst": "投資人日喊出到 2030 年 EPS 雙位數成長、計畫恢復庫藏股,盤前 −3.2%"
+ "LLY": {
+  "Type": "FDA",
+  "EarningsReaction": false,
+  "Catalyst": "12/16 口服減重/糖尿病藥 Foundayo 獲歐盟核准"
  },
- "CMCSA": {
+ "CRM": {
   "Type": "analyst",
   "EarningsReaction": false,
-  "Catalyst": "摩根大通升評至加碼(Overweight),目標價 34 美元,盤前 +2.7%"
+  "Catalyst": "12/16 KeyBanc 把 Salesforce 降評至「減碼」,目標價 $145"
  },
- "AZN": {
-  "Type": "M&A",
-  "EarningsReaction": false,
-  "Catalyst": "以每股 128 美元現金(約 101 億美元)加最高 14 美元或有價值權收購 Rhythm,舉債支應;盤前 +0.9%"
- },
- "RYTM": {
-  "Type": "M&A",
-  "EarningsReaction": false,
-  "Catalyst": "AstraZeneca 以每股 128 美元現金+最高 14 美元 CVR 收購,股權價值約 101 億美元,2027 上半年完成;股價已貼近收購價"
- },
- "ANT": {
+ "NVDA": {
   "Type": "news",
   "EarningsReaction": false,
-  "Catalyst": "上市後約 3.03 億股禁售期今日到期,12/21 將納入 Nasdaq-100;盤前 +1%"
+  "Catalyst": "12/16 歐盟法院支持 Nvidia,駁回歐盟執委會審查 Run:ai 收購案的決定;加上川習 12/15 晚邁阿密會談同意加強晶片合作(新華社),晶片股從 12/15 大跌反彈"
+ },
+ "HSBC": {
+  "Type": "news",
+  "EarningsReaction": false,
+  "Catalyst": "12/16 宣布因交通銀行會計處理改變,將沖減 $85 億股東權益"
+ },
+ "UNH": {
+  "Type": "news",
+  "EarningsReaction": false,
+  "Catalyst": "12/16 宣布把藥房照護服務移到 Optum Health 與 Optum Insight 底下重組,盤前 -3.6%"
+ },
+ "GEV": {
+  "Type": "news",
+  "EarningsReaction": false,
+  "Catalyst": "12/15 盤後宣布季配息加倍至 $1.00,執行長 Scott Strazik 兼任董事長"
+ },
+ "SNDK": {
+  "Type": "analyst",
+  "EarningsReaction": false,
+  "Catalyst": "12/16 Bernstein 把 Sandisk 目標價從 $375 大砍到 $160,但股價跟著記憶體股反彈:川習 12/15 晚邁阿密會談同意加強晶片合作(新華社),晶片股從 12/15 大跌反彈"
+ },
+ "ALL": {
+  "Type": "news",
+  "EarningsReaction": false,
+  "Catalyst": "12/15 Allstate 提交 8-K,證實疑似 AI 驅動的網路攻擊,客服與新保單銷售一度中斷"
+ },
+ "STX": {
+  "Type": "policy",
+  "EarningsReaction": false,
+  "Catalyst": "記憶體/儲存股跟漲:川習 12/15 晚邁阿密會談同意加強晶片合作(新華社),晶片股從 12/15 大跌反彈,MU 12/17 財報前卡位;查無個股新聞"
+ },
+ "WDC": {
+  "Type": "policy",
+  "EarningsReaction": false,
+  "Catalyst": "記憶體/儲存股跟漲:川習 12/15 晚邁阿密會談同意加強晶片合作(新華社),晶片股從 12/15 大跌反彈,MU 12/17 財報前卡位;查無個股新聞"
+ },
+ "TRMB": {
+  "Type": "M&A",
+  "EarningsReaction": false,
+  "Catalyst": "12/15 盤後 宣布以 $22 億出售運輸物流部門,另推 $17 億庫藏股(CNBC)"
  }
 }

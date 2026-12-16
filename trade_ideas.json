@@ -1,18 +1,29 @@
 {
-  "date": "2026-12-15",
-  "written_at": "2026-12-15T08:21-05:00",
-  "ideas": [
-    {
-      "rank": 1,
-      "symbol": "RLAY",
-      "setup": "dtc_fade",
-      "direction": "short",
-      "thesis": "RLAY 盤前約 +11%(21.8 美元)。ASH 公布 zovegalisib 二期緩解率 75%、FDA 確認 PROS/淋巴管畸形可走加速核准,是真利多。但空單回補天數約 15.7 天、short float 27%,回補要分很多天完成,單日買盤撐不住開盤高點;歷史上這型(DTC>5 且跳空 ≥2%)多在 10:30 後回落。只做日內。",
-      "entry": "10:30 ET 放空(開盤先確認 gap 仍 ≥+2%)",
-      "target": "收盤回補",
-      "stop": "進場價 +5%",
-      "backtest_note": "dtc_fade 次主力:逐日等權 +0.28R,每日限 2 筆;生技利多日波動大,倉位減半"
-    }
-  ],
-  "no_trade_notes": "contract_fade:NET 屬合約催化但 gap 僅 +7%,未達 ≥15%。beatdip:今日無 ≥100 億美元、真 beat 且 gap −4~−18% 的財報股(KMTS 市值 14 億不合格)。beaten_squeeze_go:PLAY 符合跌深+高空單,但營收零成長、且市值 2 億 gap +19% 落在無回補買盤家族 b 類,禁做多。dtc_fade 第二筆:其餘 DTC>5 者皆為跳空下跌(KMTS/GENI/ABSI)。"
+ "date": "2026-12-16",
+ "written_at": "2026-12-16T08:23-05:00",
+ "ideas": [
+  {
+   "rank": 1,
+   "symbol": "TGEN",
+   "setup": "contract_fade",
+   "direction": "short",
+   "thesis": "TGEN 盤前約 +17%(12/15 盤後一度 +22%)。12/15 盤後宣布與 Opus Bloom Capital 合作,取得最高 1.5 億美元的「能源即服務」融資額度。這是融資額度,不是已簽的營收合約,也還沒有具體專案;公司市值只有約 5,800 萬美元,跳空靠的是消息標題。這型合約/合作消息的小型股,歷史上開盤就是高點。只做日內。",
+   "entry": "09:30 開盤放空(先確認開盤 gap ≥+15%,不到就作廢)",
+   "target": "收盤回補",
+   "stop": "進場價 +20%(倉位相應縮小)",
+   "backtest_note": "contract_fade 主力:唯一通過逐日 bootstrap 檢驗;本檔屬融資合作而非營收合約,倉位減半"
+  },
+  {
+   "rank": 2,
+   "symbol": "GYRE",
+   "setup": "dtc_fade",
+   "direction": "short",
+   "thesis": "GYRE 盤前約 +18%,查不到任何公司消息(GuruFocus 也寫沒有公司新聞)。空單回補天數約 10.7 天、short float 約 10%,回補要分很多天完成,單日買盤撐不住開盤後的高點;市值約 6 億美元,沒落在禁做名單。這型 DTC>5 且跳空 ≥2% 的,歷史上多在 10:30 後回落。只做日內。",
+   "entry": "10:30 ET 放空(開盤先確認 gap 仍 ≥+2%)",
+   "target": "收盤回補",
+   "stop": "進場價 +5%",
+   "backtest_note": "dtc_fade 次主力:逐日等權 +0.28R,每日限 2 筆"
+  }
+ ],
+ "no_trade_notes": "beatdip:HEI(HEI.A)財報營收、EPS 雙 beat,盤前 −5%、市值 >100 億,形狀合格,但此 setup 降級複驗中,且今日兩槽已滿,列為觀察。dtc_fade 其他形狀合格者:ALKS(DTC 9)與 TMC(DTC 8.2)當日有真消息,WOLF(DTC 9、short float 86%)軋空風險過高,跳過。beaten_squeeze_go:AAOI/APLD/CRDO 跌深且跳空 ≥5%,但 DTC<5 與 short float 條件之外,前瞻營收成長資料未確認,不列。contract_fade:STM 是真的數十億美元 AWS 合約,但 gap 只有 +8.6%,未達 ≥15%。"
 }
