@@ -686,6 +686,21 @@ def _build_data_for(td):
         },
     }
 
+def _carry_scanx(new, old):
+    """重建不得讓既有名字從 SCANX / dayResets 消失(2026-12-20:週末重掃後 Barchart 已不回
+    週四盤後列,12/18 的 PRGS/NEXT/SER/BB 等 18 檔從 SCANX 掉光,stocks 卻還在)。
+    只補「仍在 stocks、但本次各桶都沒有」的舊條目;本次有的以本次為準。"""
+    syms = set(new['stocks'])
+    have = {e['symbol'] for lst in new['scanx'].values() for e in lst}
+    for bucket, lst in (old.get('scanx') or {}).items():
+        add = [e for e in lst if e['symbol'] in syms and e['symbol'] not in have]
+        if add:
+            new['scanx'][bucket] = sorted(new['scanx'].get(bucket, []) + add, key=lambda e: -abs(e['chg']))
+    for sym, why in (old.get('dayResets') or {}).items():
+        if sym in syms:
+            new['dayResets'].setdefault(sym, why)
+
+
 # Write each target-date file. For older target dates (not the scan date) that
 # already exist, preserve any picks/rawGappers/scanx that were committed by a
 # previous scan — today's scan only refreshes the stocks/sessions data.
@@ -796,6 +811,7 @@ for td in sorted(target_dates_set):
                 for _key in ('rawGappers', 'rawGappersFilter'):
                     if not new_data.get(_key) and old.get(_key):
                         new_data[_key] = old[_key]
+            _carry_scanx(new_data, old)
         except Exception:
             pass
     # Skip writing empty stock files unless they're the scan date.
