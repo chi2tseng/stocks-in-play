@@ -1,8 +1,381 @@
 {
   "date": "2026-12-21",
-  "scanTime": "21:06",
-  "scanTimestamp": "2026-12-20T21:06",
+  "scanTime": "22:06",
+  "scanTimestamp": "2026-12-20T22:06",
   "stocks": {
+    "ARWR": {
+      "symbol": "ARWR",
+      "name": "Arrowhead Pharma",
+      "type": "FDA",
+      "earningsReaction": false,
+      "catalyst": "plozasiran 擴大適應症獲 FDA 優先審查,期限 2027/5/2;盤中跌 3.6%,盤後彈 4.4%",
+      "newsDetail": "> **今日漲因:** 盤後漲 **4.4%** 查無新消息;當天唯一大事是盤前公布 plozasiran 獲 **FDA 優先審查**。\n\nArrowhead 在 **07:30 ET** 公告,FDA 已受理 plozasiran 用於**嚴重高三酸甘油酯血症**的補充新藥申請,審查期限訂在 **2027 年 5 月 2 日**。這項申請走 FDA 的 STAR 試辦計畫,審查期六個月,一般案件要十個月,而且有機會比期限再早至少一個月有結果。\n\n申請依據是兩項三期試驗,共 **757 名**成人。第 12 個月時,用藥組三酸甘油酯中位數分別下降 **79%** 與 **81%**;合併分析中,急性胰臟炎發生率比安慰劑低 **78%**。安全性方面,用藥組血糖控制惡化的比率為 14%,高於安慰劑組的 9%。\n\n消息沒有撐住盤中股價:盤前 8 點一度報 47.89 美元,收盤反而跌 **3.6%** 至 44.77 美元。盤後報價很少,最後一筆是 17:56 ET 的 **46.75 美元**,參考性有限,不宜直接當成新利多。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=ARWR"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/ARWR"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-ARWR/news/"
+        }
+      ],
+      "publishedAt": "2026-12-18T07:30:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "Arrowhead 新聞稿(Business Wire/Yahoo)",
+          "url": "https://finance.yahoo.com/healthcare/articles/arrowhead-pharmaceuticals-announces-u-fda-123000625.html",
+          "publishedAt": "2026-12-18T07:30:00-05:00"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 46.75,
+          "chgPct": 4.42,
+          "volume": 1843771,
+          "session": "post",
+          "direction": "up",
+          "name": "Arrowhead Pharma",
+          "sessionDate": "2026-12-18",
+          "targetDate": "2026-12-21"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "up",
+      "last": 46.75,
+      "chgPct": 4.42,
+      "volume": 1843771,
+      "tv": {
+        "latestEPS": -3.04,
+        "consensusEPS": -1.52,
+        "priorYrEPS": -0.11,
+        "surpriseEPS_pct": -100.0,
+        "surpriseEPS_dollar": -1.52,
+        "latestRev_M": 37.79,
+        "consensusRev_M": 61.18,
+        "priorYrRev_M": 256.47,
+        "surpriseRev_pct": -38.23,
+        "yrYrRev_pct": -85.26533317736967,
+        "epsYoY_pct": -2663.6363636363635,
+        "epsEst_next4": [
+          -1.71,
+          -1.26,
+          -1.48,
+          -1.29
+        ],
+        "revEst_next4": [
+          48.03,
+          60.85,
+          66.18,
+          105.82
+        ],
+        "yoyBlock": "-2663.64% / -85.27%\n--------------------\n-877.27% / -81.81%\n-35.48% / -17.48%\n-8.82% / -12.05%\n+57.57% / +180.02%",
+        "chart": {
+          "quarters": [
+            "Q1 '22",
+            "Q2 '22",
+            "Q3 '22",
+            "Q4 '22",
+            "Q1 '23",
+            "Q2 '23",
+            "Q3 '23",
+            "Q4 '23",
+            "Q1 '24",
+            "Q2 '24",
+            "Q3 '24",
+            "Q4 '24"
+          ],
+          "eps_reported": [
+            -1.39,
+            2.75,
+            -1.26,
+            -0.11,
+            0.22,
+            -0.93,
+            -1.36,
+            -3.04,
+            null,
+            null,
+            null,
+            null
+          ],
+          "eps_estimate": [
+            -0.48,
+            -0.19,
+            -0.95,
+            -0.11,
+            0.04,
+            -1.09,
+            -1.28,
+            -1.52,
+            -1.71,
+            -1.26,
+            -1.48,
+            -1.29
+          ],
+          "rev_reported_M": [
+            2.5,
+            542.71,
+            27.77,
+            256.47,
+            264.03,
+            73.74,
+            75.25,
+            37.79,
+            null,
+            null,
+            null,
+            null
+          ],
+          "rev_estimate_M": [
+            69.05,
+            125.39,
+            46.83,
+            175.32,
+            213.94,
+            73.84,
+            44.17,
+            61.18,
+            48.03,
+            60.85,
+            66.18,
+            105.82
+          ],
+          "latest_idx": 7
+        },
+        "latestReportDate": null,
+        "nextReportDate": null,
+        "surpStale": true
+      },
+      "shortFloat": 10.52,
+      "shortRatio": 6.47,
+      "marketCap_M": 6330,
+      "floatShares_M": 133.07,
+      "perf1M": 3.85,
+      "perf3M": -34.92,
+      "perf6M": -45.4,
+      "perfYTD": -32.57,
+      "perf12M": -32.65,
+      "prevOhlcv": null
+    },
+    "XXI": {
+      "symbol": "XXI",
+      "name": "Twenty One Capital Inc Cl A",
+      "type": "momentum",
+      "earningsReaction": false,
+      "catalyst": "查無個股新聞;加密貨幣族群盤後齊漲(BLSH、ASST 同步)",
+      "newsDetail": null,
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=XXI"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/XXI"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-XXI/news/"
+        }
+      ],
+      "publishedAt": null,
+      "publishedTimezone": null,
+      "sources": null,
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 4.88,
+          "chgPct": 4.72,
+          "volume": 223446,
+          "session": "post",
+          "direction": "up",
+          "name": "Twenty One Capital Inc Cl A",
+          "sessionDate": "2026-12-18",
+          "targetDate": "2026-12-21"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "up",
+      "last": 4.88,
+      "chgPct": 4.72,
+      "volume": 223446,
+      "tv": null,
+      "shortFloat": 2.32,
+      "shortRatio": 4.14,
+      "marketCap_M": 3040,
+      "floatShares_M": 346.42,
+      "perf1M": 5.91,
+      "perf3M": -29.5,
+      "perf6M": -18.82,
+      "perfYTD": -46.8,
+      "perf12M": -56.16,
+      "prevOhlcv": null
+    },
+    "DSGN": {
+      "symbol": "DSGN",
+      "name": "Design Therapeutics Inc",
+      "type": "momentum",
+      "earningsReaction": false,
+      "catalyst": "查無公開消息;盤後報價稀疏,16:23 ET 出現 8.25 美元,較收盤 9.28 美元低 11%",
+      "newsDetail": null,
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=DSGN"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/DSGN"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-DSGN/news/"
+        }
+      ],
+      "publishedAt": null,
+      "publishedTimezone": null,
+      "sources": null,
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 8.25,
+          "chgPct": -11.1,
+          "volume": 529670,
+          "session": "post",
+          "direction": "down",
+          "name": "Design Therapeutics Inc",
+          "sessionDate": "2026-12-18",
+          "targetDate": "2026-12-21"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "down",
+      "last": 8.25,
+      "chgPct": -11.1,
+      "volume": 529670,
+      "tv": {
+        "latestEPS": -0.32,
+        "consensusEPS": -0.34,
+        "priorYrEPS": -0.3,
+        "surpriseEPS_pct": 6.99,
+        "surpriseEPS_dollar": 0.020000000000000018,
+        "latestRev_M": 0.0,
+        "consensusRev_M": 0.0,
+        "priorYrRev_M": 0.0,
+        "surpriseRev_pct": null,
+        "yrYrRev_pct": null,
+        "epsYoY_pct": -6.666666666666673,
+        "epsEst_next4": [
+          -0.4,
+          -0.35,
+          -0.38,
+          -0.39
+        ],
+        "revEst_next4": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yoyBlock": "-6.67% / N/M\n--------------------\n-48.15% / N/M\n-20.69% / N/M\n-18.75% / N/M\n-21.88% / N/M",
+        "chart": {
+          "quarters": [
+            "Q4 '21",
+            "Q1 '22",
+            "Q2 '22",
+            "Q3 '22",
+            "Q4 '22",
+            "Q1 '23",
+            "Q2 '23",
+            "Q3 '23",
+            "Q4 '23",
+            "Q1 '24",
+            "Q2 '24",
+            "Q3 '24"
+          ],
+          "eps_reported": [
+            -0.24,
+            -0.31,
+            -0.34,
+            -0.3,
+            -0.27,
+            -0.29,
+            -0.32,
+            -0.32,
+            null,
+            null,
+            null,
+            null
+          ],
+          "eps_estimate": [
+            -0.27,
+            -0.28,
+            -0.33,
+            -0.34,
+            -0.35,
+            -0.33,
+            -0.34,
+            -0.34,
+            -0.4,
+            -0.35,
+            -0.38,
+            -0.39
+          ],
+          "rev_reported_M": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "rev_estimate_M": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "latest_idx": 7
+        },
+        "latestReportDate": null,
+        "nextReportDate": null,
+        "surpStale": true
+      },
+      "shortFloat": 16.96,
+      "shortRatio": 11.61,
+      "marketCap_M": 594.26,
+      "floatShares_M": 35.38,
+      "perf1M": -2.01,
+      "perf3M": -26.06,
+      "perf6M": -32.26,
+      "perfYTD": -1.07,
+      "perf12M": 3,
+      "prevOhlcv": null
+    },
     "JUNS": {
       "symbol": "JUNS",
       "name": "Jupiter Neurosciences Inc",
@@ -175,25 +548,25 @@
       "perf12M": -96.19,
       "prevOhlcv": null
     },
-    "XXI": {
-      "symbol": "XXI",
-      "name": "Twenty One Capital Inc Cl A",
+    "TKLF": {
+      "symbol": "TKLF",
+      "name": "Tokyo Lifestyle Ltd ADR",
       "type": "momentum",
       "earningsReaction": false,
-      "catalyst": "查無個股新聞;加密貨幣族群盤後齊漲(BLSH、ASST 同步)",
+      "catalyst": "查無盤後新消息;週五收盤漲 52% 後,盤後回吐 4.1%",
       "newsDetail": null,
       "newsLinks": [
         {
           "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=XXI"
+          "url": "https://finviz.com/quote.ashx?t=TKLF"
         },
         {
           "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/XXI"
+          "url": "https://finance.yahoo.com/quote/TKLF"
         },
         {
           "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-XXI/news/"
+          "url": "https://www.tradingview.com/symbols/NASDAQ-TKLF/news/"
         }
       ],
       "publishedAt": null,
@@ -203,31 +576,783 @@
       "milanAnalysis": null,
       "sessions": [
         {
-          "last": 4.88,
-          "chgPct": 4.72,
-          "volume": 223446,
+          "last": 2.11,
+          "chgPct": -4.09,
+          "volume": 547720,
+          "session": "post",
+          "direction": "down",
+          "name": "Tokyo Lifestyle Ltd ADR",
+          "sessionDate": "2026-12-18",
+          "targetDate": "2026-12-21"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "down",
+      "last": 2.11,
+      "chgPct": -4.09,
+      "volume": 547720,
+      "tv": null,
+      "shortFloat": 3.81,
+      "shortRatio": 12.02,
+      "marketCap_M": 9.31,
+      "floatShares_M": 4,
+      "perf1M": 52.78,
+      "perf3M": 28.28,
+      "perf6M": 5.52,
+      "perfYTD": -28.34,
+      "perf12M": -15.71,
+      "prevOhlcv": null
+    },
+    "OLN": {
+      "symbol": "OLN",
+      "name": "Olin Corp",
+      "type": "M&A",
+      "earningsReaction": false,
+      "catalyst": "與 Huntsman 合併監管全過關,預計 1/4 完成;盤後跌 4.1% 查無新利空",
+      "newsDetail": "> **今日跌因:** 盤後跌 **4.1%** 查無新利空;當天消息是與 Huntsman 合併預計 **1/4** 完成。\n\n兩家公司在 **08:00 ET** 宣布,監管核准已全部到手,合併預計 2027 年 1 月 4 日完成,仍須符合一般交割條件。新公司叫 OlinHuntsman,**1 月 5 日**起改用代號 **OHN** 交易,預期綜效超過 **4 億美元**,並以降低負債為優先。\n\n這則消息盤前就已公布,當天收盤 14.01 美元,只小跌 0.3%。盤後報價稀疏,16:44 ET 才從 14.10 美元掉到 **13.43 美元**,之後沒有再動。這段時間沒找到公司新公告,無法確認下跌原因。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=OLN"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/OLN"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-OLN/news/"
+        }
+      ],
+      "publishedAt": "2026-12-18T08:00:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "Olin/Huntsman 新聞稿(PR Newswire/Yahoo)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/olin-huntsman-announce-expected-january-130000243.html",
+          "publishedAt": "2026-12-18T08:00:00-05:00"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 13.43,
+          "chgPct": -4.14,
+          "volume": 337667,
+          "session": "post",
+          "direction": "down",
+          "name": "Olin Corp",
+          "sessionDate": "2026-12-18",
+          "targetDate": "2026-12-21"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "down",
+      "last": 13.43,
+      "chgPct": -4.14,
+      "volume": 337667,
+      "tv": {
+        "latestEPS": 0.26,
+        "consensusEPS": 0.15,
+        "priorYrEPS": 0.4,
+        "surpriseEPS_pct": 79.58,
+        "surpriseEPS_dollar": 0.11000000000000001,
+        "latestRev_M": 1750.0,
+        "consensusRev_M": 1830.0,
+        "priorYrRev_M": 1710.0,
+        "surpriseRev_pct": -4.69,
+        "yrYrRev_pct": 2.3391812865497075,
+        "epsYoY_pct": -35.0,
+        "epsEst_next4": [
+          -0.45,
+          -0.2,
+          0.18,
+          0.28
+        ],
+        "revEst_next4": [
+          1720.0,
+          1710.0,
+          1840.0,
+          1880.0
+        ],
+        "yoyBlock": "-35.00% / +2.34%\n--------------------\n+22.41% / +2.99%\n+39.39% / +8.23%\n+157.14% / +5.75%\n+7.69% / +7.43%",
+        "chart": {
+          "quarters": [
+            "Q4 '21",
+            "Q1 '22",
+            "Q2 '22",
+            "Q3 '22",
+            "Q4 '22",
+            "Q1 '23",
+            "Q2 '23",
+            "Q3 '23",
+            "Q4 '23",
+            "Q1 '24",
+            "Q2 '24",
+            "Q3 '24"
+          ],
+          "eps_reported": [
+            0.18,
+            0.04,
+            0.05,
+            0.4,
+            -0.58,
+            -0.33,
+            0.07,
+            0.26,
+            null,
+            null,
+            null,
+            null
+          ],
+          "eps_estimate": [
+            -0.03,
+            -0.1,
+            0.01,
+            0.08,
+            -0.64,
+            -0.68,
+            0.13,
+            0.15,
+            -0.45,
+            -0.2,
+            0.18,
+            0.28
+          ],
+          "rev_reported_M": [
+            1670.0,
+            1640.0,
+            1760.0,
+            1710.0,
+            1670.0,
+            1580.0,
+            1740.0,
+            1750.0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "rev_estimate_M": [
+            1550.0,
+            1580.0,
+            1660.0,
+            1730.0,
+            1540.0,
+            1620.0,
+            1810.0,
+            1830.0,
+            1720.0,
+            1710.0,
+            1840.0,
+            1880.0
+          ],
+          "latest_idx": 7
+        },
+        "latestReportDate": null,
+        "nextReportDate": null,
+        "surpStale": true
+      },
+      "shortFloat": 12.55,
+      "shortRatio": 3.62,
+      "marketCap_M": 1600,
+      "floatShares_M": 113.51,
+      "perf1M": -14.36,
+      "perf3M": -15.3,
+      "perf6M": -34.96,
+      "perfYTD": -32.74,
+      "perf12M": -31.89,
+      "prevOhlcv": null
+    },
+    "GEOS": {
+      "symbol": "GEOS",
+      "name": "Geospace Technologie",
+      "type": "momentum",
+      "earningsReaction": false,
+      "catalyst": "查無公開消息;盤後僅零星報價,最後 2.11 美元,較收盤 2.25 美元低 6%",
+      "newsDetail": null,
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=GEOS"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/GEOS"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-GEOS/news/"
+        }
+      ],
+      "publishedAt": null,
+      "publishedTimezone": null,
+      "sources": null,
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 2.11,
+          "chgPct": -6.09,
+          "volume": 112621,
+          "session": "post",
+          "direction": "down",
+          "name": "Geospace Technologie",
+          "sessionDate": "2026-12-18",
+          "targetDate": "2026-12-21"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "down",
+      "last": 2.11,
+      "chgPct": -6.09,
+      "volume": 112621,
+      "tv": {
+        "latestEPS": -0.01,
+        "consensusEPS": null,
+        "priorYrEPS": null,
+        "surpriseEPS_pct": null,
+        "surpriseEPS_dollar": null,
+        "latestRev_M": 95.81,
+        "consensusRev_M": 82.28,
+        "priorYrRev_M": null,
+        "surpriseRev_pct": 16.44,
+        "yrYrRev_pct": null,
+        "epsYoY_pct": null,
+        "epsEst_next4": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "revEst_next4": [
+          97.56,
+          122.7,
+          null,
+          null
+        ],
+        "yoyBlock": "N/M / N/M\n--------------------",
+        "chart": {
+          "quarters": [],
+          "eps_reported": [
+            -4.32,
+            -1.45,
+            -0.01,
+            null,
+            null
+          ],
+          "eps_estimate": [
+            -1.6,
+            -0.79,
+            null,
+            null,
+            null
+          ],
+          "rev_reported_M": [
+            73.72,
+            75.75,
+            95.81,
+            null,
+            null
+          ],
+          "rev_estimate_M": [
+            60.4,
+            74.31,
+            82.28,
+            97.56,
+            122.7
+          ],
+          "latest_idx": 2
+        },
+        "latestReportDate": null,
+        "nextReportDate": null,
+        "surpStale": true
+      },
+      "shortFloat": 3.91,
+      "shortRatio": 4.6,
+      "marketCap_M": 29.11,
+      "floatShares_M": 12.55,
+      "perf1M": -32.02,
+      "perf3M": -56.9,
+      "perf6M": -67.81,
+      "perfYTD": -86.69,
+      "perf12M": -85.4,
+      "prevOhlcv": null
+    },
+    "BLSH": {
+      "symbol": "BLSH",
+      "name": "Bullish Ord Shs",
+      "type": "momentum",
+      "earningsReaction": false,
+      "catalyst": "查無個股新聞;加密貨幣族群盤後齊漲(XXI、ASST 同步)",
+      "newsDetail": null,
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=BLSH"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/BLSH"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-BLSH/news/"
+        }
+      ],
+      "publishedAt": null,
+      "publishedTimezone": null,
+      "sources": null,
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 25.4,
+          "chgPct": 4.92,
+          "volume": 156993,
           "session": "post",
           "direction": "up",
-          "name": "Twenty One Capital Inc Cl A",
+          "name": "Bullish Ord Shs",
           "sessionDate": "2026-12-18",
           "targetDate": "2026-12-21"
         }
       ],
       "primarySession": "post",
       "primaryDirection": "up",
-      "last": 4.88,
-      "chgPct": 4.72,
-      "volume": 223446,
-      "tv": null,
-      "shortFloat": 2.32,
-      "shortRatio": 4.14,
-      "marketCap_M": 3040,
-      "floatShares_M": 346.42,
-      "perf1M": 5.91,
-      "perf3M": -29.5,
-      "perf6M": -18.82,
-      "perfYTD": -46.8,
-      "perf12M": -56.16,
+      "last": 25.4,
+      "chgPct": 4.92,
+      "volume": 156993,
+      "tv": {
+        "latestEPS": 0.12,
+        "consensusEPS": 0.08,
+        "priorYrEPS": 0.1,
+        "surpriseEPS_pct": 48.44,
+        "surpriseEPS_dollar": 0.039999999999999994,
+        "latestRev_M": 84.4,
+        "consensusRev_M": 79.82,
+        "priorYrRev_M": 76.5,
+        "surpriseRev_pct": 5.74,
+        "yrYrRev_pct": 10.326797385620923,
+        "epsYoY_pct": 19.99999999999999,
+        "epsEst_next4": [
+          0.11,
+          0.29,
+          0.33,
+          0.35
+        ],
+        "revEst_next4": [
+          85.79,
+          92.09,
+          98.3,
+          100.17
+        ],
+        "yoyBlock": "+20.00% / +10.33%\n--------------------\n-45.00% / -7.26%\n+0.00% / -0.77%\n+266.67% / +6.16%\n+191.67% / +18.68%",
+        "chart": {
+          "quarters": [
+            "Q1 '25",
+            "Q2 '25",
+            "Q3 '25",
+            "Q4 '25",
+            "Q1 '26",
+            "Q2 '26",
+            "Q3 '26",
+            "Q4 '26",
+            "Q1 '27",
+            "Q2 '27",
+            "Q3 '27"
+          ],
+          "eps_reported": [
+            0.07,
+            -0.05,
+            0.1,
+            0.2,
+            0.29,
+            0.09,
+            0.12,
+            null,
+            null,
+            null,
+            null
+          ],
+          "eps_estimate": [
+            null,
+            -0.03,
+            0.1,
+            0.15,
+            0.15,
+            0.09,
+            0.08,
+            0.11,
+            0.29,
+            0.33,
+            0.35
+          ],
+          "rev_reported_M": [
+            71.33,
+            57.0,
+            76.5,
+            92.51,
+            92.8,
+            92.6,
+            84.4,
+            null,
+            null,
+            null,
+            null
+          ],
+          "rev_estimate_M": [
+            null,
+            56.08,
+            72.92,
+            87.58,
+            94.95,
+            87.42,
+            79.82,
+            85.79,
+            92.09,
+            98.3,
+            100.17
+          ],
+          "latest_idx": 6
+        },
+        "latestReportDate": null,
+        "nextReportDate": null,
+        "surpStale": true
+      },
+      "shortFloat": 14.59,
+      "shortRatio": 3.52,
+      "marketCap_M": 3640,
+      "floatShares_M": 38.42,
+      "perf1M": 18.91,
+      "perf3M": -39.69,
+      "perf6M": -3.51,
+      "perfYTD": -36.07,
+      "perf12M": -43.54,
+      "prevOhlcv": null
+    },
+    "NAVI": {
+      "symbol": "NAVI",
+      "name": "Navient Holdings Inc",
+      "type": "news",
+      "earningsReaction": false,
+      "catalyst": "董事會加碼 1 億美元庫藏股授權,盤後漲 5.9%",
+      "newsDetail": "> **今日漲因:** 董事會加碼 **1 億美元**庫藏股授權,盤後漲約 **5.9%** 至 5.78 美元。\n\nNavient 在 **17:00 ET** 公告,新授權立即生效。原本 2021 年 12 月通過的計畫,到今年 9 月底還剩約 **6,400 萬美元**,兩項授權都沒有到期日。公司可從公開市場買回,也可採私下議價或加速買回。\n\n執行長 Edward Bramson 表示,公司會繼續投資 Earnest 業務,同時管理既有貸款組合、維持流動性。授權只是上限,不代表一定會買滿。\n\n股價收在 5.46 美元,公告後首筆報價即跳到 5.66 美元,時間吻合。另查 S&P 近期新聞稿標題,沒有看到 Navient 納入指數。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=NAVI"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/NAVI"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-NAVI/news/"
+        }
+      ],
+      "publishedAt": "2026-12-18T17:00:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "Navient 新聞稿(GlobeNewswire/Yahoo)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/navient-announces-additional-100-million-220000414.html",
+          "publishedAt": "2026-12-18T17:00:00-05:00"
+        },
+        {
+          "label": "S&P Global 新聞稿清單",
+          "url": "https://press.spglobal.com/",
+          "publishedAt": ""
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 5.78,
+          "chgPct": 5.87,
+          "volume": 2302582,
+          "session": "post",
+          "direction": "up",
+          "name": "Navient Holdings Inc",
+          "sessionDate": "2026-12-18",
+          "targetDate": "2026-12-21"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "up",
+      "last": 5.78,
+      "chgPct": 5.87,
+      "volume": 2302582,
+      "tv": {
+        "latestEPS": 0.03,
+        "consensusEPS": 0.13,
+        "priorYrEPS": -0.84,
+        "surpriseEPS_pct": -76.4,
+        "surpriseEPS_dollar": -0.1,
+        "latestRev_M": 308.0,
+        "consensusRev_M": 144.92,
+        "priorYrRev_M": 161.0,
+        "surpriseRev_pct": 112.53,
+        "yrYrRev_pct": 91.30434782608695,
+        "epsYoY_pct": 103.57142857142858,
+        "epsEst_next4": [
+          0.11,
+          0.13,
+          0.17,
+          0.29
+        ],
+        "revEst_next4": [
+          136.69,
+          139.06,
+          144.05,
+          173.74
+        ],
+        "yoyBlock": "+103.57% / +91.30%\n--------------------\n+450.00% / -5.08%\n-35.00% / -2.07%\n-41.38% / -2.01%\n+866.67% / -43.59%",
+        "chart": {
+          "quarters": [
+            "Q4 '21",
+            "Q1 '22",
+            "Q2 '22",
+            "Q3 '22",
+            "Q4 '22",
+            "Q1 '23",
+            "Q2 '23",
+            "Q3 '23",
+            "Q4 '23",
+            "Q1 '24",
+            "Q2 '24",
+            "Q3 '24"
+          ],
+          "eps_reported": [
+            -0.24,
+            0.25,
+            0.2,
+            -0.84,
+            0.02,
+            0.2,
+            0.29,
+            0.03,
+            null,
+            null,
+            null,
+            null
+          ],
+          "eps_estimate": [
+            0.22,
+            0.2,
+            0.27,
+            0.18,
+            0.31,
+            0.16,
+            0.2,
+            0.13,
+            0.11,
+            0.13,
+            0.17,
+            0.29
+          ],
+          "rev_reported_M": [
+            223.0,
+            195.0,
+            156.0,
+            161.0,
+            144.0,
+            142.0,
+            147.0,
+            308.0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "rev_estimate_M": [
+            223.45,
+            179.35,
+            163.59,
+            164.57,
+            159.82,
+            141.93,
+            141.86,
+            144.92,
+            136.69,
+            139.06,
+            144.05,
+            173.74
+          ],
+          "latest_idx": 7
+        },
+        "latestReportDate": null,
+        "nextReportDate": null,
+        "surpStale": true
+      },
+      "shortFloat": 14.73,
+      "shortRatio": 6.88,
+      "marketCap_M": 507.14,
+      "floatShares_M": 91.6,
+      "perf1M": -7.77,
+      "perf3M": -42.95,
+      "perf6M": -30.62,
+      "perfYTD": -58,
+      "perf12M": -58.89,
+      "prevOhlcv": null
+    },
+    "ANGX": {
+      "symbol": "ANGX",
+      "name": "Angel Studios Inc Cl A",
+      "type": "news",
+      "earningsReaction": false,
+      "catalyst": "董事 Sarowitz 兩天買進 62 萬股、約 267 萬美元,申報後盤後漲 4.7%",
+      "newsDetail": "> **今日漲因:** 董事 Steven Sarowitz 申報買進約 **267 萬美元**自家股票,盤後漲約 **4.7%**。\n\n申報文件在 **17:46 ET** 送出。Sarowitz 在 12/16 買進 228,330 股,均價 4.065 美元;12/17 再買 394,306 股,均價 4.427 美元,兩天合計 **622,636 股**。\n\n股價收在 4.69 美元,申報送出的同一分鐘跳到 **5.07 美元**,最後約 4.91 美元,時間點相當吻合。要留意的是,這是前兩天已經完成的買進,成本低於目前股價,不是公司營運有新消息。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=ANGX"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/ANGX"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-ANGX/news/"
+        }
+      ],
+      "publishedAt": "2026-12-18T17:46:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "Form 4(StockTitan 轉載)",
+          "url": "https://www.stocktitan.net/sec-filings/ANGX/form-4-angel-studios-inc-insider-trading-activity-dcb04cbda364.html",
+          "publishedAt": "2026-12-18T17:46:00-05:00"
+        },
+        {
+          "label": "MT Newswires/Yahoo",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/angel-studios-insider-bought-shares-225332433.html",
+          "publishedAt": "2026-12-18T17:53:32-05:00"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 4.91,
+          "chgPct": 4.69,
+          "volume": 469876,
+          "session": "post",
+          "direction": "up",
+          "name": "Angel Studios Inc Cl A",
+          "sessionDate": "2026-12-18",
+          "targetDate": "2026-12-21"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "up",
+      "last": 4.91,
+      "chgPct": 4.69,
+      "volume": 469876,
+      "tv": {
+        "latestEPS": -0.03,
+        "consensusEPS": -0.07,
+        "priorYrEPS": -0.25,
+        "surpriseEPS_pct": 62.33,
+        "surpriseEPS_dollar": 0.04000000000000001,
+        "latestRev_M": 159.0,
+        "consensusRev_M": 140.35,
+        "priorYrRev_M": 76.54,
+        "surpriseRev_pct": 13.29,
+        "yrYrRev_pct": 107.73451789913769,
+        "epsYoY_pct": 88.0,
+        "epsEst_next4": [
+          -0.12,
+          -0.04,
+          -0.06,
+          -0.04
+        ],
+        "revEst_next4": [
+          157.99,
+          157.97,
+          152.83,
+          176.37
+        ],
+        "yoyBlock": "+88.00% / +107.73%\n--------------------\n+74.47% / +43.72%\n+50.00% / +37.23%\n+53.85% / +36.81%\n-33.33% / +10.92%",
+        "chart": {
+          "quarters": [
+            "Q2 '25",
+            "Q3 '25",
+            "Q4 '25",
+            "Q1 '26",
+            "Q2 '26",
+            "Q3 '26",
+            "Q4 '26",
+            "Q1 '27",
+            "Q2 '27",
+            "Q3 '27"
+          ],
+          "eps_reported": [
+            -0.57,
+            -0.25,
+            -0.47,
+            -0.08,
+            -0.13,
+            -0.03,
+            null,
+            null,
+            null,
+            null
+          ],
+          "eps_estimate": [
+            null,
+            -0.26,
+            -0.22,
+            -0.13,
+            -0.14,
+            -0.07,
+            -0.12,
+            -0.04,
+            -0.06,
+            -0.04
+          ],
+          "rev_reported_M": [
+            87.64,
+            76.54,
+            109.93,
+            115.11,
+            111.71,
+            159.0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "rev_estimate_M": [
+            null,
+            71.6,
+            94.7,
+            107.67,
+            109.67,
+            140.35,
+            157.99,
+            157.97,
+            152.83,
+            176.37
+          ],
+          "latest_idx": 5
+        },
+        "latestReportDate": null,
+        "nextReportDate": null,
+        "surpStale": true
+      },
+      "shortFloat": 8.03,
+      "shortRatio": 3.3,
+      "marketCap_M": 921.62,
+      "floatShares_M": 92.33,
+      "perf1M": 11.14,
+      "perf3M": -10.15,
+      "perf6M": 52.27,
+      "perfYTD": 0.43,
+      "perf12M": -10.84,
       "prevOhlcv": null
     },
     "ASST": {
@@ -507,807 +1632,6 @@
       "perf12M": -63.77,
       "prevOhlcv": null
     },
-    "DSGN": {
-      "symbol": "DSGN",
-      "name": "Design Therapeutics Inc",
-      "type": "momentum",
-      "earningsReaction": false,
-      "catalyst": "查無公開消息;盤後報價稀疏,16:23 ET 出現 8.25 美元,較收盤 9.28 美元低 11%",
-      "newsDetail": null,
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=DSGN"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/DSGN"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-DSGN/news/"
-        }
-      ],
-      "publishedAt": null,
-      "publishedTimezone": null,
-      "sources": null,
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 8.25,
-          "chgPct": -11.1,
-          "volume": 529670,
-          "session": "post",
-          "direction": "down",
-          "name": "Design Therapeutics Inc",
-          "sessionDate": "2026-12-18",
-          "targetDate": "2026-12-21"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "down",
-      "last": 8.25,
-      "chgPct": -11.1,
-      "volume": 529670,
-      "tv": {
-        "latestEPS": -0.32,
-        "consensusEPS": -0.34,
-        "priorYrEPS": -0.3,
-        "surpriseEPS_pct": 6.99,
-        "surpriseEPS_dollar": 0.020000000000000018,
-        "latestRev_M": 0.0,
-        "consensusRev_M": 0.0,
-        "priorYrRev_M": 0.0,
-        "surpriseRev_pct": null,
-        "yrYrRev_pct": null,
-        "epsYoY_pct": -6.666666666666673,
-        "epsEst_next4": [
-          -0.4,
-          -0.35,
-          -0.38,
-          -0.39
-        ],
-        "revEst_next4": [
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "yoyBlock": "-6.67% / N/M\n--------------------\n-48.15% / N/M\n-20.69% / N/M\n-18.75% / N/M\n-21.88% / N/M",
-        "chart": {
-          "quarters": [
-            "Q4 '21",
-            "Q1 '22",
-            "Q2 '22",
-            "Q3 '22",
-            "Q4 '22",
-            "Q1 '23",
-            "Q2 '23",
-            "Q3 '23",
-            "Q4 '23",
-            "Q1 '24",
-            "Q2 '24",
-            "Q3 '24"
-          ],
-          "eps_reported": [
-            -0.24,
-            -0.31,
-            -0.34,
-            -0.3,
-            -0.27,
-            -0.29,
-            -0.32,
-            -0.32,
-            null,
-            null,
-            null,
-            null
-          ],
-          "eps_estimate": [
-            -0.27,
-            -0.28,
-            -0.33,
-            -0.34,
-            -0.35,
-            -0.33,
-            -0.34,
-            -0.34,
-            -0.4,
-            -0.35,
-            -0.38,
-            -0.39
-          ],
-          "rev_reported_M": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            null,
-            null,
-            null,
-            null
-          ],
-          "rev_estimate_M": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "latest_idx": 7
-        },
-        "latestReportDate": null,
-        "nextReportDate": null,
-        "surpStale": true
-      },
-      "shortFloat": 16.96,
-      "shortRatio": 11.61,
-      "marketCap_M": 594.26,
-      "floatShares_M": 35.38,
-      "perf1M": -2.01,
-      "perf3M": -26.06,
-      "perf6M": -32.26,
-      "perfYTD": -1.07,
-      "perf12M": 3,
-      "prevOhlcv": null
-    },
-    "OLN": {
-      "symbol": "OLN",
-      "name": "Olin Corp",
-      "type": "M&A",
-      "earningsReaction": false,
-      "catalyst": "與 Huntsman 合併監管全過關,預計 1/4 完成;盤後跌 4.1% 查無新利空",
-      "newsDetail": "> **今日跌因:** 盤後跌 **4.1%** 查無新利空;當天消息是與 Huntsman 合併預計 **1/4** 完成。\n\n兩家公司在 **08:00 ET** 宣布,監管核准已全部到手,合併預計 2027 年 1 月 4 日完成,仍須符合一般交割條件。新公司叫 OlinHuntsman,**1 月 5 日**起改用代號 **OHN** 交易,預期綜效超過 **4 億美元**,並以降低負債為優先。\n\n這則消息盤前就已公布,當天收盤 14.01 美元,只小跌 0.3%。盤後報價稀疏,16:44 ET 才從 14.10 美元掉到 **13.43 美元**,之後沒有再動。這段時間沒找到公司新公告,無法確認下跌原因。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=OLN"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/OLN"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-OLN/news/"
-        }
-      ],
-      "publishedAt": "2026-12-18T08:00:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "Olin/Huntsman 新聞稿(PR Newswire/Yahoo)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/olin-huntsman-announce-expected-january-130000243.html",
-          "publishedAt": "2026-12-18T08:00:00-05:00"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 13.43,
-          "chgPct": -4.14,
-          "volume": 337667,
-          "session": "post",
-          "direction": "down",
-          "name": "Olin Corp",
-          "sessionDate": "2026-12-18",
-          "targetDate": "2026-12-21"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "down",
-      "last": 13.43,
-      "chgPct": -4.14,
-      "volume": 337667,
-      "tv": {
-        "latestEPS": 0.26,
-        "consensusEPS": 0.15,
-        "priorYrEPS": 0.4,
-        "surpriseEPS_pct": 79.58,
-        "surpriseEPS_dollar": 0.11000000000000001,
-        "latestRev_M": 1750.0,
-        "consensusRev_M": 1830.0,
-        "priorYrRev_M": 1710.0,
-        "surpriseRev_pct": -4.69,
-        "yrYrRev_pct": 2.3391812865497075,
-        "epsYoY_pct": -35.0,
-        "epsEst_next4": [
-          -0.45,
-          -0.2,
-          0.18,
-          0.28
-        ],
-        "revEst_next4": [
-          1720.0,
-          1710.0,
-          1840.0,
-          1880.0
-        ],
-        "yoyBlock": "-35.00% / +2.34%\n--------------------\n+22.41% / +2.99%\n+39.39% / +8.23%\n+157.14% / +5.75%\n+7.69% / +7.43%",
-        "chart": {
-          "quarters": [
-            "Q4 '21",
-            "Q1 '22",
-            "Q2 '22",
-            "Q3 '22",
-            "Q4 '22",
-            "Q1 '23",
-            "Q2 '23",
-            "Q3 '23",
-            "Q4 '23",
-            "Q1 '24",
-            "Q2 '24",
-            "Q3 '24"
-          ],
-          "eps_reported": [
-            0.18,
-            0.04,
-            0.05,
-            0.4,
-            -0.58,
-            -0.33,
-            0.07,
-            0.26,
-            null,
-            null,
-            null,
-            null
-          ],
-          "eps_estimate": [
-            -0.03,
-            -0.1,
-            0.01,
-            0.08,
-            -0.64,
-            -0.68,
-            0.13,
-            0.15,
-            -0.45,
-            -0.2,
-            0.18,
-            0.28
-          ],
-          "rev_reported_M": [
-            1670.0,
-            1640.0,
-            1760.0,
-            1710.0,
-            1670.0,
-            1580.0,
-            1740.0,
-            1750.0,
-            null,
-            null,
-            null,
-            null
-          ],
-          "rev_estimate_M": [
-            1550.0,
-            1580.0,
-            1660.0,
-            1730.0,
-            1540.0,
-            1620.0,
-            1810.0,
-            1830.0,
-            1720.0,
-            1710.0,
-            1840.0,
-            1880.0
-          ],
-          "latest_idx": 7
-        },
-        "latestReportDate": null,
-        "nextReportDate": null,
-        "surpStale": true
-      },
-      "shortFloat": 12.55,
-      "shortRatio": 3.62,
-      "marketCap_M": 1600,
-      "floatShares_M": 113.51,
-      "perf1M": -14.36,
-      "perf3M": -15.3,
-      "perf6M": -34.96,
-      "perfYTD": -32.74,
-      "perf12M": -31.89,
-      "prevOhlcv": null
-    },
-    "ARWR": {
-      "symbol": "ARWR",
-      "name": "Arrowhead Pharma",
-      "type": "FDA",
-      "earningsReaction": false,
-      "catalyst": "plozasiran 擴大適應症獲 FDA 優先審查,期限 2027/5/2;盤中跌 3.6%,盤後彈 4.4%",
-      "newsDetail": "> **今日漲因:** 盤後漲 **4.4%** 查無新消息;當天唯一大事是盤前公布 plozasiran 獲 **FDA 優先審查**。\n\nArrowhead 在 **07:30 ET** 公告,FDA 已受理 plozasiran 用於**嚴重高三酸甘油酯血症**的補充新藥申請,審查期限訂在 **2027 年 5 月 2 日**。這項申請走 FDA 的 STAR 試辦計畫,審查期六個月,一般案件要十個月,而且有機會比期限再早至少一個月有結果。\n\n申請依據是兩項三期試驗,共 **757 名**成人。第 12 個月時,用藥組三酸甘油酯中位數分別下降 **79%** 與 **81%**;合併分析中,急性胰臟炎發生率比安慰劑低 **78%**。安全性方面,用藥組血糖控制惡化的比率為 14%,高於安慰劑組的 9%。\n\n消息沒有撐住盤中股價:盤前 8 點一度報 47.89 美元,收盤反而跌 **3.6%** 至 44.77 美元。盤後報價很少,最後一筆是 17:56 ET 的 **46.75 美元**,參考性有限,不宜直接當成新利多。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=ARWR"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/ARWR"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-ARWR/news/"
-        }
-      ],
-      "publishedAt": "2026-12-18T07:30:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "Arrowhead 新聞稿(Business Wire/Yahoo)",
-          "url": "https://finance.yahoo.com/healthcare/articles/arrowhead-pharmaceuticals-announces-u-fda-123000625.html",
-          "publishedAt": "2026-12-18T07:30:00-05:00"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 46.75,
-          "chgPct": 4.42,
-          "volume": 1843771,
-          "session": "post",
-          "direction": "up",
-          "name": "Arrowhead Pharma",
-          "sessionDate": "2026-12-18",
-          "targetDate": "2026-12-21"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "up",
-      "last": 46.75,
-      "chgPct": 4.42,
-      "volume": 1843771,
-      "tv": {
-        "latestEPS": -3.04,
-        "consensusEPS": -1.52,
-        "priorYrEPS": -0.11,
-        "surpriseEPS_pct": -100.0,
-        "surpriseEPS_dollar": -1.52,
-        "latestRev_M": 37.79,
-        "consensusRev_M": 61.18,
-        "priorYrRev_M": 256.47,
-        "surpriseRev_pct": -38.23,
-        "yrYrRev_pct": -85.26533317736967,
-        "epsYoY_pct": -2663.6363636363635,
-        "epsEst_next4": [
-          -1.71,
-          -1.26,
-          -1.48,
-          -1.29
-        ],
-        "revEst_next4": [
-          48.03,
-          60.85,
-          66.18,
-          105.82
-        ],
-        "yoyBlock": "-2663.64% / -85.27%\n--------------------\n-877.27% / -81.81%\n-35.48% / -17.48%\n-8.82% / -12.05%\n+57.57% / +180.02%",
-        "chart": {
-          "quarters": [
-            "Q1 '22",
-            "Q2 '22",
-            "Q3 '22",
-            "Q4 '22",
-            "Q1 '23",
-            "Q2 '23",
-            "Q3 '23",
-            "Q4 '23",
-            "Q1 '24",
-            "Q2 '24",
-            "Q3 '24",
-            "Q4 '24"
-          ],
-          "eps_reported": [
-            -1.39,
-            2.75,
-            -1.26,
-            -0.11,
-            0.22,
-            -0.93,
-            -1.36,
-            -3.04,
-            null,
-            null,
-            null,
-            null
-          ],
-          "eps_estimate": [
-            -0.48,
-            -0.19,
-            -0.95,
-            -0.11,
-            0.04,
-            -1.09,
-            -1.28,
-            -1.52,
-            -1.71,
-            -1.26,
-            -1.48,
-            -1.29
-          ],
-          "rev_reported_M": [
-            2.5,
-            542.71,
-            27.77,
-            256.47,
-            264.03,
-            73.74,
-            75.25,
-            37.79,
-            null,
-            null,
-            null,
-            null
-          ],
-          "rev_estimate_M": [
-            69.05,
-            125.39,
-            46.83,
-            175.32,
-            213.94,
-            73.84,
-            44.17,
-            61.18,
-            48.03,
-            60.85,
-            66.18,
-            105.82
-          ],
-          "latest_idx": 7
-        },
-        "latestReportDate": null,
-        "nextReportDate": null,
-        "surpStale": true
-      },
-      "shortFloat": 10.52,
-      "shortRatio": 6.47,
-      "marketCap_M": 6330,
-      "floatShares_M": 133.07,
-      "perf1M": 3.85,
-      "perf3M": -34.92,
-      "perf6M": -45.4,
-      "perfYTD": -32.57,
-      "perf12M": -32.65,
-      "prevOhlcv": null
-    },
-    "BLSH": {
-      "symbol": "BLSH",
-      "name": "Bullish Ord Shs",
-      "type": "momentum",
-      "earningsReaction": false,
-      "catalyst": "查無個股新聞;加密貨幣族群盤後齊漲(XXI、ASST 同步)",
-      "newsDetail": null,
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=BLSH"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/BLSH"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-BLSH/news/"
-        }
-      ],
-      "publishedAt": null,
-      "publishedTimezone": null,
-      "sources": null,
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 25.4,
-          "chgPct": 4.92,
-          "volume": 156993,
-          "session": "post",
-          "direction": "up",
-          "name": "Bullish Ord Shs",
-          "sessionDate": "2026-12-18",
-          "targetDate": "2026-12-21"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "up",
-      "last": 25.4,
-      "chgPct": 4.92,
-      "volume": 156993,
-      "tv": {
-        "latestEPS": 0.12,
-        "consensusEPS": 0.08,
-        "priorYrEPS": 0.1,
-        "surpriseEPS_pct": 48.44,
-        "surpriseEPS_dollar": 0.039999999999999994,
-        "latestRev_M": 84.4,
-        "consensusRev_M": 79.82,
-        "priorYrRev_M": 76.5,
-        "surpriseRev_pct": 5.74,
-        "yrYrRev_pct": 10.326797385620923,
-        "epsYoY_pct": 19.99999999999999,
-        "epsEst_next4": [
-          0.11,
-          0.29,
-          0.33,
-          0.35
-        ],
-        "revEst_next4": [
-          85.79,
-          92.09,
-          98.3,
-          100.17
-        ],
-        "yoyBlock": "+20.00% / +10.33%\n--------------------\n-45.00% / -7.26%\n+0.00% / -0.77%\n+266.67% / +6.16%\n+191.67% / +18.68%",
-        "chart": {
-          "quarters": [
-            "Q1 '25",
-            "Q2 '25",
-            "Q3 '25",
-            "Q4 '25",
-            "Q1 '26",
-            "Q2 '26",
-            "Q3 '26",
-            "Q4 '26",
-            "Q1 '27",
-            "Q2 '27",
-            "Q3 '27"
-          ],
-          "eps_reported": [
-            0.07,
-            -0.05,
-            0.1,
-            0.2,
-            0.29,
-            0.09,
-            0.12,
-            null,
-            null,
-            null,
-            null
-          ],
-          "eps_estimate": [
-            null,
-            -0.03,
-            0.1,
-            0.15,
-            0.15,
-            0.09,
-            0.08,
-            0.11,
-            0.29,
-            0.33,
-            0.35
-          ],
-          "rev_reported_M": [
-            71.33,
-            57.0,
-            76.5,
-            92.51,
-            92.8,
-            92.6,
-            84.4,
-            null,
-            null,
-            null,
-            null
-          ],
-          "rev_estimate_M": [
-            null,
-            56.08,
-            72.92,
-            87.58,
-            94.95,
-            87.42,
-            79.82,
-            85.79,
-            92.09,
-            98.3,
-            100.17
-          ],
-          "latest_idx": 6
-        },
-        "latestReportDate": null,
-        "nextReportDate": null,
-        "surpStale": true
-      },
-      "shortFloat": 14.59,
-      "shortRatio": 3.52,
-      "marketCap_M": 3640,
-      "floatShares_M": 38.42,
-      "perf1M": 18.91,
-      "perf3M": -39.69,
-      "perf6M": -3.51,
-      "perfYTD": -36.07,
-      "perf12M": -43.54,
-      "prevOhlcv": null
-    },
-    "TKLF": {
-      "symbol": "TKLF",
-      "name": "Tokyo Lifestyle Ltd ADR",
-      "type": "momentum",
-      "earningsReaction": false,
-      "catalyst": "查無盤後新消息;週五收盤漲 52% 後,盤後回吐 4.1%",
-      "newsDetail": null,
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=TKLF"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/TKLF"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-TKLF/news/"
-        }
-      ],
-      "publishedAt": null,
-      "publishedTimezone": null,
-      "sources": null,
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 2.11,
-          "chgPct": -4.09,
-          "volume": 547720,
-          "session": "post",
-          "direction": "down",
-          "name": "Tokyo Lifestyle Ltd ADR",
-          "sessionDate": "2026-12-18",
-          "targetDate": "2026-12-21"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "down",
-      "last": 2.11,
-      "chgPct": -4.09,
-      "volume": 547720,
-      "tv": null,
-      "shortFloat": 3.81,
-      "shortRatio": 12.02,
-      "marketCap_M": 9.31,
-      "floatShares_M": 4,
-      "perf1M": 52.78,
-      "perf3M": 28.28,
-      "perf6M": 5.52,
-      "perfYTD": -28.34,
-      "perf12M": -15.71,
-      "prevOhlcv": null
-    },
-    "GEOS": {
-      "symbol": "GEOS",
-      "name": "Geospace Technologie",
-      "type": "momentum",
-      "earningsReaction": false,
-      "catalyst": "查無公開消息;盤後僅零星報價,最後 2.11 美元,較收盤 2.25 美元低 6%",
-      "newsDetail": null,
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=GEOS"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/GEOS"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-GEOS/news/"
-        }
-      ],
-      "publishedAt": null,
-      "publishedTimezone": null,
-      "sources": null,
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 2.11,
-          "chgPct": -6.09,
-          "volume": 112621,
-          "session": "post",
-          "direction": "down",
-          "name": "Geospace Technologie",
-          "sessionDate": "2026-12-18",
-          "targetDate": "2026-12-21"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "down",
-      "last": 2.11,
-      "chgPct": -6.09,
-      "volume": 112621,
-      "tv": {
-        "latestEPS": -0.01,
-        "consensusEPS": null,
-        "priorYrEPS": null,
-        "surpriseEPS_pct": null,
-        "surpriseEPS_dollar": null,
-        "latestRev_M": 95.81,
-        "consensusRev_M": 82.28,
-        "priorYrRev_M": null,
-        "surpriseRev_pct": 16.44,
-        "yrYrRev_pct": null,
-        "epsYoY_pct": null,
-        "epsEst_next4": [
-          null,
-          null,
-          null,
-          null
-        ],
-        "revEst_next4": [
-          97.56,
-          122.7,
-          null,
-          null
-        ],
-        "yoyBlock": "N/M / N/M\n--------------------",
-        "chart": {
-          "quarters": [],
-          "eps_reported": [
-            -4.32,
-            -1.45,
-            -0.01,
-            null,
-            null
-          ],
-          "eps_estimate": [
-            -1.6,
-            -0.79,
-            null,
-            null,
-            null
-          ],
-          "rev_reported_M": [
-            73.72,
-            75.75,
-            95.81,
-            null,
-            null
-          ],
-          "rev_estimate_M": [
-            60.4,
-            74.31,
-            82.28,
-            97.56,
-            122.7
-          ],
-          "latest_idx": 2
-        },
-        "latestReportDate": null,
-        "nextReportDate": null,
-        "surpStale": true
-      },
-      "shortFloat": 3.91,
-      "shortRatio": 4.6,
-      "marketCap_M": 29.11,
-      "floatShares_M": 12.55,
-      "perf1M": -32.02,
-      "perf3M": -56.9,
-      "perf6M": -67.81,
-      "perfYTD": -86.69,
-      "perf12M": -85.4,
-      "prevOhlcv": null
-    },
     "ZDGE": {
       "symbol": "ZDGE",
       "name": "Zedge Inc Cl B",
@@ -1462,330 +1786,6 @@
       "perf6M": 0.33,
       "perfYTD": -8.23,
       "perf12M": -0.99,
-      "prevOhlcv": null
-    },
-    "ANGX": {
-      "symbol": "ANGX",
-      "name": "Angel Studios Inc Cl A",
-      "type": "news",
-      "earningsReaction": false,
-      "catalyst": "董事 Sarowitz 兩天買進 62 萬股、約 267 萬美元,申報後盤後漲 4.7%",
-      "newsDetail": "> **今日漲因:** 董事 Steven Sarowitz 申報買進約 **267 萬美元**自家股票,盤後漲約 **4.7%**。\n\n申報文件在 **17:46 ET** 送出。Sarowitz 在 12/16 買進 228,330 股,均價 4.065 美元;12/17 再買 394,306 股,均價 4.427 美元,兩天合計 **622,636 股**。\n\n股價收在 4.69 美元,申報送出的同一分鐘跳到 **5.07 美元**,最後約 4.91 美元,時間點相當吻合。要留意的是,這是前兩天已經完成的買進,成本低於目前股價,不是公司營運有新消息。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=ANGX"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/ANGX"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-ANGX/news/"
-        }
-      ],
-      "publishedAt": "2026-12-18T17:46:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "Form 4(StockTitan 轉載)",
-          "url": "https://www.stocktitan.net/sec-filings/ANGX/form-4-angel-studios-inc-insider-trading-activity-dcb04cbda364.html",
-          "publishedAt": "2026-12-18T17:46:00-05:00"
-        },
-        {
-          "label": "MT Newswires/Yahoo",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/angel-studios-insider-bought-shares-225332433.html",
-          "publishedAt": "2026-12-18T17:53:32-05:00"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 4.91,
-          "chgPct": 4.69,
-          "volume": 469876,
-          "session": "post",
-          "direction": "up",
-          "name": "Angel Studios Inc Cl A",
-          "sessionDate": "2026-12-18",
-          "targetDate": "2026-12-21"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "up",
-      "last": 4.91,
-      "chgPct": 4.69,
-      "volume": 469876,
-      "tv": {
-        "latestEPS": -0.03,
-        "consensusEPS": -0.07,
-        "priorYrEPS": -0.25,
-        "surpriseEPS_pct": 62.33,
-        "surpriseEPS_dollar": 0.04000000000000001,
-        "latestRev_M": 159.0,
-        "consensusRev_M": 140.35,
-        "priorYrRev_M": 76.54,
-        "surpriseRev_pct": 13.29,
-        "yrYrRev_pct": 107.73451789913769,
-        "epsYoY_pct": 88.0,
-        "epsEst_next4": [
-          -0.12,
-          -0.04,
-          -0.06,
-          -0.04
-        ],
-        "revEst_next4": [
-          157.99,
-          157.97,
-          152.83,
-          176.37
-        ],
-        "yoyBlock": "+88.00% / +107.73%\n--------------------\n+74.47% / +43.72%\n+50.00% / +37.23%\n+53.85% / +36.81%\n-33.33% / +10.92%",
-        "chart": {
-          "quarters": [
-            "Q2 '25",
-            "Q3 '25",
-            "Q4 '25",
-            "Q1 '26",
-            "Q2 '26",
-            "Q3 '26",
-            "Q4 '26",
-            "Q1 '27",
-            "Q2 '27",
-            "Q3 '27"
-          ],
-          "eps_reported": [
-            -0.57,
-            -0.25,
-            -0.47,
-            -0.08,
-            -0.13,
-            -0.03,
-            null,
-            null,
-            null,
-            null
-          ],
-          "eps_estimate": [
-            null,
-            -0.26,
-            -0.22,
-            -0.13,
-            -0.14,
-            -0.07,
-            -0.12,
-            -0.04,
-            -0.06,
-            -0.04
-          ],
-          "rev_reported_M": [
-            87.64,
-            76.54,
-            109.93,
-            115.11,
-            111.71,
-            159.0,
-            null,
-            null,
-            null,
-            null
-          ],
-          "rev_estimate_M": [
-            null,
-            71.6,
-            94.7,
-            107.67,
-            109.67,
-            140.35,
-            157.99,
-            157.97,
-            152.83,
-            176.37
-          ],
-          "latest_idx": 5
-        },
-        "latestReportDate": null,
-        "nextReportDate": null,
-        "surpStale": true
-      },
-      "shortFloat": 8.03,
-      "shortRatio": 3.3,
-      "marketCap_M": 921.62,
-      "floatShares_M": 92.33,
-      "perf1M": 11.14,
-      "perf3M": -10.15,
-      "perf6M": 52.27,
-      "perfYTD": 0.43,
-      "perf12M": -10.84,
-      "prevOhlcv": null
-    },
-    "NAVI": {
-      "symbol": "NAVI",
-      "name": "Navient Holdings Inc",
-      "type": "news",
-      "earningsReaction": false,
-      "catalyst": "董事會加碼 1 億美元庫藏股授權,盤後漲 5.9%",
-      "newsDetail": "> **今日漲因:** 董事會加碼 **1 億美元**庫藏股授權,盤後漲約 **5.9%** 至 5.78 美元。\n\nNavient 在 **17:00 ET** 公告,新授權立即生效。原本 2021 年 12 月通過的計畫,到今年 9 月底還剩約 **6,400 萬美元**,兩項授權都沒有到期日。公司可從公開市場買回,也可採私下議價或加速買回。\n\n執行長 Edward Bramson 表示,公司會繼續投資 Earnest 業務,同時管理既有貸款組合、維持流動性。授權只是上限,不代表一定會買滿。\n\n股價收在 5.46 美元,公告後首筆報價即跳到 5.66 美元,時間吻合。另查 S&P 近期新聞稿標題,沒有看到 Navient 納入指數。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=NAVI"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/NAVI"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-NAVI/news/"
-        }
-      ],
-      "publishedAt": "2026-12-18T17:00:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "Navient 新聞稿(GlobeNewswire/Yahoo)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/navient-announces-additional-100-million-220000414.html",
-          "publishedAt": "2026-12-18T17:00:00-05:00"
-        },
-        {
-          "label": "S&P Global 新聞稿清單",
-          "url": "https://press.spglobal.com/",
-          "publishedAt": ""
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 5.78,
-          "chgPct": 5.87,
-          "volume": 2302582,
-          "session": "post",
-          "direction": "up",
-          "name": "Navient Holdings Inc",
-          "sessionDate": "2026-12-18",
-          "targetDate": "2026-12-21"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "up",
-      "last": 5.78,
-      "chgPct": 5.87,
-      "volume": 2302582,
-      "tv": {
-        "latestEPS": 0.03,
-        "consensusEPS": 0.13,
-        "priorYrEPS": -0.84,
-        "surpriseEPS_pct": -76.4,
-        "surpriseEPS_dollar": -0.1,
-        "latestRev_M": 308.0,
-        "consensusRev_M": 144.92,
-        "priorYrRev_M": 161.0,
-        "surpriseRev_pct": 112.53,
-        "yrYrRev_pct": 91.30434782608695,
-        "epsYoY_pct": 103.57142857142858,
-        "epsEst_next4": [
-          0.11,
-          0.13,
-          0.17,
-          0.29
-        ],
-        "revEst_next4": [
-          136.69,
-          139.06,
-          144.05,
-          173.74
-        ],
-        "yoyBlock": "+103.57% / +91.30%\n--------------------\n+450.00% / -5.08%\n-35.00% / -2.07%\n-41.38% / -2.01%\n+866.67% / -43.59%",
-        "chart": {
-          "quarters": [
-            "Q4 '21",
-            "Q1 '22",
-            "Q2 '22",
-            "Q3 '22",
-            "Q4 '22",
-            "Q1 '23",
-            "Q2 '23",
-            "Q3 '23",
-            "Q4 '23",
-            "Q1 '24",
-            "Q2 '24",
-            "Q3 '24"
-          ],
-          "eps_reported": [
-            -0.24,
-            0.25,
-            0.2,
-            -0.84,
-            0.02,
-            0.2,
-            0.29,
-            0.03,
-            null,
-            null,
-            null,
-            null
-          ],
-          "eps_estimate": [
-            0.22,
-            0.2,
-            0.27,
-            0.18,
-            0.31,
-            0.16,
-            0.2,
-            0.13,
-            0.11,
-            0.13,
-            0.17,
-            0.29
-          ],
-          "rev_reported_M": [
-            223.0,
-            195.0,
-            156.0,
-            161.0,
-            144.0,
-            142.0,
-            147.0,
-            308.0,
-            null,
-            null,
-            null,
-            null
-          ],
-          "rev_estimate_M": [
-            223.45,
-            179.35,
-            163.59,
-            164.57,
-            159.82,
-            141.93,
-            141.86,
-            144.92,
-            136.69,
-            139.06,
-            144.05,
-            173.74
-          ],
-          "latest_idx": 7
-        },
-        "latestReportDate": null,
-        "nextReportDate": null,
-        "surpStale": true
-      },
-      "shortFloat": 14.73,
-      "shortRatio": 6.88,
-      "marketCap_M": 507.14,
-      "floatShares_M": 91.6,
-      "perf1M": -7.77,
-      "perf3M": -42.95,
-      "perf6M": -30.62,
-      "perfYTD": -58,
-      "perf12M": -58.89,
       "prevOhlcv": null
     }
   },
