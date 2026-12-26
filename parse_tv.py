@@ -227,6 +227,8 @@ def parse_file(path):
                 quarters.append(q)
     # We want the last N matching the data length
     n_quarters = max(len(eps_rep), len(eps_est))
+    # TV now also lists the full 2021+ axis, so page order != time order: sort before slicing (2026-12-26)
+    quarters.sort(key=lambda q: (q[-2:], q[1]))
     quarters = quarters[-n_quarters:] if len(quarters) >= n_quarters else quarters
 
     latest_report_date = parse_latest_report_date(content)
