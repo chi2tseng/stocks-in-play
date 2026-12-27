@@ -701,6 +701,23 @@ def _carry_scanx(new, old):
             new['dayResets'].setdefault(sym, why)
 
 
+def _keep_archived(new, old, td):
+    """重建時別讓較差的催化劑/新聞蓋掉存檔(2026-12-27:Gemini 週末重建,12/28 的催化劑變空白、
+    12/24 被換成 12/24 盤後的新聞)。news_detail.json 每檔只有一則、不分日期,所以:
+    ①本次催化劑空白 → 沿用舊的;②本次新聞發布於 td 收盤後、舊的在收盤前 → 沿用舊的。"""
+    close = f'{td}T16:00'
+    for sym, o in (old.get('stocks') or {}).items():
+        n = new['stocks'].get(sym)
+        if not n:
+            continue
+        if o.get('catalyst') and not n.get('catalyst'):
+            for k in ('catalyst', 'type', 'earningsReaction'):
+                n[k] = o.get(k)
+        if o.get('newsDetail') and (o.get('publishedAt') or '')[:16] < close <= (n.get('publishedAt') or '')[:16]:
+            for k in ('newsDetail', 'newsLinks', 'publishedAt', 'publishedTimezone', 'sources'):
+                n[k] = o.get(k)
+
+
 # Write each target-date file. For older target dates (not the scan date) that
 # already exist, preserve any picks/rawGappers/scanx that were committed by a
 # previous scan — today's scan only refreshes the stocks/sessions data.
@@ -811,6 +828,7 @@ for td in sorted(target_dates_set):
                 for _key in ('rawGappers', 'rawGappersFilter'):
                     if not new_data.get(_key) and old.get(_key):
                         new_data[_key] = old[_key]
+            _keep_archived(new_data, old, td)
             _carry_scanx(new_data, old)
         except Exception:
             pass
