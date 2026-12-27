@@ -1,8 +1,133 @@
 {
   "date": "2026-12-28",
-  "scanTime": "21:04",
-  "scanTimestamp": "2026-12-27T21:04",
+  "scanTime": "22:04",
+  "scanTimestamp": "2026-12-27T22:04",
   "stocks": {
+    "CRML": {
+      "symbol": "CRML",
+      "name": "Critical Metals Corp",
+      "type": "policy",
+      "earningsReaction": false,
+      "catalyst": "美中休戰延長、稀土管制暫緩,回吐週三 14% 漲幅;盤前跌約 9.0%",
+      "newsDetail": "> **今日漲因:** 12/24 盤後漲約 **5.4%** 至 3.10 美元。查無公司自身新消息,股價隨稀土族群走高。\n\n**族群背景:** 川普向 NBC News 表示會簽署晶片出口管制法案,市場擔心中國以停止稀土出口反制。同一時間 USA Rare Earth 盤後漲約 5.7%,MP Materials 漲約 3.4%。\n\n**週四走勢:** 開盤隨休戰消息下跌,最低 2.55 美元,收盤拉回到 **2.94 美元**、漲 2.1%。\n\n公司正在開發格陵蘭 Tanbreez 稀土礦。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=CRML"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/CRML"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-CRML/news/"
+        }
+      ],
+      "publishedAt": "2026-12-24T18:14:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "TIKR(Yahoo Finance):川普表示會簽署晶片法案",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-soars-6-231419053.html",
+          "publishedAt": "2026-12-24T18:14:00-05:00"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 3.1,
+          "chgPct": 5.44,
+          "volume": 3565700,
+          "session": "post",
+          "direction": "up",
+          "name": "Critical Metals Corp",
+          "sessionDate": "2026-12-25",
+          "targetDate": "2026-12-28"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "up",
+      "last": 3.1,
+      "chgPct": 5.44,
+      "volume": 3565700,
+      "tv": {
+        "latestEPS": -0.55,
+        "consensusEPS": -0.15,
+        "priorYrEPS": null,
+        "surpriseEPS_pct": -263.33,
+        "surpriseEPS_dollar": -0.4,
+        "latestRev_M": 0.0,
+        "consensusRev_M": 0.0,
+        "priorYrRev_M": null,
+        "surpriseRev_pct": null,
+        "yrYrRev_pct": null,
+        "epsYoY_pct": null,
+        "epsEst_next4": [
+          -0.14,
+          -0.14,
+          0.02,
+          1.32
+        ],
+        "revEst_next4": [
+          0.0,
+          0.0,
+          159.5,
+          54.7
+        ],
+        "yoyBlock": "N/M / N/M\n--------------------\nN/M / N/M\nN/M / N/M\n+111.11% / N/M\n+340.00% / N/M",
+        "chart": {
+          "quarters": [],
+          "eps_reported": [
+            -0.18,
+            -0.55,
+            null,
+            null,
+            null,
+            null
+          ],
+          "eps_estimate": [
+            -0.05,
+            -0.15,
+            -0.14,
+            -0.14,
+            0.02,
+            1.32
+          ],
+          "rev_reported_M": [
+            0.0,
+            0.0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "rev_estimate_M": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            159.5,
+            54.7
+          ],
+          "latest_idx": 1
+        },
+        "latestReportDate": "2026-09-25",
+        "nextReportDate": null,
+        "surpStale": true
+      },
+      "shortFloat": 23.2,
+      "shortRatio": 3.75,
+      "marketCap_M": 708.03,
+      "floatShares_M": 145.34,
+      "perf1M": -8.7,
+      "perf3M": -62.45,
+      "perf6M": -70.57,
+      "perfYTD": -57.64,
+      "perf12M": -64.41,
+      "prevOhlcv": null
+    },
     "EHGO": {
       "symbol": "EHGO",
       "name": "Eshallgo International Inc",
@@ -220,184 +345,69 @@
       "perf12M": -95.26,
       "prevOhlcv": null
     },
-    "INEO": {
-      "symbol": "INEO",
-      "name": "Inneova Holdings Ltd",
+    "SGLY": {
+      "symbol": "SGLY",
+      "name": "Compower Ltd",
       "type": "?",
       "earningsReaction": false,
       "catalyst": "",
-      "newsDetail": "> **今日漲因:** 12/24 盤後漲約 **10.5%** 至 2.95 美元。查無公司新聞。\n\n盤後成交約 20 萬股。流通股只有約 **51 萬股**(Finviz),少量買盤就能推動股價。週四正常盤收 2.67 美元、跌 1.8%。",
+      "newsDetail": "> **今日跌因:** 12/24 盤後跌約 **13.2%** 至 3.68 美元。週四正常盤大漲 **126.7%**,盤後開始回吐。\n\n**查無催化劑:** Quiver Quantitative 與 Tickeron 都沒有找到能解釋漲幅的公司公告,研判是流通股極少造成的投機買盤。\n\n**公司背景:** 原名 Singularity Future Technology,做貨運物流。11/27 完成 10 股併 1 股並改名,流通股約 53 萬股、市值約 240 萬美元(Finviz)。\n\n**下市風險:** 那斯達克已因股價低於最低標準發出下市決定,公司表示會申請聽證。",
       "newsLinks": [
         {
           "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=INEO"
+          "url": "https://finviz.com/quote.ashx?t=SGLY"
         },
         {
           "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/INEO"
+          "url": "https://finance.yahoo.com/quote/SGLY"
         },
         {
           "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-INEO/news/"
+          "url": "https://www.tradingview.com/symbols/NASDAQ-SGLY/news/"
         }
       ],
-      "publishedAt": null,
-      "publishedTimezone": "ET",
-      "sources": [],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 2.95,
-          "chgPct": 10.49,
-          "volume": 198831,
-          "session": "post",
-          "direction": "up",
-          "name": "Inneova Holdings Ltd",
-          "sessionDate": "2026-12-25",
-          "targetDate": "2026-12-28"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "up",
-      "last": 2.95,
-      "chgPct": 10.49,
-      "volume": 198831,
-      "tv": null,
-      "shortFloat": 5.44,
-      "shortRatio": 1.43,
-      "marketCap_M": 19.64,
-      "floatShares_M": 0.51,
-      "perf1M": 25.65,
-      "perf3M": -15.98,
-      "perf6M": -8.31,
-      "perfYTD": 4.91,
-      "perf12M": 2.4,
-      "prevOhlcv": null
-    },
-    "CRML": {
-      "symbol": "CRML",
-      "name": "Critical Metals Corp",
-      "type": "policy",
-      "earningsReaction": false,
-      "catalyst": "美中休戰延長、稀土管制暫緩,回吐週三 14% 漲幅;盤前跌約 9.0%",
-      "newsDetail": "> **今日漲因:** 12/24 盤後漲約 **5.4%** 至 3.10 美元。查無公司自身新消息,股價隨稀土族群走高。\n\n**族群背景:** 川普向 NBC News 表示會簽署晶片出口管制法案,市場擔心中國以停止稀土出口反制。同一時間 USA Rare Earth 盤後漲約 5.7%,MP Materials 漲約 3.4%。\n\n**週四走勢:** 開盤隨休戰消息下跌,最低 2.55 美元,收盤拉回到 **2.94 美元**、漲 2.1%。\n\n公司正在開發格陵蘭 Tanbreez 稀土礦。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=CRML"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/CRML"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-CRML/news/"
-        }
-      ],
-      "publishedAt": "2026-12-24T18:14:00-05:00",
+      "publishedAt": "2026-12-24T12:32:00-05:00",
       "publishedTimezone": "ET",
       "sources": [
         {
-          "label": "TIKR(Yahoo Finance):川普表示會簽署晶片法案",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-soars-6-231419053.html",
-          "publishedAt": "2026-12-24T18:14:00-05:00"
+          "label": "Quiver Quantitative:流通股極少帶動大漲",
+          "url": "https://www.quiverquant.com/news/Compower+shares+surge+as+traders+appear+to+focus+on+micro-float+dynamics+after+reverse+split",
+          "publishedAt": "2026-12-24T12:32:00-05:00"
+        },
+        {
+          "label": "Tickeron:查無公司消息",
+          "url": "https://tickeron.com/blogs/why-is-compower-ltd-sgly-stock-up-96-26-today-75277/"
         }
       ],
       "seanAnalysis": null,
       "milanAnalysis": null,
       "sessions": [
         {
-          "last": 3.1,
-          "chgPct": 5.44,
-          "volume": 3565700,
+          "last": 3.68,
+          "chgPct": -13.21,
+          "volume": 1145250,
           "session": "post",
-          "direction": "up",
-          "name": "Critical Metals Corp",
+          "direction": "down",
+          "name": "Compower Ltd",
           "sessionDate": "2026-12-25",
           "targetDate": "2026-12-28"
         }
       ],
       "primarySession": "post",
-      "primaryDirection": "up",
-      "last": 3.1,
-      "chgPct": 5.44,
-      "volume": 3565700,
-      "tv": {
-        "latestEPS": -0.55,
-        "consensusEPS": -0.15,
-        "priorYrEPS": null,
-        "surpriseEPS_pct": -263.33,
-        "surpriseEPS_dollar": -0.4,
-        "latestRev_M": 0.0,
-        "consensusRev_M": 0.0,
-        "priorYrRev_M": null,
-        "surpriseRev_pct": null,
-        "yrYrRev_pct": null,
-        "epsYoY_pct": null,
-        "epsEst_next4": [
-          -0.14,
-          -0.14,
-          0.02,
-          1.32
-        ],
-        "revEst_next4": [
-          0.0,
-          0.0,
-          159.5,
-          54.7
-        ],
-        "yoyBlock": "N/M / N/M\n--------------------\nN/M / N/M\nN/M / N/M\n+111.11% / N/M\n+340.00% / N/M",
-        "chart": {
-          "quarters": [],
-          "eps_reported": [
-            -0.18,
-            -0.55,
-            null,
-            null,
-            null,
-            null
-          ],
-          "eps_estimate": [
-            -0.05,
-            -0.15,
-            -0.14,
-            -0.14,
-            0.02,
-            1.32
-          ],
-          "rev_reported_M": [
-            0.0,
-            0.0,
-            null,
-            null,
-            null,
-            null
-          ],
-          "rev_estimate_M": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            159.5,
-            54.7
-          ],
-          "latest_idx": 1
-        },
-        "latestReportDate": "2026-09-25",
-        "nextReportDate": null,
-        "surpStale": true
-      },
-      "shortFloat": 23.2,
-      "shortRatio": 3.75,
-      "marketCap_M": 708.03,
-      "floatShares_M": 145.34,
-      "perf1M": -8.7,
-      "perf3M": -62.45,
-      "perf6M": -70.57,
-      "perfYTD": -57.64,
-      "perf12M": -64.41,
+      "primaryDirection": "down",
+      "last": 3.68,
+      "chgPct": -13.21,
+      "volume": 1145250,
+      "tv": null,
+      "shortFloat": 1.26,
+      "shortRatio": 0.06,
+      "marketCap_M": 2.37,
+      "floatShares_M": 0.53,
+      "perf1M": 21.07,
+      "perf3M": -51.22,
+      "perf6M": -89.98,
+      "perfYTD": -95.28,
+      "perf12M": -93.29,
       "prevOhlcv": null
     },
     "USAR": {
@@ -575,69 +585,59 @@
       "perf12M": -58.05,
       "prevOhlcv": null
     },
-    "SGLY": {
-      "symbol": "SGLY",
-      "name": "Compower Ltd",
+    "INEO": {
+      "symbol": "INEO",
+      "name": "Inneova Holdings Ltd",
       "type": "?",
       "earningsReaction": false,
       "catalyst": "",
-      "newsDetail": "> **今日跌因:** 12/24 盤後跌約 **13.2%** 至 3.68 美元。週四正常盤大漲 **126.7%**,盤後開始回吐。\n\n**查無催化劑:** Quiver Quantitative 與 Tickeron 都沒有找到能解釋漲幅的公司公告,研判是流通股極少造成的投機買盤。\n\n**公司背景:** 原名 Singularity Future Technology,做貨運物流。11/27 完成 10 股併 1 股並改名,流通股約 53 萬股、市值約 240 萬美元(Finviz)。\n\n**下市風險:** 那斯達克已因股價低於最低標準發出下市決定,公司表示會申請聽證。",
+      "newsDetail": "> **今日漲因:** 12/24 盤後漲約 **10.5%** 至 2.95 美元。查無公司新聞。\n\n盤後成交約 20 萬股。流通股只有約 **51 萬股**(Finviz),少量買盤就能推動股價。週四正常盤收 2.67 美元、跌 1.8%。",
       "newsLinks": [
         {
           "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=SGLY"
+          "url": "https://finviz.com/quote.ashx?t=INEO"
         },
         {
           "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/SGLY"
+          "url": "https://finance.yahoo.com/quote/INEO"
         },
         {
           "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-SGLY/news/"
+          "url": "https://www.tradingview.com/symbols/NASDAQ-INEO/news/"
         }
       ],
-      "publishedAt": "2026-12-24T12:32:00-05:00",
+      "publishedAt": null,
       "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "Quiver Quantitative:流通股極少帶動大漲",
-          "url": "https://www.quiverquant.com/news/Compower+shares+surge+as+traders+appear+to+focus+on+micro-float+dynamics+after+reverse+split",
-          "publishedAt": "2026-12-24T12:32:00-05:00"
-        },
-        {
-          "label": "Tickeron:查無公司消息",
-          "url": "https://tickeron.com/blogs/why-is-compower-ltd-sgly-stock-up-96-26-today-75277/"
-        }
-      ],
+      "sources": [],
       "seanAnalysis": null,
       "milanAnalysis": null,
       "sessions": [
         {
-          "last": 3.68,
-          "chgPct": -13.21,
-          "volume": 1145250,
+          "last": 2.95,
+          "chgPct": 10.49,
+          "volume": 198831,
           "session": "post",
-          "direction": "down",
-          "name": "Compower Ltd",
+          "direction": "up",
+          "name": "Inneova Holdings Ltd",
           "sessionDate": "2026-12-25",
           "targetDate": "2026-12-28"
         }
       ],
       "primarySession": "post",
-      "primaryDirection": "down",
-      "last": 3.68,
-      "chgPct": -13.21,
-      "volume": 1145250,
+      "primaryDirection": "up",
+      "last": 2.95,
+      "chgPct": 10.49,
+      "volume": 198831,
       "tv": null,
-      "shortFloat": 1.26,
-      "shortRatio": 0.06,
-      "marketCap_M": 2.37,
-      "floatShares_M": 0.53,
-      "perf1M": 21.07,
-      "perf3M": -51.22,
-      "perf6M": -89.98,
-      "perfYTD": -95.28,
-      "perf12M": -93.29,
+      "shortFloat": 5.44,
+      "shortRatio": 1.43,
+      "marketCap_M": 19.64,
+      "floatShares_M": 0.51,
+      "perf1M": 25.65,
+      "perf3M": -15.98,
+      "perf6M": -8.31,
+      "perfYTD": 4.91,
+      "perf12M": 2.4,
       "prevOhlcv": null
     },
     "SRFM": {
