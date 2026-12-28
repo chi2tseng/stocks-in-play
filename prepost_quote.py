@@ -72,9 +72,19 @@ def prepost_quote(sym, timeout=12):
     # chartPreviousClose is unreliable in both states. So don't guess from the
     # clock — anchor on the previous session's own last regular-hours bar and
     # pick whichever meta field it matches.
-    prev = [c for t, c in bars
-            if _lt(t, off, tz).date() < today
-            and 9 * 60 + 30 <= _lt(t, off, tz).hour * 60 + _lt(t, off, tz).minute < 16 * 60]
+    # NYSE half-days (7/3, 12/24, day after Thanksgiving) close 13:00 ET: later bars
+    # are after-hours, so a fixed 16:00 cutoff anchored on them (2026-12-28: USAR
+    # read +5.9% instead of +9.9%).
+    def _close_min(d):
+        half = (d.month, d.day) in ((7, 3), (12, 24)) or (
+            d.month == 11 and d.weekday() == 4 and 23 <= d.day <= 29)
+        return (13 if half else 16) * 60
+
+    prev = []
+    for t, c in bars:
+        lt = _lt(t, off, tz)
+        if lt.date() < today and 9 * 60 + 30 <= lt.hour * 60 + lt.minute < _close_min(lt.date()):
+            prev.append(c)
     anchor = prev[-1] if prev else None
     cands = [c for c in (m.get('previousClose'), m.get('regularMarketPrice')) if c]
     if anchor and cands:
