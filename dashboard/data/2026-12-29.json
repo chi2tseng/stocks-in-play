@@ -1,87 +1,230 @@
 {
   "date": "2026-12-29",
-  "scanTime": "21:03",
-  "scanTimestamp": "2026-12-30T21:03",
+  "scanTime": "22:04",
+  "scanTimestamp": "2026-12-30T22:04",
   "stocks": {
-    "TSLA": {
-      "symbol": "TSLA",
-      "name": "Tesla Inc",
-      "type": "news",
+    "CRML": {
+      "symbol": "CRML",
+      "name": "Critical Metals Corp",
+      "type": "policy",
       "earningsReaction": false,
-      "catalyst": "美國監管機關把車門把手調查擴大到 370 萬輛,升級為工程分析",
-      "newsDetail": "> **今日跌因:** 盤前小跌約 0.2%。美國監管機關把特斯拉車門把手調查擴大到 370 萬輛,離召回更近一步。\n\n**調查升級:** 美國國家公路交通安全管理局(NHTSA)週一把調查升級為**工程分析**,範圍從約 17.4 萬輛 2021 年 Model Y,擴大到 **Model S、3、X、Y 與 Cybertruck 共 370 萬輛**,是原本的 21 倍多。工程分析是要求召回之前的一個階段。\n\n**調查重點:** 車輛斷電時,電子車門可能讓乘客受困,或讓救援人員打不開車門。調查從 2025 年 9 月開始。\n\n**中國先例:** 特斯拉先前在中國因類似問題召回近 **300 萬輛**,做法是加貼緊急開門標示,並用軟體更新讓車窗在碰撞後自動降下。美國若要求召回,成本取決於能否用同樣方式處理,或必須更換硬體。\n\n**接下來的數據:** 特斯拉近日將公布第四季交車量。Yahoo Finance 報導的市場預估約 **47.96 萬輛**;Electrek 估算,要追平 2023 年的全年紀錄需要約 48.39 萬輛。\n\n**股價:** 週一收跌 2.0%,盤前報 385.18 美元左右。",
+      "catalyst": "稀土反制題材延續,週一漲 19% 後盤前再漲約 4%;沒有公司新消息",
+      "newsDetail": "> **今日漲因:** 盤前再漲約 4%,延續週一 19.4% 的漲勢。稀土反制題材升溫,今天沒有公司自己的新消息。\n\n**背景:** 川普 12/27 表示會讓對中晶片出口管制法案成為法律,1/1 生效。中國商務部已警告會反制。路透 12/23 報導,北京正在評估擴大稀土出口限制,最嚴重可到全面禁止。\n\n**公司概況:** Critical Metals 持有格陵蘭 Tanbreez 稀土礦,目前還沒有營收。市值約 8.8 億美元,約 23% 流通股被放空。\n\n**目前狀況:** 美中休戰已延長到 2027/7/10,中國還沒有宣布新的稀土出口禁令。部分稀土管制的暫停措施則在 1/10 到期,是下一個觀察日期。\n\n**股價:** 週一收 3.51 美元,成交約 1.07 億股,盤前約 3.65 美元。近一個月上漲約 22%,但近三個月仍跌約 51%,波動很大。",
       "newsLinks": [
         {
           "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=TSLA"
+          "url": "https://finviz.com/quote.ashx?t=CRML"
         },
         {
           "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/TSLA"
+          "url": "https://finance.yahoo.com/quote/CRML"
         },
         {
           "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-TSLA/news/"
+          "url": "https://www.tradingview.com/symbols/NASDAQ-CRML/news/"
         }
       ],
-      "publishedAt": "2026-12-29T06:45:00-05:00",
+      "publishedAt": "2026-12-29T07:28:00-05:00",
       "publishedTimezone": "ET",
       "sources": [
         {
-          "label": "Yahoo Finance — 車門調查擴大到五款車",
-          "url": "https://finance.yahoo.com/markets/stocks/article/us-dramatically-expands-tesla-door-handle-investigation-to-include-all-5-models-125118836.html",
-          "publishedAt": "2026-12-29T07:30:00-05:00"
-        },
-        {
-          "label": "MT Newswires",
-          "url": "https://finance.yahoo.com/news/tesla-faces-nhtsa-engineering-probe-120903814.html",
-          "publishedAt": "2026-12-29T07:09:00-05:00"
+          "label": "TIKR — USA Rare Earth 一週漲 33%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-33-week-122830567.html",
+          "publishedAt": "2026-12-29T07:28:00-05:00"
         }
       ],
       "seanAnalysis": null,
       "milanAnalysis": null,
       "sessions": [
         {
-          "last": 385.19,
-          "chgPct": -0.17,
-          "volume": 21882400,
+          "last": 3.66,
+          "chgPct": 4.27,
+          "volume": 107205700,
           "session": "headline",
-          "direction": "down",
-          "name": "Tesla Inc",
+          "direction": "up",
+          "name": "Critical Metals",
           "sessionDate": "2026-12-29",
           "targetDate": "2026-12-29"
         }
       ],
       "primarySession": "headline",
-      "primaryDirection": "down",
-      "last": 385.19,
-      "chgPct": -0.17,
-      "volume": 21882400,
+      "primaryDirection": "up",
+      "last": 3.66,
+      "chgPct": 4.27,
+      "volume": 107205700,
       "tv": {
-        "latestEPS": 0.48,
-        "consensusEPS": 0.45,
-        "priorYrEPS": 0.5,
-        "surpriseEPS_pct": 6.95,
-        "surpriseEPS_dollar": 0.02999999999999997,
-        "latestRev_M": 28050.0,
-        "consensusRev_M": 28060.0,
-        "priorYrRev_M": 28090.0,
-        "surpriseRev_pct": -0.04,
-        "yrYrRev_pct": -0.1423994304022784,
-        "epsYoY_pct": -4.0000000000000036,
+        "latestEPS": -0.55,
+        "consensusEPS": -0.15,
+        "priorYrEPS": null,
+        "surpriseEPS_pct": -263.33,
+        "surpriseEPS_dollar": -0.4,
+        "latestRev_M": 0.0,
+        "consensusRev_M": 0.0,
+        "priorYrRev_M": null,
+        "surpriseRev_pct": null,
+        "yrYrRev_pct": null,
+        "epsYoY_pct": null,
         "epsEst_next4": [
-          0.46,
-          0.44,
-          0.55,
-          0.58
+          -0.14,
+          -0.14,
+          0.02,
+          1.32
         ],
         "revEst_next4": [
-          28690.0,
-          26500.0,
-          30930.0,
-          32100.0
+          0.0,
+          0.0,
+          159.5,
+          54.7
         ],
-        "yoyBlock": "-4.00% / -0.14%\n--------------------\n-8.00% / +15.22%\n+7.32% / +18.36%\n+66.67% / +9.53%\n+20.83% / +14.44%",
+        "yoyBlock": "N/M / N/M\n--------------------\nN/M / N/M\nN/M / N/M\n+111.11% / N/M\n+340.00% / N/M",
+        "chart": {
+          "quarters": [],
+          "eps_reported": [
+            -0.18,
+            -0.55,
+            null,
+            null,
+            null,
+            null
+          ],
+          "eps_estimate": [
+            -0.05,
+            -0.15,
+            -0.14,
+            -0.14,
+            0.02,
+            1.32
+          ],
+          "rev_reported_M": [
+            0.0,
+            0.0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "rev_estimate_M": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            159.5,
+            54.7
+          ],
+          "latest_idx": 1
+        },
+        "latestReportDate": "2026-09-25",
+        "nextReportDate": null,
+        "surpStale": true
+      },
+      "shortFloat": 23.2,
+      "shortRatio": 2.75,
+      "marketCap_M": 1050,
+      "floatShares_M": 145.34,
+      "perf1M": 45.18,
+      "perf3M": -39.81,
+      "perf6M": -55.63,
+      "perfYTD": -37.03,
+      "perf12M": -36.76,
+      "prevOhlcv": null,
+      "modelPred": {
+        "version": "v12",
+        "gap": 4.27,
+        "predDay": 5.6,
+        "band": [
+          -6.1,
+          6.5
+        ],
+        "tier": "small",
+        "gapScan": 5.41,
+        "lottery": false,
+        "spike": [
+          3.2,
+          4.5,
+          11.1
+        ],
+        "predHi": 9.0,
+        "predHiBand": [
+          7.6,
+          15.8
+        ],
+        "asOf": "09:36 開盤定格"
+      }
+    },
+    "GPRO": {
+      "symbol": "GPRO",
+      "name": "GoPro Inc",
+      "type": "momentum",
+      "earningsReaction": false,
+      "catalyst": "網紅 Togi 持股增至約 258 萬股並爭取董事席次,迷因買盤延續;盤前漲約 6.7%",
+      "newsDetail": "> **今日漲因:** 盤前漲約 6.7%。網紅 Togi 公布持股增加到約 258 萬股並爭取董事席次,迷因股買盤延續。\n\n**網紅買進:** 直播主 Shane Stoffer(網名 Togi)週一貼出截圖,顯示持有約 **258 萬股**,約占公司 A 類股的 1.87%。他說想進董事會,協助品牌轉型。他的個人簡介也寫著自己「對市場一無所知」。GoPro 尚未回應媒體詢問。\n\n**股價:** 週一盤中一度漲逾 30%,收盤漲 **25.9%**,過去一週漲超過一倍。盤前報 0.96 美元左右,仍低於 1 美元。\n\n**下市壓力:** 那斯達克 12 月發出警告函,公司要在 180 天內讓股價連續至少 10 個交易日站上 1 美元。截至 12/15,約 13% 的股份被放空。\n\n**合併案:** GoPro 9 月宣布與 Starman Optical 合併,交易金額 **2.85 億美元**。股東會訂在 **2027/1/4** 表決。\n\n**營運:** 最近一季營收 9,620 萬美元,年減約 41%,每股虧損 0.24 美元。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=GPRO"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/GPRO"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-GPRO/news/"
+        }
+      ],
+      "publishedAt": "2026-12-28T13:43:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "Yahoo Finance — GoPro 迷因行情",
+          "url": "https://finance.yahoo.com/markets/stocks/article/gopro-captures-new-meme-stock-momentum-after-doubling-in-the-past-week-184301093.html",
+          "publishedAt": "2026-12-29T08:04:00-05:00"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 0.96,
+          "chgPct": 6.7,
+          "volume": 286288600,
+          "session": "headline",
+          "direction": "up",
+          "name": "GoPro Inc",
+          "sessionDate": "2026-12-29",
+          "targetDate": "2026-12-29"
+        }
+      ],
+      "primarySession": "headline",
+      "primaryDirection": "up",
+      "last": 0.96,
+      "chgPct": 6.7,
+      "volume": 286288600,
+      "tv": {
+        "latestEPS": -0.24,
+        "consensusEPS": -0.14,
+        "priorYrEPS": -0.09,
+        "surpriseEPS_pct": -71.4285714285714,
+        "surpriseEPS_dollar": -0.09999999999999998,
+        "latestRev_M": 96.2,
+        "consensusRev_M": 206.15,
+        "priorYrRev_M": 162.92,
+        "surpriseRev_pct": -53.33,
+        "yrYrRev_pct": -40.95261478026024,
+        "epsYoY_pct": -166.66666666666669,
+        "epsEst_next4": [
+          -0.14,
+          -0.02,
+          -0.02,
+          -0.03
+        ],
+        "revEst_next4": [
+          252.8,
+          143.53,
+          157.81,
+          212.16
+        ],
+        "yoyBlock": "-166.67% / -40.95%\n--------------------\n-600.00% / +25.35%\n+94.29% / +44.89%\n+90.48% / +50.40%\n+87.50% / +120.54%",
         "chart": {
           "quarters": [
             "Q4 '24",
@@ -98,99 +241,1241 @@
             "Q3 '27"
           ],
           "eps_reported": [
-            0.73,
-            0.27,
-            0.4,
-            0.5,
-            0.5,
-            0.41,
-            0.33,
-            0.48,
+            -0.09,
+            -0.12,
+            -0.08,
+            -0.09,
+            -0.02,
+            -0.35,
+            -0.21,
+            -0.24,
             null,
             null,
             null,
             null
           ],
           "eps_estimate": [
-            0.77,
-            0.41,
-            0.4,
-            0.56,
-            0.45,
-            0.35,
-            0.53,
-            0.45,
-            0.46,
-            0.44,
-            0.55,
-            0.58
+            -0.11,
+            -0.12,
+            -0.06,
+            -0.04,
+            0.04,
+            -0.04,
+            0.02,
+            -0.14,
+            -0.14,
+            -0.02,
+            -0.02,
+            -0.03
           ],
           "rev_reported_M": [
-            25710.0,
-            19340.0,
-            22500.0,
-            28090.0,
-            24900.0,
-            22390.0,
-            28240.0,
-            28050.0,
+            200.88,
+            134.31,
+            152.64,
+            162.92,
+            201.67,
+            99.06,
+            104.93,
+            96.2,
             null,
             null,
             null,
             null
           ],
           "rev_estimate_M": [
-            27260.0,
-            21270.0,
-            22280.0,
-            26540.0,
-            24780.0,
-            22100.0,
-            26420.0,
-            28060.0,
-            28690.0,
-            26500.0,
-            30930.0,
-            32100.0
+            196.5,
+            124.65,
+            146.15,
+            211.18,
+            244.69,
+            137.54,
+            151.47,
+            206.15,
+            252.8,
+            143.53,
+            157.81,
+            212.16
           ],
           "latest_idx": 7
         },
-        "latestReportDate": "2026-10-22",
+        "latestReportDate": "2026-11-16",
         "nextReportDate": null,
         "surpStale": true
       },
-      "shortFloat": 2.03,
-      "shortRatio": 1.63,
-      "marketCap_M": 1524820,
-      "floatShares_M": 2830,
-      "perf1M": -6.76,
-      "perf3M": 8.72,
-      "perf6M": -9.3,
-      "perfYTD": -14.22,
-      "perf12M": -15.11,
+      "shortFloat": 15.3,
+      "shortRatio": 1.44,
+      "marketCap_M": 178.78,
+      "floatShares_M": 172.9,
+      "perf1M": 50.74,
+      "perf3M": -37.98,
+      "perf6M": 9.59,
+      "perfYTD": -43.26,
+      "perf12M": -45.58,
       "prevOhlcv": null,
       "modelPred": {
         "version": "v12",
-        "gap": -0.23,
-        "predDay": -0.1,
+        "gap": 4.28,
+        "predDay": 1.2,
+        "band": [
+          -6.1,
+          6.5
+        ],
+        "tier": "small",
+        "gapScan": 2.85,
+        "lottery": false,
+        "spike": [
+          4.1,
+          5.4,
+          12.0
+        ],
+        "predHi": 9.9,
+        "predHiBand": [
+          8.6,
+          16.8
+        ],
+        "predQuant": 1.2,
+        "qual": {
+          "adj": 0.0,
+          "confidence": "low",
+          "reasoning": "沒有公司新消息的連續噴出或迷因行情,走勢不可預測"
+        },
+        "asOf": "09:36 開盤定格"
+      }
+    },
+    "XPEV": {
+      "symbol": "XPEV",
+      "name": "XPeng ADR",
+      "type": "contract",
+      "earningsReaction": false,
+      "catalyst": "旗下晶片事業與均聯智行、Senior Auto 合作重型卡車自駕運算,金額未公布;盤前漲約 5%",
+      "newsDetail": "> **今日漲因:** 盤前漲約 5%。小鵬旗下晶片事業簽下重型卡車合作,把自研晶片推向乘用車以外的市場。\n\n**合作內容:** 小鵬的晶片事業 **Xenith** 週二(12/29)與均聯智行(Joynext)、Senior Auto 簽下策略合作框架協議,共同開發重型運輸用的車載運算系統與第四級自動駕駛方案,先用在長途物流與封閉場區。Xenith 供應晶片與運算平台,Joynext 負責工程與製造,Senior Auto 負責軟體與測試。**合作金額沒有公布。**\n\n**晶片規格:** 自研的 Turing AI 晶片有效算力 750 TOPS,2025 年第三季開始量產。福斯集團是第一個外部客戶。\n\n**交車數據將公布:** 公司預計在 12/31 至 1/1 之間公布 12 月與第四季交車量。第四季財測是 **16.9 萬至 17.4 萬輛**,年增約 45% 至 50%。11 月交車 60,041 輛,首次突破 6 萬輛。\n\n**股價:** 週一收跌 5.8%,報 9.07 美元,今年以來跌約 55%。盤前回升到 9.54 美元左右,蔚來與理想汽車盤前也同步反彈約 3% 至 4%。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=XPEV"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/XPEV"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-XPEV/news/"
+        }
+      ],
+      "publishedAt": "2026-12-29T04:20:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "小鵬新聞稿(GlobeNewswire)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/xpengs-xenith-forms-strategic-partnership-092000681.html",
+          "publishedAt": "2026-12-29T04:20:00-05:00"
+        },
+        {
+          "label": "Insider Monkey — 小鵬週一下跌",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/xpeng-xpev-running-momentum-happened-032716322.html",
+          "publishedAt": "2026-12-28T22:27:00-05:00"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 9.53,
+          "chgPct": 5.07,
+          "volume": 8966700,
+          "session": "headline",
+          "direction": "up",
+          "name": "XPeng ADR",
+          "sessionDate": "2026-12-29",
+          "targetDate": "2026-12-29"
+        }
+      ],
+      "primarySession": "headline",
+      "primaryDirection": "up",
+      "last": 9.53,
+      "chgPct": 5.07,
+      "volume": 8966700,
+      "tv": {
+        "latestEPS": -0.14,
+        "consensusEPS": -0.11,
+        "priorYrEPS": -0.06,
+        "surpriseEPS_pct": -27.27272727272728,
+        "surpriseEPS_dollar": -0.030000000000000013,
+        "latestRev_M": 3620.0,
+        "consensusRev_M": 3440.0,
+        "priorYrRev_M": 2860.0,
+        "surpriseRev_pct": 5.0,
+        "yrYrRev_pct": 26.573426573426573,
+        "epsYoY_pct": -133.33333333333337,
+        "epsEst_next4": [
+          -0.04,
+          -0.08,
+          -0.05,
+          -0.03
+        ],
+        "revEst_next4": [
+          4690.0,
+          3320.0,
+          4270.0,
+          4680.0
+        ],
+        "yoyBlock": "-133.33% / +26.57%\n--------------------\n-166.67% / +47.48%\n+70.37% / +75.66%\n+76.19% / +46.74%\n+78.57% / +29.28%",
+        "chart": {
+          "quarters": [
+            "Q4 '24",
+            "Q1 '25",
+            "Q2 '25",
+            "Q3 '25",
+            "Q4 '25",
+            "Q1 '26",
+            "Q2 '26",
+            "Q3 '26",
+            "Q4 '26",
+            "Q1 '27",
+            "Q2 '27",
+            "Q3 '27"
+          ],
+          "eps_reported": [
+            -0.19,
+            -0.1,
+            -0.07,
+            -0.06,
+            0.06,
+            -0.27,
+            -0.21,
+            -0.14,
+            null,
+            null,
+            null,
+            null
+          ],
+          "eps_estimate": [
+            -0.22,
+            -0.21,
+            -0.11,
+            -0.05,
+            0.0,
+            -0.11,
+            -0.06,
+            -0.11,
+            -0.04,
+            -0.08,
+            -0.05,
+            -0.03
+          ],
+          "rev_reported_M": [
+            2210.0,
+            2180.0,
+            2550.0,
+            2860.0,
+            3180.0,
+            1890.0,
+            2910.0,
+            3620.0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "rev_estimate_M": [
+            2210.0,
+            2080.0,
+            2490.0,
+            2850.0,
+            3070.0,
+            1870.0,
+            3020.0,
+            3440.0,
+            4690.0,
+            3320.0,
+            4270.0,
+            4680.0
+          ],
+          "latest_idx": 7
+        },
+        "latestReportDate": "2026-04-16",
+        "nextReportDate": null,
+        "surpStale": true
+      },
+      "shortFloat": 5.55,
+      "shortRatio": 5.14,
+      "marketCap_M": 8780,
+      "floatShares_M": 779.78,
+      "perf1M": 5.4,
+      "perf3M": -1.98,
+      "perf6M": -31.1,
+      "perfYTD": -53.8,
+      "perf12M": -55.97,
+      "prevOhlcv": null,
+      "modelPred": {
+        "version": "v12",
+        "gap": 5.29,
+        "predDay": 5.8,
+        "band": [
+          -3.3,
+          3.4
+        ],
+        "tier": "mid",
+        "gapScan": 0.99,
+        "lottery": false,
+        "spike": [
+          0.7,
+          1.3,
+          4.9
+        ],
+        "predHi": 6.7,
+        "predHiBand": [
+          6.0,
+          10.4
+        ],
+        "flags": [
+          "dtc_squeeze"
+        ],
+        "flag": "dtc_squeeze",
+        "asOf": "09:36 開盤定格"
+      }
+    },
+    "UAA": {
+      "symbol": "UAA",
+      "name": "Under Armour",
+      "type": "news",
+      "earningsReaction": false,
+      "catalyst": "大股東 Fairfax 在公開市場加碼約 2,330 萬美元;盤前漲約 2%",
+      "newsDetail": "> **今日漲因:** 盤前漲約 2%。大股東 Fairfax 揭露在耶誕節前加碼約 2,330 萬美元的 Under Armour 股票。\n\n**買進明細:** Prem Watsa 領導的 Fairfax Financial 向美國證管會申報,12/23 以均價 **4.25 美元**買進 **400 萬股** A 類股,12/24 再以均價 **4.20 美元**買進 **150 萬股** C 類股,都是在公開市場買進。\n\n**持股變化:** 加碼後,Fairfax 間接持有約 **4,936 萬股** A 類股與 **2,350 萬股** C 類股。申報同時補列 5 月的兩筆 A 類股交易,金額約 610 萬美元,公司說是行政疏失而漏報。\n\n**股價:** 消息公布後,週一盤後漲 2.7%。盤前報 4.32 美元左右,只比 Fairfax 的買進均價高一點。過去一個月股價下跌約 13%,目前約 **42% 流通股**被放空。\n\n**營運:** 最近一季營收 12.4 億美元,年減約 7%,每股盈餘為零,去年同期是 0.04 美元。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=UAA"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/UAA"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-UAA/news/"
+        }
+      ],
+      "publishedAt": "2026-12-28T16:54:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "Investing.com — Fairfax 加碼",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/under-armour-rises-fairfax-financial-232637421.html",
+          "publishedAt": "2026-12-28T18:26:00-05:00"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 4.32,
+          "chgPct": 1.89,
+          "volume": 7225100,
+          "session": "headline",
+          "direction": "up",
+          "name": "Under Armour",
+          "sessionDate": "2026-12-29",
+          "targetDate": "2026-12-29"
+        }
+      ],
+      "primarySession": "headline",
+      "primaryDirection": "up",
+      "last": 4.32,
+      "chgPct": 1.89,
+      "volume": 7225100,
+      "tv": {
+        "latestEPS": 0.0,
+        "consensusEPS": -0.01,
+        "priorYrEPS": 0.04,
+        "surpriseEPS_pct": 100.0,
+        "surpriseEPS_dollar": 0.01,
+        "latestRev_M": 1240.0,
+        "consensusRev_M": 1230.0,
+        "priorYrRev_M": 1330.0,
+        "surpriseRev_pct": 1.14,
+        "yrYrRev_pct": -6.7669172932330826,
+        "epsYoY_pct": -100.0,
+        "epsEst_next4": [
+          -0.01,
+          0.06,
+          0.02,
+          0.05
+        ],
+        "revEst_next4": [
+          1220.0,
+          1150.0,
+          1110.0,
+          1260.0
+        ],
+        "yoyBlock": "-100.00% / -6.77%\n--------------------\n-111.11% / -8.27%\n+300.00% / -1.71%\n-60.00% / +0.91%\nN/M / +1.61%",
+        "chart": {
+          "quarters": [
+            "Q3 '24",
+            "Q4 '24",
+            "Q1 '25",
+            "Q2 '25",
+            "Q3 '25",
+            "Q4 '25",
+            "Q1 '26",
+            "Q2 '26",
+            "Q3 '26",
+            "Q4 '26",
+            "Q1 '27",
+            "Q2 '27"
+          ],
+          "eps_reported": [
+            0.08,
+            -0.08,
+            0.02,
+            0.04,
+            0.09,
+            -0.03,
+            0.05,
+            0.0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "eps_estimate": [
+            0.04,
+            -0.08,
+            0.03,
+            0.02,
+            -0.01,
+            -0.02,
+            0.02,
+            -0.01,
+            -0.01,
+            0.06,
+            0.02,
+            0.05
+          ],
+          "rev_reported_M": [
+            1400.0,
+            1180.0,
+            1130.0,
+            1330.0,
+            1330.0,
+            1170.0,
+            1100.0,
+            1240.0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "rev_estimate_M": [
+            1340.0,
+            1170.0,
+            1130.0,
+            1310.0,
+            1310.0,
+            1170.0,
+            1110.0,
+            1230.0,
+            1220.0,
+            1150.0,
+            1110.0,
+            1260.0
+          ],
+          "latest_idx": 7
+        },
+        "latestReportDate": "2026-11-06",
+        "nextReportDate": null,
+        "surpStale": true
+      },
+      "shortFloat": 41.98,
+      "shortRatio": 6.86,
+      "marketCap_M": 1830,
+      "floatShares_M": 168.2,
+      "perf1M": -6.86,
+      "perf3M": -2.48,
+      "perf6M": -33.9,
+      "perfYTD": -12.48,
+      "perf12M": -15.38,
+      "prevOhlcv": null,
+      "modelPred": {
+        "version": "v12",
+        "gap": 2.36,
+        "predDay": 0.4,
+        "band": [
+          -6.1,
+          6.5
+        ],
+        "tier": "small",
+        "gapScan": -0.24,
+        "lottery": false,
+        "spike": [
+          0.5,
+          1.8,
+          8.4
+        ],
+        "predHi": 4.2,
+        "predHiBand": [
+          2.9,
+          11.0
+        ],
+        "flags": [
+          "dtc_squeeze"
+        ],
+        "flag": "dtc_squeeze",
+        "asOf": "09:36 開盤定格"
+      }
+    },
+    "MU": {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "type": "policy",
+      "earningsReaction": false,
+      "catalyst": "美國國防部把長鑫存儲移出軍方企業名單,DRAM 漲價速度預計放慢;盤前小跌 0.4%",
+      "newsDetail": "> **今日跌因:** 盤前小跌約 0.4%。美國國防部把中國最大 DRAM 廠長鑫存儲移出軍方企業名單,記憶體漲價速度也預計放慢。\n\n**長鑫移出名單:** 國防部在聯邦公報公告,把**長鑫存儲(CXMT)**移出中國軍方企業名單。公告說這是依照 8 月 18 日上訴法院在禾賽科技案的判決,而且**保留日後以其他理由重新列入的權利**。長鑫是美光、三星、SK 海力士的競爭對手。Investor's Business Daily 等媒體把美光週一的跌勢歸因於這項消息。美光週一收跌 **1.8%**,報 746.26 美元。\n\n**DRAM 價格:** TrendForce 預估 2027 年第一季一般型 DRAM 合約價**季增 3% 至 8%**,低於本季的 10% 至 15%。高頻寬記憶體(HBM)預估上漲 10% 至 15%,本季則是 15% 至 20%。價格仍在上漲,只是漲幅縮小。\n\n**公司現況:** 最近一季營收 **636.1 億美元**,去年同期為 136.4 億美元;每股盈餘 39.93 美元,去年同期 4.78 美元。盤前報 743.56 美元左右。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=MU"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/MU"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-MU/news/"
+        }
+      ],
+      "publishedAt": "2026-12-28T11:05:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "Investing.com — 長鑫移出名單",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cxmt-shares-rise-u-removes-050425543.html",
+          "publishedAt": "2026-12-29T00:04:00-05:00"
+        },
+        {
+          "label": "GuruFocus — 記憶體價格預估",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-warns-8-nand-price-123521861.html",
+          "publishedAt": "2026-12-29T07:35:00-05:00"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 743.56,
+          "chgPct": -0.36,
+          "volume": 24139400,
+          "session": "headline",
+          "direction": "down",
+          "name": "Micron Technology",
+          "sessionDate": "2026-12-29",
+          "targetDate": "2026-12-29"
+        }
+      ],
+      "primarySession": "headline",
+      "primaryDirection": "down",
+      "last": 743.56,
+      "chgPct": -0.36,
+      "volume": 24139400,
+      "tv": {
+        "latestEPS": 39.93,
+        "consensusEPS": 38.51,
+        "priorYrEPS": 4.78,
+        "surpriseEPS_pct": 3.68,
+        "surpriseEPS_dollar": 1.4200000000000017,
+        "latestRev_M": 63610.0,
+        "consensusRev_M": 62310.0,
+        "priorYrRev_M": 13640.0,
+        "surpriseRev_pct": 2.1,
+        "yrYrRev_pct": 366.34897360703815,
+        "epsYoY_pct": 735.3556485355648,
+        "epsEst_next4": [
+          43.38,
+          46.73,
+          50.1,
+          51.85
+        ],
+        "revEst_next4": [
+          68180.0,
+          72190.0,
+          76190.0,
+          78560.0
+        ],
+        "yoyBlock": "+735.36% / +366.35%\n--------------------\n+255.57% / +185.75%\n+86.10% / +74.12%\n+49.91% / +40.49%\n+29.85% / +23.50%",
+        "chart": {
+          "quarters": [
+            "Q2 '25",
+            "Q3 '25",
+            "Q4 '25",
+            "Q1 '26",
+            "Q2 '26",
+            "Q3 '26",
+            "Q4 '26",
+            "Q1 '27",
+            "Q2 '27",
+            "Q3 '27",
+            "Q4 '27",
+            "Q1 '28"
+          ],
+          "eps_reported": [
+            1.56,
+            1.91,
+            3.03,
+            4.78,
+            12.2,
+            25.11,
+            33.42,
+            39.93,
+            null,
+            null,
+            null,
+            null
+          ],
+          "eps_estimate": [
+            1.43,
+            1.6,
+            2.86,
+            3.96,
+            9.19,
+            20.86,
+            31.77,
+            38.51,
+            43.38,
+            46.73,
+            50.1,
+            51.85
+          ],
+          "rev_reported_M": [
+            8050.000000000001,
+            9300.0,
+            11310.0,
+            13640.0,
+            23860.0,
+            41460.0,
+            54230.0,
+            63610.0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "rev_estimate_M": [
+            7900.0,
+            8860.0,
+            11220.0,
+            12910.0,
+            19970.0,
+            35910.0,
+            51330.0,
+            62310.0,
+            68180.0,
+            72190.0,
+            76190.0,
+            78560.0
+          ],
+          "latest_idx": 7
+        },
+        "latestReportDate": "2026-12-18",
+        "nextReportDate": null,
+        "surpStale": true
+      },
+      "shortFloat": 2.32,
+      "shortRatio": 0.78,
+      "marketCap_M": 813130,
+      "floatShares_M": 1130,
+      "perf1M": 4.16,
+      "perf3M": -32.48,
+      "perf6M": -30.33,
+      "perfYTD": 151.98,
+      "perf12M": 145.76,
+      "prevOhlcv": null,
+      "modelPred": {
+        "version": "v12",
+        "gap": -0.44,
+        "predDay": -1.7,
         "band": [
           -2.3,
           2.3
         ],
         "tier": "big",
-        "gapScan": -0.03,
+        "gapScan": -0.96,
         "lottery": false,
         "spike": [
           0.6,
           1.5,
-          3.8
+          3.9
         ],
-        "predHi": 1.3,
+        "predHi": 1.1,
         "predHiBand": [
-          0.4,
-          3.6
+          0.2,
+          3.4
         ],
-        "predQuant": -0.1,
+        "predQuant": -1.7,
+        "qual": {
+          "adj": 0.0,
+          "confidence": "medium",
+          "reasoning": "當日消息對股價影響小,跟隨大盤與族群"
+        },
+        "asOf": "09:36 開盤定格"
+      }
+    },
+    "ANT": {
+      "symbol": "ANT",
+      "name": "Anthropic PBC",
+      "type": "news",
+      "earningsReaction": false,
+      "catalyst": "已停用未事先告知的 Claude 電腦偵測測試;盤前漲約 1%,查不到直接推升股價的消息",
+      "newsDetail": "> **今日漲因:** 盤前漲約 1.2%,查不到直接推升股價的消息。當日焦點是公司停用 Claude 桌面版一項未事先告知用戶的電腦偵測測試。\n\n**事件經過:** 研究人員發現 Claude 桌面版含有一個未公開的偵測元件。離線測試中,它對 Windows 電腦做了 **153 次系統查詢**,產生 **136 個欄位**的報告,內容包括防毒軟體、開放的連接埠與鍵盤滑鼠活動次數。實際傳回公司的資料有多少,目前還不清楚。\n\n**影響範圍:** 報導指出,測試從 12/15 進行到 12/27,涵蓋**不到 10%** 的個人桌面版帳號。\n\n**公司說法:** Claude Code 開發團隊成員 Addy Osmani 12/27 在 X 上表示,測試是為了找出大量註冊帳號與轉售使用權的人,沒有讀取對話內容,而且**已經關閉**。目前查不到用戶取消訂閱的人數。\n\n**股價:** 週一收跌 1.8%,報 154.16 美元,盤前約 155.95 美元。最近一季營收約 169.6 億美元。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=ANT"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/ANT"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-ANT/news/"
+        }
+      ],
+      "publishedAt": "2026-12-28T12:00:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "Decrypt — Claude 桌面版偵測測試",
+          "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic"
+        },
+        {
+          "label": "Security Affairs — 公司回應",
+          "url": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html"
+        },
+        {
+          "label": "Ynet — 測試範圍",
+          "url": "https://www.ynetnews.com/tech-and-digital/article/bj6mgbzgqx"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 155.95,
+          "chgPct": 1.16,
+          "volume": 95621000,
+          "session": "headline",
+          "direction": "up",
+          "name": "Anthropic PBC",
+          "sessionDate": "2026-12-29",
+          "targetDate": "2026-12-29"
+        }
+      ],
+      "primarySession": "headline",
+      "primaryDirection": "up",
+      "last": 155.95,
+      "chgPct": 1.16,
+      "volume": 95621000,
+      "tv": {
+        "latestEPS": 0.22,
+        "consensusEPS": 1.45,
+        "priorYrEPS": null,
+        "surpriseEPS_pct": -84.84,
+        "surpriseEPS_dollar": -1.23,
+        "latestRev_M": 16960.0,
+        "consensusRev_M": 16960.0,
+        "priorYrRev_M": null,
+        "surpriseRev_pct": 0.0,
+        "yrYrRev_pct": null,
+        "epsYoY_pct": null,
+        "epsEst_next4": [
+          -0.31,
+          -0.34,
+          -0.25,
+          -0.04
+        ],
+        "revEst_next4": [
+          20290.0,
+          24250.0,
+          29980.0,
+          37410.0
+        ],
+        "yoyBlock": "N/M / N/M\n--------------------\nN/M / N/M\nN/M / N/M\n-200.00% / +159.57%\n-118.18% / +120.58%",
+        "chart": {
+          "quarters": [
+            "Q2 '26",
+            "Q3 '26",
+            "Q4 '26",
+            "Q1 '27",
+            "Q2 '27",
+            "Q3 '27"
+          ],
+          "eps_reported": [
+            0.25,
+            0.22,
+            null,
+            null,
+            null,
+            null
+          ],
+          "eps_estimate": [
+            null,
+            1.45,
+            -0.31,
+            -0.34,
+            -0.25,
+            -0.04
+          ],
+          "rev_reported_M": [
+            11550.0,
+            16960.0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "rev_estimate_M": [
+            null,
+            16960.0,
+            20290.0,
+            24250.0,
+            29980.0,
+            37410.0
+          ],
+          "latest_idx": 1
+        },
+        "latestReportDate": null,
+        "nextReportDate": null,
+        "surpStale": true
+      },
+      "shortFloat": 19.45,
+      "shortRatio": 0.9,
+      "marketCap_M": 2047760,
+      "floatShares_M": 1010,
+      "perf1M": 43.92,
+      "perf3M": null,
+      "perf6M": null,
+      "perfYTD": 37.4,
+      "perf12M": null,
+      "prevOhlcv": null,
+      "modelPred": {
+        "version": "v12",
+        "gap": 1.2,
+        "predDay": 1.4,
+        "band": [
+          -2.3,
+          2.3
+        ],
+        "tier": "big",
+        "gapScan": 0.69,
+        "lottery": false,
+        "spike": [
+          1.6,
+          2.5,
+          4.8
+        ],
+        "predHi": 3.7,
+        "predHiBand": [
+          2.8,
+          6.1
+        ],
+        "predQuant": 1.4,
+        "qual": {
+          "adj": 0.0,
+          "confidence": "medium",
+          "reasoning": "當日消息對股價影響小,跟隨大盤與族群"
+        },
+        "asOf": "09:36 開盤定格"
+      }
+    },
+    "SKHY": {
+      "symbol": "SKHY",
+      "name": "SK hynix ADR",
+      "type": "policy",
+      "earningsReaction": false,
+      "catalyst": "競爭對手長鑫存儲移出美國軍方企業名單,週一跌 2.4%,盤前小跌",
+      "newsDetail": "> **今日跌因:** 盤前小跌約 0.2%。美國國防部把競爭對手長鑫存儲移出軍方企業名單,週一已先跌 2.4%。\n\n**長鑫移出名單:** 長鑫存儲(CXMT)是中國最大的 DRAM 廠,也是 SK 海力士的直接競爭對手。國防部說,移出名單是依照 8 月 18 日上訴法院在禾賽科技案的判決,日後仍可能用其他理由重新列入。長鑫在上海的股價週二上漲約 1.5%。\n\n**價格預測:** TrendForce 預估 2027 年第一季一般型 DRAM 合約價季增 **3% 至 8%**,高頻寬記憶體(HBM)季增 **10% 至 15%**,兩者漲幅都比本季小。同一份報告預估 NAND 合約價會下跌 3% 至 8%。\n\n**族群背景:** 週一美國記憶體與晶片股受到對中晶片出口管制法影響而走弱。亞洲科技股週二已回穩,SK 海力士美國存託憑證盤前報 **121.30 美元**左右,週一收 121.48 美元。\n\n**公司現況:** 最近一季換算營收約 782 億美元,去年同期約 171 億美元。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=SKHY"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/SKHY"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-SKHY/news/"
+        }
+      ],
+      "publishedAt": "2026-12-28T11:05:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "Investing.com — 長鑫移出名單",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cxmt-shares-rise-u-removes-050425543.html",
+          "publishedAt": "2026-12-29T00:04:00-05:00"
+        },
+        {
+          "label": "GuruFocus — 記憶體價格預估",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-warns-8-nand-price-123521861.html",
+          "publishedAt": "2026-12-29T07:35:00-05:00"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 121.28,
+          "chgPct": -0.17,
+          "volume": 15365400,
+          "session": "headline",
+          "direction": "down",
+          "name": "SK hynix ADR",
+          "sessionDate": "2026-12-29",
+          "targetDate": "2026-12-29"
+        }
+      ],
+      "primarySession": "headline",
+      "primaryDirection": "down",
+      "last": 121.28,
+      "chgPct": -0.17,
+      "volume": 15365400,
+      "tv": {
+        "latestEPS": 4.08,
+        "consensusEPS": 6.2,
+        "priorYrEPS": 1.25,
+        "surpriseEPS_pct": -34.11,
+        "surpriseEPS_dollar": -2.12,
+        "latestRev_M": 78210.0,
+        "consensusRev_M": 71350.0,
+        "priorYrRev_M": 17080.0,
+        "surpriseRev_pct": 9.61,
+        "yrYrRev_pct": 357.903981264637,
+        "epsYoY_pct": 226.40000000000003,
+        "epsEst_next4": [
+          8.52,
+          8.94,
+          9.64,
+          10.31
+        ],
+        "revEst_next4": [
+          95590.0,
+          100190.0,
+          106880.0,
+          111940.0
+        ],
+        "yoyBlock": "+226.40% / +357.90%\n--------------------\n+487.59% / +314.17%\n+133.42% / +182.23%\n+6.17% / +95.04%\n+152.70% / +43.13%",
+        "chart": {
+          "quarters": [
+            "Q4 '24",
+            "Q1 '25",
+            "Q2 '25",
+            "Q3 '25",
+            "Q4 '25",
+            "Q1 '26",
+            "Q2 '26",
+            "Q3 '26",
+            "Q4 '26",
+            "Q1 '27",
+            "Q2 '27",
+            "Q3 '27"
+          ],
+          "eps_reported": [
+            0.81,
+            0.8,
+            0.68,
+            1.25,
+            1.45,
+            3.83,
+            9.08,
+            4.08,
+            null,
+            null,
+            null,
+            null
+          ],
+          "eps_estimate": [
+            0.62,
+            0.45,
+            0.66,
+            0.9,
+            1.22,
+            2.55,
+            4.79,
+            6.2,
+            8.52,
+            8.94,
+            9.64,
+            10.31
+          ],
+          "rev_reported_M": [
+            13810.0,
+            12290.0,
+            16260.000000000002,
+            17080.0,
+            23080.0,
+            35500.0,
+            54800.0,
+            78210.0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "rev_estimate_M": [
+            13700.0,
+            11900.0,
+            14930.0,
+            17450.0,
+            21660.0,
+            33950.0,
+            55710.0,
+            71350.0,
+            95590.0,
+            100190.0,
+            106880.0,
+            111940.0
+          ],
+          "latest_idx": 7
+        },
+        "latestReportDate": null,
+        "nextReportDate": null,
+        "surpStale": true
+      },
+      "shortFloat": 0.55,
+      "shortRatio": 1.83,
+      "marketCap_M": 817760,
+      "floatShares_M": 6860,
+      "perf1M": -6.67,
+      "perf3M": -35.4,
+      "perf6M": null,
+      "perfYTD": -30.02,
+      "perf12M": null,
+      "prevOhlcv": null,
+      "modelPred": {
+        "version": "v12",
+        "gap": -0.27,
+        "predDay": -1.5,
+        "band": [
+          -2.3,
+          2.3
+        ],
+        "tier": "big",
+        "gapScan": -0.54,
+        "lottery": false,
+        "spike": [
+          0.4,
+          1.3,
+          3.7
+        ],
+        "predHi": 1.0,
+        "predHiBand": [
+          0.1,
+          3.4
+        ],
+        "predQuant": -1.5,
+        "qual": {
+          "adj": 0.0,
+          "confidence": "medium",
+          "reasoning": "當日消息對股價影響小,跟隨大盤與族群"
+        },
+        "asOf": "09:36 開盤定格"
+      }
+    },
+    "AVGO": {
+      "symbol": "AVGO",
+      "name": "Broadcom Inc",
+      "type": "news",
+      "earningsReaction": false,
+      "catalyst": "與 Frore 合作開發 AI 晶片液冷散熱,散熱板對應單顆逾 3,000 瓦;盤前小跌 0.6%",
+      "newsDetail": "> **今日跌因:** 盤前小跌約 0.6%,跟隨大型科技股走弱。公司面有散熱合作與升評兩項正面消息。\n\n**散熱合作:** Frore Systems 週二(12/29)宣布與博通合作,為博通下一代客製化 AI 晶片設計液冷散熱板。這款晶片單顆功耗**超過 3,000 瓦**,供大型雲端業者使用。博通 AI 系統開發副總 Ken Kutzler 表示,雙方的合作有助發揮新一代晶片的效能。**合作金額沒有公布。**\n\n**分析師動作:** Erste Group 把博通評等由**持有上調到買進**,理由是 AI 業務成長,而且估值低於同業。報導沒有提到目標價。\n\n**知名投資人買進:** Michael Burry 12/23 揭露買進博通股票與長天期買權,沒有公布金額。\n\n**股價與營運:** 週一收漲 1.4%,報 **404.12 美元**,盤前約 401.84 美元。最近一季營收 **354.4 億美元,年增約 97%**,每股盈餘 3.91 美元,去年同期 1.95 美元。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=AVGO"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/AVGO"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-AVGO/news/"
+        }
+      ],
+      "publishedAt": "2026-12-29T05:51:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "Frore Systems 新聞稿(PR Newswire)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/frore-systems-collaborates-broadcom-deliver-105100968.html",
+          "publishedAt": "2026-12-29T05:51:00-05:00"
+        },
+        {
+          "label": "Investing.com — Erste 升評",
+          "url": "https://www.investing.com/news/analyst-ratings/erste-group-upgrades-broadcom-stock-rating-to-buy-on-ai-growth-93CH-5104313"
+        },
+        {
+          "label": "TipRanks — Burry 買進博通",
+          "url": "https://www.tipranks.com/news/article/michael-burrys-new-broadcom-avgo-bet-could-be-timely"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 401.6,
+          "chgPct": -0.62,
+          "volume": 15866900,
+          "session": "headline",
+          "direction": "down",
+          "name": "Broadcom Inc",
+          "sessionDate": "2026-12-29",
+          "targetDate": "2026-12-29"
+        }
+      ],
+      "primarySession": "headline",
+      "primaryDirection": "down",
+      "last": 401.6,
+      "chgPct": -0.62,
+      "volume": 15866900,
+      "tv": {
+        "latestEPS": 3.91,
+        "consensusEPS": 3.83,
+        "priorYrEPS": 1.95,
+        "surpriseEPS_pct": 2.11,
+        "surpriseEPS_dollar": 0.08000000000000007,
+        "latestRev_M": 35440.0,
+        "consensusRev_M": 34890.0,
+        "priorYrRev_M": 18020.0,
+        "surpriseRev_pct": 1.58,
+        "yrYrRev_pct": 96.67036625971143,
+        "epsYoY_pct": 100.51282051282054,
+        "epsEst_next4": [
+          4.25,
+          4.63,
+          5.13,
+          5.77
+        ],
+        "revEst_next4": [
+          38520.0,
+          42090.0,
+          46420.0,
+          51620.0
+        ],
+        "yoyBlock": "+100.51% / +96.67%\n--------------------\n+107.32% / +99.48%\n+89.75% / +89.68%\n+54.52% / +56.88%\n+47.57% / +45.65%",
+        "chart": {
+          "quarters": [
+            "Q1 '25",
+            "Q2 '25",
+            "Q3 '25",
+            "Q4 '25",
+            "Q1 '26",
+            "Q2 '26",
+            "Q3 '26",
+            "Q4 '26",
+            "Q1 '27",
+            "Q2 '27",
+            "Q3 '27",
+            "Q4 '27"
+          ],
+          "eps_reported": [
+            1.6,
+            1.58,
+            1.69,
+            1.95,
+            2.05,
+            2.44,
+            3.32,
+            3.91,
+            null,
+            null,
+            null,
+            null
+          ],
+          "eps_estimate": [
+            1.51,
+            1.57,
+            1.66,
+            1.87,
+            2.03,
+            2.4,
+            3.22,
+            3.83,
+            4.25,
+            4.63,
+            5.13,
+            5.77
+          ],
+          "rev_reported_M": [
+            14920.0,
+            15000.0,
+            15950.0,
+            18020.0,
+            19310.0,
+            22190.0,
+            29590.0,
+            35440.0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "rev_estimate_M": [
+            14620.0,
+            14960.0,
+            15830.0,
+            17470.0,
+            19260.0,
+            22130.0,
+            29240.0,
+            34890.0,
+            38520.0,
+            42090.0,
+            46420.0,
+            51620.0
+          ],
+          "latest_idx": 7
+        },
+        "latestReportDate": "2026-12-16",
+        "nextReportDate": null,
+        "surpStale": true
+      },
+      "shortFloat": 1.36,
+      "shortRatio": 2.21,
+      "marketCap_M": 1930210,
+      "floatShares_M": 4690,
+      "perf1M": 24.41,
+      "perf3M": 14.89,
+      "perf6M": 9.24,
+      "perfYTD": 16.58,
+      "perf12M": 15.33,
+      "prevOhlcv": null,
+      "modelPred": {
+        "version": "v12",
+        "gap": -0.6,
+        "predDay": -0.4,
+        "band": [
+          -2.3,
+          2.3
+        ],
+        "tier": "big",
+        "gapScan": -1.06,
+        "lottery": false,
+        "spike": [
+          0,
+          0.7,
+          3.1
+        ],
+        "predHi": 0.1,
+        "predHiBand": [
+          -0.6,
+          2.5
+        ],
+        "predQuant": -0.4,
         "qual": {
           "adj": 0.0,
           "confidence": "medium",
@@ -370,13 +1655,13 @@
       },
       "shortFloat": 5.13,
       "shortRatio": 0.6,
-      "marketCap_M": 100250,
+      "marketCap_M": 100290,
       "floatShares_M": 1120,
-      "perf1M": -1.96,
-      "perf3M": -59.51,
-      "perf6M": -65.33,
-      "perfYTD": 196.81,
-      "perf12M": 193.3,
+      "perf1M": -1.92,
+      "perf3M": -59.49,
+      "perf6M": -65.32,
+      "perfYTD": 196.93,
+      "perf12M": 193.42,
       "prevOhlcv": null,
       "modelPred": {
         "version": "v12",
@@ -408,80 +1693,88 @@
         "asOf": "09:36 開盤定格"
       }
     },
-    "META": {
-      "symbol": "META",
-      "name": "Meta Platforms",
-      "type": "news",
+    "USAR": {
+      "symbol": "USAR",
+      "name": "USA Rare Earth",
+      "type": "policy",
       "earningsReaction": false,
-      "catalyst": "隨大型科技股小跌 0.2%;荷蘭法院要求停售智慧眼鏡,公司將上訴",
-      "newsDetail": "> **今日跌因:** 盤前小跌約 0.2%,跟隨大型科技股走弱。另外,荷蘭法院要求 Meta 停售智慧眼鏡,公司表示會上訴。\n\n**判決內容:** 阿姆斯特丹法院在 12/24 以隱私疑慮為由,要求 Meta **停止在荷蘭銷售智慧眼鏡**,也禁止用荷蘭居民的錄影資料訓練 AI 模型。如果不遵守,從 **1/18** 起每天罰 **10 萬歐元**,上限 1,000 萬歐元,約 1,070 萬美元。\n\n**公司回應:** Meta 不同意判決,準備上訴。\n\n**影響規模:** 做眼鏡的 Reality Labs 第三季營收 **4.43 億美元**,占全公司不到 1%,單季虧損 41 億美元。Meta 第三季總營收是 **646 億美元**。對公司來說,罰款金額很小,需要留意的是訓練資料的限制會不會擴大到其他國家。\n\n**股價:** 盤前報 727.71 美元左右,大型科技股多數小跌。",
+      "catalyst": "市場押注中國用稀土反制晶片出口管制法,週一漲 13% 後盤前再漲約 2%",
+      "newsDetail": "> **今日漲因:** 盤前再漲約 2%,延續週一 13% 的漲勢。市場押注中國會用稀土反制美國的晶片出口管制法。\n\n**背景:** 川普 12/27 表示會讓對中晶片出口管制法案成為法律,1/1 生效。中國商務部已警告會反制。路透 12/23 報導,北京考慮的選項最嚴重可到**全面禁止稀土出口**。\n\n**供應依賴:** 國際能源總署資料顯示,中國占 2024 年全球燒結永久磁鐵產量的 **94%**。\n\n**公司營運:** 第三季營收 **300 萬美元**,其中磁鐵只有 20 萬美元。財務長表示,業績下滑是因為中國出口限制造成原料短缺,所以全面禁令也可能影響自家磁鐵廠的原料。巴西 Serra Verde 礦 11 月開始銷售,每公斤售價約 97 美元。\n\n**接下來的日期:** 美中休戰延長到 2027/7/10,但中國公布的部分稀土管制暫停措施在 **1/10** 到期。\n\n**股價:** 週一收 6.90 美元左右,盤前約 7.04 美元,約 41% 流通股被放空。",
       "newsLinks": [
         {
           "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=META"
+          "url": "https://finviz.com/quote.ashx?t=USAR"
         },
         {
           "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/META"
+          "url": "https://finance.yahoo.com/quote/USAR"
         },
         {
           "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-META/news/"
+          "url": "https://www.tradingview.com/symbols/NASDAQ-USAR/news/"
         }
       ],
-      "publishedAt": "2026-12-29T06:54:00-05:00",
+      "publishedAt": "2026-12-29T07:28:00-05:00",
       "publishedTimezone": "ET",
       "sources": [
         {
-          "label": "GuruFocus — Meta 將上訴",
-          "url": "https://finance.yahoo.com/technology/ai/articles/meta-appeal-smart-glasses-ruling-115429941.html",
-          "publishedAt": "2026-12-29T06:54:00-05:00"
+          "label": "TIKR — USA Rare Earth 一週漲 33%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-33-week-122830567.html",
+          "publishedAt": "2026-12-29T07:28:00-05:00"
         }
       ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
+      "seanAnalysis": {
+        "verdict": "WATCH",
+        "summary": "題材最熱但上週已來回翻兩次,守住 $6.4 才看,跌破 $6.2 退出",
+        "sourceDate": "2026-12-28"
+      },
+      "milanAnalysis": {
+        "score": 5,
+        "summary": "出口管制法確定生效,但中國的稀土反制還只是市場猜測",
+        "sourceDate": "2026-12-28"
+      },
       "sessions": [
         {
-          "last": 727.8,
-          "chgPct": -0.18,
-          "volume": 8693300,
+          "last": 7.07,
+          "chgPct": 2.51,
+          "volume": 144947600,
           "session": "headline",
-          "direction": "down",
-          "name": "Meta Platforms",
+          "direction": "up",
+          "name": "USA Rare Earth",
           "sessionDate": "2026-12-29",
           "targetDate": "2026-12-29"
         }
       ],
       "primarySession": "headline",
-      "primaryDirection": "down",
-      "last": 727.8,
-      "chgPct": -0.18,
-      "volume": 8693300,
+      "primaryDirection": "up",
+      "last": 7.07,
+      "chgPct": 2.51,
+      "volume": 144947600,
       "tv": {
-        "latestEPS": 3.83,
-        "consensusEPS": 6.54,
-        "priorYrEPS": 1.05,
-        "surpriseEPS_pct": -41.42,
-        "surpriseEPS_dollar": -2.71,
-        "latestRev_M": 64599.99999999999,
-        "consensusRev_M": 63340.0,
-        "priorYrRev_M": 51240.0,
-        "surpriseRev_pct": 1.99,
-        "yrYrRev_pct": 26.073380171740812,
-        "epsYoY_pct": 264.76190476190476,
+        "latestEPS": -0.44,
+        "consensusEPS": -0.1,
+        "priorYrEPS": -1.64,
+        "surpriseEPS_pct": -339.99999999999994,
+        "surpriseEPS_dollar": -0.33999999999999997,
+        "latestRev_M": 3.0,
+        "consensusRev_M": 12.86,
+        "priorYrRev_M": 0.0,
+        "surpriseRev_pct": -76.66,
+        "yrYrRev_pct": null,
+        "epsYoY_pct": 73.17073170731707,
         "epsEst_next4": [
-          8.39,
-          7.56,
-          7.76,
-          8.28
+          -0.2,
+          -0.19,
+          -0.19,
+          -0.18
         ],
         "revEst_next4": [
-          75080.0,
-          68610.0,
-          74210.0,
-          78770.0
+          27.42,
+          49.95,
+          67.96,
+          101.97
         ],
-        "yoyBlock": "+264.76% / +26.07%\n--------------------\n-5.52% / +25.36%\n-27.59% / +21.84%\n+25.57% / +22.06%\n+116.19% / +21.93%",
+        "yoyBlock": "+73.17% / N/M\n--------------------\n-5.26% / +1571.95%\n-58.33% / +776.32%\n-26.67% / +1067.70%\n+59.09% / +3299.00%",
         "chart": {
           "quarters": [
             "Q4 '24",
@@ -498,359 +1791,183 @@
             "Q3 '27"
           ],
           "eps_reported": [
-            8.02,
-            6.43,
-            7.14,
-            1.05,
-            8.88,
-            10.44,
-            6.18,
-            3.83,
+            -0.15,
+            0.58,
+            -0.08,
+            -1.64,
+            -0.19,
+            -0.12,
+            -0.15,
+            -0.44,
             null,
             null,
             null,
             null
           ],
           "eps_estimate": [
-            6.76,
-            5.23,
-            5.88,
-            6.72,
-            8.21,
-            6.7,
-            7.19,
-            6.54,
-            8.39,
-            7.56,
-            7.76,
-            8.28
+            null,
+            -0.04,
+            -0.1,
+            -0.1,
+            -0.2,
+            -0.13,
+            -0.11,
+            -0.1,
+            -0.2,
+            -0.19,
+            -0.19,
+            -0.18
           ],
           "rev_reported_M": [
-            48380.0,
-            42310.0,
-            47520.0,
-            51240.0,
-            59890.0,
-            56310.0,
-            60800.0,
-            64599.99999999999,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.64,
+            5.7,
+            5.82,
+            3.0,
             null,
             null,
             null,
             null
           ],
           "rev_estimate_M": [
-            47000.0,
-            41340.0,
-            44820.0,
-            49510.0,
-            58460.0,
-            55560.0,
-            60220.0,
-            63340.0,
-            75080.0,
-            68610.0,
-            74210.0,
-            78770.0
+            null,
+            null,
+            0.0,
+            0.0,
+            0.0,
+            4.23,
+            8.04,
+            12.86,
+            27.42,
+            49.95,
+            67.96,
+            101.97
           ],
           "latest_idx": 7
         },
-        "latestReportDate": "2026-10-22",
+        "latestReportDate": "2026-11-12",
         "nextReportDate": null,
         "surpStale": true
       },
-      "shortFloat": 2.55,
-      "shortRatio": 3.19,
-      "marketCap_M": 1838990,
-      "floatShares_M": 2210,
-      "perf1M": 13.57,
-      "perf3M": -0.8,
-      "perf6M": 17.38,
-      "perfYTD": 8.99,
-      "perf12M": 8.03,
+      "shortFloat": 40.99,
+      "shortRatio": 3.92,
+      "marketCap_M": 3120,
+      "floatShares_M": 247.12,
+      "perf1M": 7.42,
+      "perf3M": -48.5,
+      "perf6M": -63.71,
+      "perfYTD": -39.07,
+      "perf12M": -40.22,
       "prevOhlcv": null,
       "modelPred": {
         "version": "v12",
-        "gap": -0.26,
-        "predDay": -0.1,
+        "gap": 2.23,
+        "predDay": 1.5,
         "band": [
-          -2.3,
-          2.3
+          -3.3,
+          3.4
         ],
-        "tier": "big",
-        "gapScan": -0.4,
+        "tier": "mid",
+        "gapScan": 2.54,
         "lottery": false,
         "spike": [
-          0,
-          0.3,
-          2.7
+          2.9,
+          3.6,
+          7.1
         ],
-        "predHi": 0.0,
+        "predHi": 5.9,
         "predHiBand": [
-          -0.3,
-          2.4
+          5.2,
+          9.5
         ],
-        "predQuant": -0.1,
-        "qual": {
-          "adj": 0.0,
-          "confidence": "medium",
-          "reasoning": "當日消息對股價影響小,跟隨大盤與族群"
-        },
         "asOf": "09:36 開盤定格"
       }
     },
-    "ANT": {
-      "symbol": "ANT",
-      "name": "Anthropic PBC",
+    "TSLA": {
+      "symbol": "TSLA",
+      "name": "Tesla Inc",
       "type": "news",
       "earningsReaction": false,
-      "catalyst": "已停用未事先告知的 Claude 電腦偵測測試;盤前漲約 1%,查不到直接推升股價的消息",
-      "newsDetail": "> **今日漲因:** 盤前漲約 1.2%,查不到直接推升股價的消息。當日焦點是公司停用 Claude 桌面版一項未事先告知用戶的電腦偵測測試。\n\n**事件經過:** 研究人員發現 Claude 桌面版含有一個未公開的偵測元件。離線測試中,它對 Windows 電腦做了 **153 次系統查詢**,產生 **136 個欄位**的報告,內容包括防毒軟體、開放的連接埠與鍵盤滑鼠活動次數。實際傳回公司的資料有多少,目前還不清楚。\n\n**影響範圍:** 報導指出,測試從 12/15 進行到 12/27,涵蓋**不到 10%** 的個人桌面版帳號。\n\n**公司說法:** Claude Code 開發團隊成員 Addy Osmani 12/27 在 X 上表示,測試是為了找出大量註冊帳號與轉售使用權的人,沒有讀取對話內容,而且**已經關閉**。目前查不到用戶取消訂閱的人數。\n\n**股價:** 週一收跌 1.8%,報 154.16 美元,盤前約 155.95 美元。最近一季營收約 169.6 億美元。",
+      "catalyst": "美國監管機關把車門把手調查擴大到 370 萬輛,升級為工程分析",
+      "newsDetail": "> **今日跌因:** 盤前小跌約 0.2%。美國監管機關把特斯拉車門把手調查擴大到 370 萬輛,離召回更近一步。\n\n**調查升級:** 美國國家公路交通安全管理局(NHTSA)週一把調查升級為**工程分析**,範圍從約 17.4 萬輛 2021 年 Model Y,擴大到 **Model S、3、X、Y 與 Cybertruck 共 370 萬輛**,是原本的 21 倍多。工程分析是要求召回之前的一個階段。\n\n**調查重點:** 車輛斷電時,電子車門可能讓乘客受困,或讓救援人員打不開車門。調查從 2025 年 9 月開始。\n\n**中國先例:** 特斯拉先前在中國因類似問題召回近 **300 萬輛**,做法是加貼緊急開門標示,並用軟體更新讓車窗在碰撞後自動降下。美國若要求召回,成本取決於能否用同樣方式處理,或必須更換硬體。\n\n**接下來的數據:** 特斯拉近日將公布第四季交車量。Yahoo Finance 報導的市場預估約 **47.96 萬輛**;Electrek 估算,要追平 2023 年的全年紀錄需要約 48.39 萬輛。\n\n**股價:** 週一收跌 2.0%,盤前報 385.18 美元左右。",
       "newsLinks": [
         {
           "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=ANT"
+          "url": "https://finviz.com/quote.ashx?t=TSLA"
         },
         {
           "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/ANT"
+          "url": "https://finance.yahoo.com/quote/TSLA"
         },
         {
           "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-ANT/news/"
+          "url": "https://www.tradingview.com/symbols/NASDAQ-TSLA/news/"
         }
       ],
-      "publishedAt": "2026-12-28T12:00:00-05:00",
+      "publishedAt": "2026-12-29T06:45:00-05:00",
       "publishedTimezone": "ET",
       "sources": [
         {
-          "label": "Decrypt — Claude 桌面版偵測測試",
-          "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic"
+          "label": "Yahoo Finance — 車門調查擴大到五款車",
+          "url": "https://finance.yahoo.com/markets/stocks/article/us-dramatically-expands-tesla-door-handle-investigation-to-include-all-5-models-125118836.html",
+          "publishedAt": "2026-12-29T07:30:00-05:00"
         },
         {
-          "label": "Security Affairs — 公司回應",
-          "url": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html"
-        },
-        {
-          "label": "Ynet — 測試範圍",
-          "url": "https://www.ynetnews.com/tech-and-digital/article/bj6mgbzgqx"
+          "label": "MT Newswires",
+          "url": "https://finance.yahoo.com/news/tesla-faces-nhtsa-engineering-probe-120903814.html",
+          "publishedAt": "2026-12-29T07:09:00-05:00"
         }
       ],
       "seanAnalysis": null,
       "milanAnalysis": null,
       "sessions": [
         {
-          "last": 155.95,
-          "chgPct": 1.16,
-          "volume": 95621000,
-          "session": "headline",
-          "direction": "up",
-          "name": "Anthropic PBC",
-          "sessionDate": "2026-12-29",
-          "targetDate": "2026-12-29"
-        }
-      ],
-      "primarySession": "headline",
-      "primaryDirection": "up",
-      "last": 155.95,
-      "chgPct": 1.16,
-      "volume": 95621000,
-      "tv": {
-        "latestEPS": 0.22,
-        "consensusEPS": 1.45,
-        "priorYrEPS": null,
-        "surpriseEPS_pct": -84.84,
-        "surpriseEPS_dollar": -1.23,
-        "latestRev_M": 16960.0,
-        "consensusRev_M": 16960.0,
-        "priorYrRev_M": null,
-        "surpriseRev_pct": 0.0,
-        "yrYrRev_pct": null,
-        "epsYoY_pct": null,
-        "epsEst_next4": [
-          -0.31,
-          -0.34,
-          -0.25,
-          -0.04
-        ],
-        "revEst_next4": [
-          20290.0,
-          24250.0,
-          29980.0,
-          37410.0
-        ],
-        "yoyBlock": "N/M / N/M\n--------------------\nN/M / N/M\nN/M / N/M\n-200.00% / +159.57%\n-118.18% / +120.58%",
-        "chart": {
-          "quarters": [
-            "Q2 '26",
-            "Q3 '26",
-            "Q4 '26",
-            "Q1 '27",
-            "Q2 '27",
-            "Q3 '27"
-          ],
-          "eps_reported": [
-            0.25,
-            0.22,
-            null,
-            null,
-            null,
-            null
-          ],
-          "eps_estimate": [
-            null,
-            1.45,
-            -0.31,
-            -0.34,
-            -0.25,
-            -0.04
-          ],
-          "rev_reported_M": [
-            11550.0,
-            16960.0,
-            null,
-            null,
-            null,
-            null
-          ],
-          "rev_estimate_M": [
-            null,
-            16960.0,
-            20290.0,
-            24250.0,
-            29980.0,
-            37410.0
-          ],
-          "latest_idx": 1
-        },
-        "latestReportDate": null,
-        "nextReportDate": null,
-        "surpStale": true
-      },
-      "shortFloat": 19.45,
-      "shortRatio": 0.9,
-      "marketCap_M": 2042420,
-      "floatShares_M": 1010,
-      "perf1M": 43.54,
-      "perf3M": null,
-      "perf6M": null,
-      "perfYTD": 37.04,
-      "perf12M": null,
-      "prevOhlcv": null,
-      "modelPred": {
-        "version": "v12",
-        "gap": 1.2,
-        "predDay": 1.4,
-        "band": [
-          -2.3,
-          2.3
-        ],
-        "tier": "big",
-        "gapScan": 0.69,
-        "lottery": false,
-        "spike": [
-          1.6,
-          2.5,
-          4.8
-        ],
-        "predHi": 3.7,
-        "predHiBand": [
-          2.8,
-          6.1
-        ],
-        "predQuant": 1.4,
-        "qual": {
-          "adj": 0.0,
-          "confidence": "medium",
-          "reasoning": "當日消息對股價影響小,跟隨大盤與族群"
-        },
-        "asOf": "09:36 開盤定格"
-      }
-    },
-    "AVGO": {
-      "symbol": "AVGO",
-      "name": "Broadcom Inc",
-      "type": "news",
-      "earningsReaction": false,
-      "catalyst": "與 Frore 合作開發 AI 晶片液冷散熱,散熱板對應單顆逾 3,000 瓦;盤前小跌 0.6%",
-      "newsDetail": "> **今日跌因:** 盤前小跌約 0.6%,跟隨大型科技股走弱。公司面有散熱合作與升評兩項正面消息。\n\n**散熱合作:** Frore Systems 週二(12/29)宣布與博通合作,為博通下一代客製化 AI 晶片設計液冷散熱板。這款晶片單顆功耗**超過 3,000 瓦**,供大型雲端業者使用。博通 AI 系統開發副總 Ken Kutzler 表示,雙方的合作有助發揮新一代晶片的效能。**合作金額沒有公布。**\n\n**分析師動作:** Erste Group 把博通評等由**持有上調到買進**,理由是 AI 業務成長,而且估值低於同業。報導沒有提到目標價。\n\n**知名投資人買進:** Michael Burry 12/23 揭露買進博通股票與長天期買權,沒有公布金額。\n\n**股價與營運:** 週一收漲 1.4%,報 **404.12 美元**,盤前約 401.84 美元。最近一季營收 **354.4 億美元,年增約 97%**,每股盈餘 3.91 美元,去年同期 1.95 美元。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=AVGO"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/AVGO"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-AVGO/news/"
-        }
-      ],
-      "publishedAt": "2026-12-29T05:51:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "Frore Systems 新聞稿(PR Newswire)",
-          "url": "https://finance.yahoo.com/technology/ai/articles/frore-systems-collaborates-broadcom-deliver-105100968.html",
-          "publishedAt": "2026-12-29T05:51:00-05:00"
-        },
-        {
-          "label": "Investing.com — Erste 升評",
-          "url": "https://www.investing.com/news/analyst-ratings/erste-group-upgrades-broadcom-stock-rating-to-buy-on-ai-growth-93CH-5104313"
-        },
-        {
-          "label": "TipRanks — Burry 買進博通",
-          "url": "https://www.tipranks.com/news/article/michael-burrys-new-broadcom-avgo-bet-could-be-timely"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 401.6,
-          "chgPct": -0.62,
-          "volume": 15866900,
+          "last": 385.19,
+          "chgPct": -0.17,
+          "volume": 21882400,
           "session": "headline",
           "direction": "down",
-          "name": "Broadcom Inc",
+          "name": "Tesla Inc",
           "sessionDate": "2026-12-29",
           "targetDate": "2026-12-29"
         }
       ],
       "primarySession": "headline",
       "primaryDirection": "down",
-      "last": 401.6,
-      "chgPct": -0.62,
-      "volume": 15866900,
+      "last": 385.19,
+      "chgPct": -0.17,
+      "volume": 21882400,
       "tv": {
-        "latestEPS": 3.91,
-        "consensusEPS": 3.83,
-        "priorYrEPS": 1.95,
-        "surpriseEPS_pct": 2.11,
-        "surpriseEPS_dollar": 0.08000000000000007,
-        "latestRev_M": 35440.0,
-        "consensusRev_M": 34890.0,
-        "priorYrRev_M": 18020.0,
-        "surpriseRev_pct": 1.58,
-        "yrYrRev_pct": 96.67036625971143,
-        "epsYoY_pct": 100.51282051282054,
+        "latestEPS": 0.48,
+        "consensusEPS": 0.45,
+        "priorYrEPS": 0.5,
+        "surpriseEPS_pct": 6.95,
+        "surpriseEPS_dollar": 0.02999999999999997,
+        "latestRev_M": 28050.0,
+        "consensusRev_M": 28060.0,
+        "priorYrRev_M": 28090.0,
+        "surpriseRev_pct": -0.04,
+        "yrYrRev_pct": -0.1423994304022784,
+        "epsYoY_pct": -4.0000000000000036,
         "epsEst_next4": [
-          4.25,
-          4.63,
-          5.13,
-          5.77
+          0.46,
+          0.44,
+          0.55,
+          0.58
         ],
         "revEst_next4": [
-          38520.0,
-          42090.0,
-          46420.0,
-          51620.0
+          28690.0,
+          26500.0,
+          30930.0,
+          32100.0
         ],
-        "yoyBlock": "+100.51% / +96.67%\n--------------------\n+107.32% / +99.48%\n+89.75% / +89.68%\n+54.52% / +56.88%\n+47.57% / +45.65%",
+        "yoyBlock": "-4.00% / -0.14%\n--------------------\n-8.00% / +15.22%\n+7.32% / +18.36%\n+66.67% / +9.53%\n+20.83% / +14.44%",
         "chart": {
           "quarters": [
+            "Q4 '24",
             "Q1 '25",
             "Q2 '25",
             "Q3 '25",
@@ -861,103 +1978,102 @@
             "Q4 '26",
             "Q1 '27",
             "Q2 '27",
-            "Q3 '27",
-            "Q4 '27"
+            "Q3 '27"
           ],
           "eps_reported": [
-            1.6,
-            1.58,
-            1.69,
-            1.95,
-            2.05,
-            2.44,
-            3.32,
-            3.91,
+            0.73,
+            0.27,
+            0.4,
+            0.5,
+            0.5,
+            0.41,
+            0.33,
+            0.48,
             null,
             null,
             null,
             null
           ],
           "eps_estimate": [
-            1.51,
-            1.57,
-            1.66,
-            1.87,
-            2.03,
-            2.4,
-            3.22,
-            3.83,
-            4.25,
-            4.63,
-            5.13,
-            5.77
+            0.77,
+            0.41,
+            0.4,
+            0.56,
+            0.45,
+            0.35,
+            0.53,
+            0.45,
+            0.46,
+            0.44,
+            0.55,
+            0.58
           ],
           "rev_reported_M": [
-            14920.0,
-            15000.0,
-            15950.0,
-            18020.0,
-            19310.0,
-            22190.0,
-            29590.0,
-            35440.0,
+            25710.0,
+            19340.0,
+            22500.0,
+            28090.0,
+            24900.0,
+            22390.0,
+            28240.0,
+            28050.0,
             null,
             null,
             null,
             null
           ],
           "rev_estimate_M": [
-            14620.0,
-            14960.0,
-            15830.0,
-            17470.0,
-            19260.0,
-            22130.0,
-            29240.0,
-            34890.0,
-            38520.0,
-            42090.0,
-            46420.0,
-            51620.0
+            27260.0,
+            21270.0,
+            22280.0,
+            26540.0,
+            24780.0,
+            22100.0,
+            26420.0,
+            28060.0,
+            28690.0,
+            26500.0,
+            30930.0,
+            32100.0
           ],
           "latest_idx": 7
         },
-        "latestReportDate": "2026-12-16",
+        "latestReportDate": "2026-10-22",
         "nextReportDate": null,
         "surpStale": true
       },
-      "shortFloat": 1.36,
-      "shortRatio": 2.21,
-      "marketCap_M": 1925410,
-      "floatShares_M": 4690,
-      "perf1M": 24.1,
-      "perf3M": 14.6,
-      "perf6M": 8.97,
-      "perfYTD": 16.29,
-      "perf12M": 15.04,
+      "shortFloat": 2.03,
+      "shortRatio": 1.63,
+      "marketCap_M": 1529400,
+      "floatShares_M": 2830,
+      "perf1M": -6.48,
+      "perf3M": 9.05,
+      "perf6M": -9.02,
+      "perfYTD": -13.96,
+      "perf12M": -14.86,
       "prevOhlcv": null,
       "modelPred": {
         "version": "v12",
-        "gap": -0.6,
-        "predDay": -0.4,
+        "gap": -0.23,
+        "predDay": -0.1,
         "band": [
           -2.3,
           2.3
         ],
         "tier": "big",
-        "gapScan": -1.06,
+        "gapScan": -0.03,
         "lottery": false,
         "spike": [
-          0,
-          0.7,
-          3.1
+          0.6,
+          1.5,
+          3.8
         ],
-        "predHi": 0.1,
+        "predHi": 1.3,
         "predHiBand": [
-          -0.6,
-          2.5
+          0.4,
+          3.6
         ],
-        "predQuant": -0.4,
+        "predQuant": -0.1,
         "qual": {
           "adj": 0.0,
           "confidence": "medium",
@@ -1127,13 +2243,13 @@
       },
       "shortFloat": 25.2,
       "shortRatio": 4.35,
-      "marketCap_M": 7690,
+      "marketCap_M": 7610,
       "floatShares_M": 144.96,
-      "perf1M": 16.07,
-      "perf3M": -8.84,
-      "perf6M": -20.58,
-      "perfYTD": -14.67,
-      "perf12M": -14.53,
+      "perf1M": 14.94,
+      "perf3M": -9.73,
+      "perf6M": -21.35,
+      "perfYTD": -15.5,
+      "perf12M": -15.36,
       "prevOhlcv": null,
       "modelPred": {
         "version": "v12",
@@ -1156,769 +2272,6 @@
           3.9,
           8.2
         ],
-        "asOf": "09:36 開盤定格"
-      }
-    },
-    "GEMI": {
-      "symbol": "GEMI",
-      "name": "Gemini Space Station",
-      "type": "news",
-      "earningsReaction": false,
-      "catalyst": "創辦人基金以每股 1.25 美元買進約 118 萬股;盤前漲約 9%",
-      "newsDetail": "> **今日漲因:** 盤前漲約 9%。創辦人 Winklevoss 兄弟的基金揭露以每股 1.25 美元買進約 118 萬股。\n\n**買進明細:** Winklevoss Capital Fund 週一盤後申報,以每股 **1.25 美元**買進 **1,183,462 股** A 類股,金額約 **148 萬美元**。交易在 12/23 談定,賣方是那斯達克公司,不是在公開市場買進,也不是公司發新股。\n\n**持股比例:** 基金現在持有約 833 萬股 A 類股。Winklevoss 兄弟與旗下公司合計控制約 **63.7%** 的股份,這個比例包含可轉換的股份。\n\n**與前次比較:** 基金在 5 月以每股 **14 美元**買進約 714 萬股,付出約 1,258 枚比特幣。這次的價格低了 91%。\n\n**股價:** 消息公布後,盤後一度漲約 12%。盤前報 1.46 美元左右,今年以來仍跌約 87%。目前約 35% 流通股被放空。\n\n**營運:** 第三季營收 4,090 萬美元,年減 19%。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=GEMI"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/GEMI"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-GEMI/news/"
-        }
-      ],
-      "publishedAt": "2026-12-28T17:57:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "Stocktwits — Winklevoss 加碼",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/winklevoss-twins-buy-more-gemini-045853455.html",
-          "publishedAt": "2026-12-28T23:58:00-05:00"
-        },
-        {
-          "label": "MT Newswires 更正稿",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/correction-gemini-space-station-apos-094017523.html",
-          "publishedAt": "2026-12-29T04:40:00-05:00"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 1.46,
-          "chgPct": 8.96,
-          "volume": 1850300,
-          "session": "headline",
-          "direction": "up",
-          "name": "Gemini Space Station",
-          "sessionDate": "2026-12-29",
-          "targetDate": "2026-12-29"
-        }
-      ],
-      "primarySession": "headline",
-      "primaryDirection": "up",
-      "last": 1.46,
-      "chgPct": 8.96,
-      "volume": 1850300,
-      "tv": {
-        "latestEPS": -0.46,
-        "consensusEPS": -0.58,
-        "priorYrEPS": -6.67,
-        "surpriseEPS_pct": 20.84,
-        "surpriseEPS_dollar": 0.11999999999999994,
-        "latestRev_M": 39.2,
-        "consensusRev_M": 44.38,
-        "priorYrRev_M": 49.77,
-        "surpriseRev_pct": -11.66,
-        "yrYrRev_pct": -21.237693389592124,
-        "epsYoY_pct": 93.10344827586206,
-        "epsEst_next4": [
-          -0.64,
-          -0.56,
-          -0.5,
-          -0.5
-        ],
-        "revEst_next4": [
-          41.2,
-          45.89,
-          47.19,
-          50.25
-        ],
-        "yoyBlock": "+93.10% / -21.24%\n--------------------\n+47.54% / -26.95%\n+39.78% / -5.54%\n+43.82% / +7.99%\n-8.70% / +28.19%",
-        "chart": {
-          "quarters": [
-            "Q2 '25",
-            "Q3 '25",
-            "Q4 '25",
-            "Q1 '26",
-            "Q2 '26",
-            "Q3 '26",
-            "Q4 '26",
-            "Q1 '27",
-            "Q2 '27",
-            "Q3 '27"
-          ],
-          "eps_reported": [
-            -3.46,
-            -6.67,
-            -1.22,
-            -0.93,
-            -0.89,
-            -0.46,
-            null,
-            null,
-            null,
-            null
-          ],
-          "eps_estimate": [
-            null,
-            -0.77,
-            -1.04,
-            -1.03,
-            -0.7,
-            -0.58,
-            -0.64,
-            -0.56,
-            -0.5,
-            -0.5
-          ],
-          "rev_reported_M": [
-            33.0,
-            49.77,
-            56.4,
-            48.58,
-            43.7,
-            39.2,
-            null,
-            null,
-            null,
-            null
-          ],
-          "rev_estimate_M": [
-            null,
-            46.79,
-            50.02,
-            47.93,
-            43.07,
-            44.38,
-            41.2,
-            45.89,
-            47.19,
-            50.25
-          ],
-          "latest_idx": 5
-        },
-        "latestReportDate": "2026-11-13",
-        "nextReportDate": null,
-        "surpStale": true
-      },
-      "shortFloat": 34.87,
-      "shortRatio": 6.32,
-      "marketCap_M": 203.13,
-      "floatShares_M": 44.63,
-      "perf1M": 11.53,
-      "perf3M": -69.96,
-      "perf6M": -66.15,
-      "perfYTD": -84.37,
-      "perf12M": -84.4,
-      "prevOhlcv": null,
-      "modelPred": {
-        "version": "v12",
-        "gap": 9.7,
-        "predDay": 7.9,
-        "band": [
-          -6.1,
-          6.5
-        ],
-        "tier": "small",
-        "gapScan": 13.11,
-        "lottery": false,
-        "spike": [
-          3.6,
-          4.9,
-          11.6
-        ],
-        "predHi": 15.1,
-        "predHiBand": [
-          13.6,
-          22.4
-        ],
-        "flags": [
-          "dtc_squeeze"
-        ],
-        "flag": "dtc_squeeze",
-        "asOf": "09:36 開盤定格"
-      }
-    },
-    "UAA": {
-      "symbol": "UAA",
-      "name": "Under Armour",
-      "type": "news",
-      "earningsReaction": false,
-      "catalyst": "大股東 Fairfax 在公開市場加碼約 2,330 萬美元;盤前漲約 2%",
-      "newsDetail": "> **今日漲因:** 盤前漲約 2%。大股東 Fairfax 揭露在耶誕節前加碼約 2,330 萬美元的 Under Armour 股票。\n\n**買進明細:** Prem Watsa 領導的 Fairfax Financial 向美國證管會申報,12/23 以均價 **4.25 美元**買進 **400 萬股** A 類股,12/24 再以均價 **4.20 美元**買進 **150 萬股** C 類股,都是在公開市場買進。\n\n**持股變化:** 加碼後,Fairfax 間接持有約 **4,936 萬股** A 類股與 **2,350 萬股** C 類股。申報同時補列 5 月的兩筆 A 類股交易,金額約 610 萬美元,公司說是行政疏失而漏報。\n\n**股價:** 消息公布後,週一盤後漲 2.7%。盤前報 4.32 美元左右,只比 Fairfax 的買進均價高一點。過去一個月股價下跌約 13%,目前約 **42% 流通股**被放空。\n\n**營運:** 最近一季營收 12.4 億美元,年減約 7%,每股盈餘為零,去年同期是 0.04 美元。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=UAA"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/UAA"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-UAA/news/"
-        }
-      ],
-      "publishedAt": "2026-12-28T16:54:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "Investing.com — Fairfax 加碼",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/under-armour-rises-fairfax-financial-232637421.html",
-          "publishedAt": "2026-12-28T18:26:00-05:00"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 4.32,
-          "chgPct": 1.89,
-          "volume": 7225100,
-          "session": "headline",
-          "direction": "up",
-          "name": "Under Armour",
-          "sessionDate": "2026-12-29",
-          "targetDate": "2026-12-29"
-        }
-      ],
-      "primarySession": "headline",
-      "primaryDirection": "up",
-      "last": 4.32,
-      "chgPct": 1.89,
-      "volume": 7225100,
-      "tv": {
-        "latestEPS": 0.0,
-        "consensusEPS": -0.01,
-        "priorYrEPS": 0.04,
-        "surpriseEPS_pct": 100.0,
-        "surpriseEPS_dollar": 0.01,
-        "latestRev_M": 1240.0,
-        "consensusRev_M": 1230.0,
-        "priorYrRev_M": 1330.0,
-        "surpriseRev_pct": 1.14,
-        "yrYrRev_pct": -6.7669172932330826,
-        "epsYoY_pct": -100.0,
-        "epsEst_next4": [
-          -0.01,
-          0.06,
-          0.02,
-          0.05
-        ],
-        "revEst_next4": [
-          1220.0,
-          1150.0,
-          1110.0,
-          1260.0
-        ],
-        "yoyBlock": "-100.00% / -6.77%\n--------------------\n-111.11% / -8.27%\n+300.00% / -1.71%\n-60.00% / +0.91%\nN/M / +1.61%",
-        "chart": {
-          "quarters": [
-            "Q3 '24",
-            "Q4 '24",
-            "Q1 '25",
-            "Q2 '25",
-            "Q3 '25",
-            "Q4 '25",
-            "Q1 '26",
-            "Q2 '26",
-            "Q3 '26",
-            "Q4 '26",
-            "Q1 '27",
-            "Q2 '27"
-          ],
-          "eps_reported": [
-            0.08,
-            -0.08,
-            0.02,
-            0.04,
-            0.09,
-            -0.03,
-            0.05,
-            0.0,
-            null,
-            null,
-            null,
-            null
-          ],
-          "eps_estimate": [
-            0.04,
-            -0.08,
-            0.03,
-            0.02,
-            -0.01,
-            -0.02,
-            0.02,
-            -0.01,
-            -0.01,
-            0.06,
-            0.02,
-            0.05
-          ],
-          "rev_reported_M": [
-            1400.0,
-            1180.0,
-            1130.0,
-            1330.0,
-            1330.0,
-            1170.0,
-            1100.0,
-            1240.0,
-            null,
-            null,
-            null,
-            null
-          ],
-          "rev_estimate_M": [
-            1340.0,
-            1170.0,
-            1130.0,
-            1310.0,
-            1310.0,
-            1170.0,
-            1110.0,
-            1230.0,
-            1220.0,
-            1150.0,
-            1110.0,
-            1260.0
-          ],
-          "latest_idx": 7
-        },
-        "latestReportDate": "2026-11-06",
-        "nextReportDate": null,
-        "surpStale": true
-      },
-      "shortFloat": 41.98,
-      "shortRatio": 6.86,
-      "marketCap_M": 1820,
-      "floatShares_M": 168.2,
-      "perf1M": -7.49,
-      "perf3M": -3.14,
-      "perf6M": -34.35,
-      "perfYTD": -13.08,
-      "perf12M": -15.95,
-      "prevOhlcv": null,
-      "modelPred": {
-        "version": "v12",
-        "gap": 2.36,
-        "predDay": 0.4,
-        "band": [
-          -6.1,
-          6.5
-        ],
-        "tier": "small",
-        "gapScan": -0.24,
-        "lottery": false,
-        "spike": [
-          0.5,
-          1.8,
-          8.4
-        ],
-        "predHi": 4.2,
-        "predHiBand": [
-          2.9,
-          11.0
-        ],
-        "flags": [
-          "dtc_squeeze"
-        ],
-        "flag": "dtc_squeeze",
-        "asOf": "09:36 開盤定格"
-      }
-    },
-    "XPEV": {
-      "symbol": "XPEV",
-      "name": "XPeng ADR",
-      "type": "contract",
-      "earningsReaction": false,
-      "catalyst": "旗下晶片事業與均聯智行、Senior Auto 合作重型卡車自駕運算,金額未公布;盤前漲約 5%",
-      "newsDetail": "> **今日漲因:** 盤前漲約 5%。小鵬旗下晶片事業簽下重型卡車合作,把自研晶片推向乘用車以外的市場。\n\n**合作內容:** 小鵬的晶片事業 **Xenith** 週二(12/29)與均聯智行(Joynext)、Senior Auto 簽下策略合作框架協議,共同開發重型運輸用的車載運算系統與第四級自動駕駛方案,先用在長途物流與封閉場區。Xenith 供應晶片與運算平台,Joynext 負責工程與製造,Senior Auto 負責軟體與測試。**合作金額沒有公布。**\n\n**晶片規格:** 自研的 Turing AI 晶片有效算力 750 TOPS,2025 年第三季開始量產。福斯集團是第一個外部客戶。\n\n**交車數據將公布:** 公司預計在 12/31 至 1/1 之間公布 12 月與第四季交車量。第四季財測是 **16.9 萬至 17.4 萬輛**,年增約 45% 至 50%。11 月交車 60,041 輛,首次突破 6 萬輛。\n\n**股價:** 週一收跌 5.8%,報 9.07 美元,今年以來跌約 55%。盤前回升到 9.54 美元左右,蔚來與理想汽車盤前也同步反彈約 3% 至 4%。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=XPEV"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/XPEV"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-XPEV/news/"
-        }
-      ],
-      "publishedAt": "2026-12-29T04:20:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "小鵬新聞稿(GlobeNewswire)",
-          "url": "https://finance.yahoo.com/technology/ai/articles/xpengs-xenith-forms-strategic-partnership-092000681.html",
-          "publishedAt": "2026-12-29T04:20:00-05:00"
-        },
-        {
-          "label": "Insider Monkey — 小鵬週一下跌",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/xpeng-xpev-running-momentum-happened-032716322.html",
-          "publishedAt": "2026-12-28T22:27:00-05:00"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 9.53,
-          "chgPct": 5.07,
-          "volume": 8966700,
-          "session": "headline",
-          "direction": "up",
-          "name": "XPeng ADR",
-          "sessionDate": "2026-12-29",
-          "targetDate": "2026-12-29"
-        }
-      ],
-      "primarySession": "headline",
-      "primaryDirection": "up",
-      "last": 9.53,
-      "chgPct": 5.07,
-      "volume": 8966700,
-      "tv": {
-        "latestEPS": -0.14,
-        "consensusEPS": -0.11,
-        "priorYrEPS": -0.06,
-        "surpriseEPS_pct": -27.27272727272728,
-        "surpriseEPS_dollar": -0.030000000000000013,
-        "latestRev_M": 3620.0,
-        "consensusRev_M": 3440.0,
-        "priorYrRev_M": 2860.0,
-        "surpriseRev_pct": 5.0,
-        "yrYrRev_pct": 26.573426573426573,
-        "epsYoY_pct": -133.33333333333337,
-        "epsEst_next4": [
-          -0.04,
-          -0.08,
-          -0.05,
-          -0.03
-        ],
-        "revEst_next4": [
-          4690.0,
-          3320.0,
-          4270.0,
-          4680.0
-        ],
-        "yoyBlock": "-133.33% / +26.57%\n--------------------\n-166.67% / +47.48%\n+70.37% / +75.66%\n+76.19% / +46.74%\n+78.57% / +29.28%",
-        "chart": {
-          "quarters": [
-            "Q4 '24",
-            "Q1 '25",
-            "Q2 '25",
-            "Q3 '25",
-            "Q4 '25",
-            "Q1 '26",
-            "Q2 '26",
-            "Q3 '26",
-            "Q4 '26",
-            "Q1 '27",
-            "Q2 '27",
-            "Q3 '27"
-          ],
-          "eps_reported": [
-            -0.19,
-            -0.1,
-            -0.07,
-            -0.06,
-            0.06,
-            -0.27,
-            -0.21,
-            -0.14,
-            null,
-            null,
-            null,
-            null
-          ],
-          "eps_estimate": [
-            -0.22,
-            -0.21,
-            -0.11,
-            -0.05,
-            0.0,
-            -0.11,
-            -0.06,
-            -0.11,
-            -0.04,
-            -0.08,
-            -0.05,
-            -0.03
-          ],
-          "rev_reported_M": [
-            2210.0,
-            2180.0,
-            2550.0,
-            2860.0,
-            3180.0,
-            1890.0,
-            2910.0,
-            3620.0,
-            null,
-            null,
-            null,
-            null
-          ],
-          "rev_estimate_M": [
-            2210.0,
-            2080.0,
-            2490.0,
-            2850.0,
-            3070.0,
-            1870.0,
-            3020.0,
-            3440.0,
-            4690.0,
-            3320.0,
-            4270.0,
-            4680.0
-          ],
-          "latest_idx": 7
-        },
-        "latestReportDate": "2026-04-16",
-        "nextReportDate": null,
-        "surpStale": true
-      },
-      "shortFloat": 5.55,
-      "shortRatio": 5.14,
-      "marketCap_M": 8810,
-      "floatShares_M": 779.78,
-      "perf1M": 5.79,
-      "perf3M": -1.62,
-      "perf6M": -30.85,
-      "perfYTD": -53.62,
-      "perf12M": -55.8,
-      "prevOhlcv": null,
-      "modelPred": {
-        "version": "v12",
-        "gap": 5.29,
-        "predDay": 5.8,
-        "band": [
-          -3.3,
-          3.4
-        ],
-        "tier": "mid",
-        "gapScan": 0.99,
-        "lottery": false,
-        "spike": [
-          0.7,
-          1.3,
-          4.9
-        ],
-        "predHi": 6.7,
-        "predHiBand": [
-          6.0,
-          10.4
-        ],
-        "flags": [
-          "dtc_squeeze"
-        ],
-        "flag": "dtc_squeeze",
-        "asOf": "09:36 開盤定格"
-      }
-    },
-    "MU": {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "type": "policy",
-      "earningsReaction": false,
-      "catalyst": "美國國防部把長鑫存儲移出軍方企業名單,DRAM 漲價速度預計放慢;盤前小跌 0.4%",
-      "newsDetail": "> **今日跌因:** 盤前小跌約 0.4%。美國國防部把中國最大 DRAM 廠長鑫存儲移出軍方企業名單,記憶體漲價速度也預計放慢。\n\n**長鑫移出名單:** 國防部在聯邦公報公告,把**長鑫存儲(CXMT)**移出中國軍方企業名單。公告說這是依照 8 月 18 日上訴法院在禾賽科技案的判決,而且**保留日後以其他理由重新列入的權利**。長鑫是美光、三星、SK 海力士的競爭對手。Investor's Business Daily 等媒體把美光週一的跌勢歸因於這項消息。美光週一收跌 **1.8%**,報 746.26 美元。\n\n**DRAM 價格:** TrendForce 預估 2027 年第一季一般型 DRAM 合約價**季增 3% 至 8%**,低於本季的 10% 至 15%。高頻寬記憶體(HBM)預估上漲 10% 至 15%,本季則是 15% 至 20%。價格仍在上漲,只是漲幅縮小。\n\n**公司現況:** 最近一季營收 **636.1 億美元**,去年同期為 136.4 億美元;每股盈餘 39.93 美元,去年同期 4.78 美元。盤前報 743.56 美元左右。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=MU"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/MU"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-MU/news/"
-        }
-      ],
-      "publishedAt": "2026-12-28T11:05:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "Investing.com — 長鑫移出名單",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cxmt-shares-rise-u-removes-050425543.html",
-          "publishedAt": "2026-12-29T00:04:00-05:00"
-        },
-        {
-          "label": "GuruFocus — 記憶體價格預估",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-warns-8-nand-price-123521861.html",
-          "publishedAt": "2026-12-29T07:35:00-05:00"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 743.56,
-          "chgPct": -0.36,
-          "volume": 24139400,
-          "session": "headline",
-          "direction": "down",
-          "name": "Micron Technology",
-          "sessionDate": "2026-12-29",
-          "targetDate": "2026-12-29"
-        }
-      ],
-      "primarySession": "headline",
-      "primaryDirection": "down",
-      "last": 743.56,
-      "chgPct": -0.36,
-      "volume": 24139400,
-      "tv": {
-        "latestEPS": 39.93,
-        "consensusEPS": 38.51,
-        "priorYrEPS": 4.78,
-        "surpriseEPS_pct": 3.68,
-        "surpriseEPS_dollar": 1.4200000000000017,
-        "latestRev_M": 63610.0,
-        "consensusRev_M": 62310.0,
-        "priorYrRev_M": 13640.0,
-        "surpriseRev_pct": 2.1,
-        "yrYrRev_pct": 366.34897360703815,
-        "epsYoY_pct": 735.3556485355648,
-        "epsEst_next4": [
-          43.38,
-          46.73,
-          50.1,
-          51.85
-        ],
-        "revEst_next4": [
-          68180.0,
-          72190.0,
-          76190.0,
-          78560.0
-        ],
-        "yoyBlock": "+735.36% / +366.35%\n--------------------\n+255.57% / +185.75%\n+86.10% / +74.12%\n+49.91% / +40.49%\n+29.85% / +23.50%",
-        "chart": {
-          "quarters": [
-            "Q2 '25",
-            "Q3 '25",
-            "Q4 '25",
-            "Q1 '26",
-            "Q2 '26",
-            "Q3 '26",
-            "Q4 '26",
-            "Q1 '27",
-            "Q2 '27",
-            "Q3 '27",
-            "Q4 '27",
-            "Q1 '28"
-          ],
-          "eps_reported": [
-            1.56,
-            1.91,
-            3.03,
-            4.78,
-            12.2,
-            25.11,
-            33.42,
-            39.93,
-            null,
-            null,
-            null,
-            null
-          ],
-          "eps_estimate": [
-            1.43,
-            1.6,
-            2.86,
-            3.96,
-            9.19,
-            20.86,
-            31.77,
-            38.51,
-            43.38,
-            46.73,
-            50.1,
-            51.85
-          ],
-          "rev_reported_M": [
-            8050.000000000001,
-            9300.0,
-            11310.0,
-            13640.0,
-            23860.0,
-            41460.0,
-            54230.0,
-            63610.0,
-            null,
-            null,
-            null,
-            null
-          ],
-          "rev_estimate_M": [
-            7900.0,
-            8860.0,
-            11220.0,
-            12910.0,
-            19970.0,
-            35910.0,
-            51330.0,
-            62310.0,
-            68180.0,
-            72190.0,
-            76190.0,
-            78560.0
-          ],
-          "latest_idx": 7
-        },
-        "latestReportDate": "2026-12-18",
-        "nextReportDate": null,
-        "surpStale": true
-      },
-      "shortFloat": 2.32,
-      "shortRatio": 0.78,
-      "marketCap_M": 811810,
-      "floatShares_M": 1130,
-      "perf1M": 3.99,
-      "perf3M": -32.59,
-      "perf6M": -30.45,
-      "perfYTD": 151.57,
-      "perf12M": 145.36,
-      "prevOhlcv": null,
-      "modelPred": {
-        "version": "v12",
-        "gap": -0.44,
-        "predDay": -1.7,
-        "band": [
-          -2.3,
-          2.3
-        ],
-        "tier": "big",
-        "gapScan": -0.96,
-        "lottery": false,
-        "spike": [
-          0.6,
-          1.5,
-          3.9
-        ],
-        "predHi": 1.1,
-        "predHiBand": [
-          0.2,
-          3.4
-        ],
-        "predQuant": -1.7,
-        "qual": {
-          "adj": 0.0,
-          "confidence": "medium",
-          "reasoning": "當日消息對股價影響小,跟隨大盤與族群"
-        },
         "asOf": "09:36 開盤定格"
       }
     },
@@ -2080,13 +2433,13 @@
       },
       "shortFloat": 3,
       "shortRatio": 1.96,
-      "marketCap_M": 32680,
+      "marketCap_M": 32890,
       "floatShares_M": 367.74,
-      "perf1M": 17.33,
-      "perf3M": -19.71,
-      "perf6M": -42.48,
-      "perfYTD": 46.16,
-      "perf12M": 43.2,
+      "perf1M": 18.11,
+      "perf3M": -19.17,
+      "perf6M": -42.1,
+      "perfYTD": 47.14,
+      "perf12M": 44.15,
       "prevOhlcv": null,
       "modelPred": {
         "version": "v12",
@@ -2112,276 +2465,80 @@
         "asOf": "09:36 開盤定格"
       }
     },
-    "GPRO": {
-      "symbol": "GPRO",
-      "name": "GoPro Inc",
-      "type": "momentum",
+    "META": {
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "type": "news",
       "earningsReaction": false,
-      "catalyst": "網紅 Togi 持股增至約 258 萬股並爭取董事席次,迷因買盤延續;盤前漲約 6.7%",
-      "newsDetail": "> **今日漲因:** 盤前漲約 6.7%。網紅 Togi 公布持股增加到約 258 萬股並爭取董事席次,迷因股買盤延續。\n\n**網紅買進:** 直播主 Shane Stoffer(網名 Togi)週一貼出截圖,顯示持有約 **258 萬股**,約占公司 A 類股的 1.87%。他說想進董事會,協助品牌轉型。他的個人簡介也寫著自己「對市場一無所知」。GoPro 尚未回應媒體詢問。\n\n**股價:** 週一盤中一度漲逾 30%,收盤漲 **25.9%**,過去一週漲超過一倍。盤前報 0.96 美元左右,仍低於 1 美元。\n\n**下市壓力:** 那斯達克 12 月發出警告函,公司要在 180 天內讓股價連續至少 10 個交易日站上 1 美元。截至 12/15,約 13% 的股份被放空。\n\n**合併案:** GoPro 9 月宣布與 Starman Optical 合併,交易金額 **2.85 億美元**。股東會訂在 **2027/1/4** 表決。\n\n**營運:** 最近一季營收 9,620 萬美元,年減約 41%,每股虧損 0.24 美元。",
+      "catalyst": "隨大型科技股小跌 0.2%;荷蘭法院要求停售智慧眼鏡,公司將上訴",
+      "newsDetail": "> **今日跌因:** 盤前小跌約 0.2%,跟隨大型科技股走弱。另外,荷蘭法院要求 Meta 停售智慧眼鏡,公司表示會上訴。\n\n**判決內容:** 阿姆斯特丹法院在 12/24 以隱私疑慮為由,要求 Meta **停止在荷蘭銷售智慧眼鏡**,也禁止用荷蘭居民的錄影資料訓練 AI 模型。如果不遵守,從 **1/18** 起每天罰 **10 萬歐元**,上限 1,000 萬歐元,約 1,070 萬美元。\n\n**公司回應:** Meta 不同意判決,準備上訴。\n\n**影響規模:** 做眼鏡的 Reality Labs 第三季營收 **4.43 億美元**,占全公司不到 1%,單季虧損 41 億美元。Meta 第三季總營收是 **646 億美元**。對公司來說,罰款金額很小,需要留意的是訓練資料的限制會不會擴大到其他國家。\n\n**股價:** 盤前報 727.71 美元左右,大型科技股多數小跌。",
       "newsLinks": [
         {
           "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=GPRO"
+          "url": "https://finviz.com/quote.ashx?t=META"
         },
         {
           "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/GPRO"
+          "url": "https://finance.yahoo.com/quote/META"
         },
         {
           "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-GPRO/news/"
+          "url": "https://www.tradingview.com/symbols/NASDAQ-META/news/"
         }
       ],
-      "publishedAt": "2026-12-28T13:43:00-05:00",
+      "publishedAt": "2026-12-29T06:54:00-05:00",
       "publishedTimezone": "ET",
       "sources": [
         {
-          "label": "Yahoo Finance — GoPro 迷因行情",
-          "url": "https://finance.yahoo.com/markets/stocks/article/gopro-captures-new-meme-stock-momentum-after-doubling-in-the-past-week-184301093.html",
-          "publishedAt": "2026-12-29T08:04:00-05:00"
+          "label": "GuruFocus — Meta 將上訴",
+          "url": "https://finance.yahoo.com/technology/ai/articles/meta-appeal-smart-glasses-ruling-115429941.html",
+          "publishedAt": "2026-12-29T06:54:00-05:00"
         }
       ],
       "seanAnalysis": null,
       "milanAnalysis": null,
       "sessions": [
         {
-          "last": 0.96,
-          "chgPct": 6.7,
-          "volume": 286288600,
-          "session": "headline",
-          "direction": "up",
-          "name": "GoPro Inc",
-          "sessionDate": "2026-12-29",
-          "targetDate": "2026-12-29"
-        }
-      ],
-      "primarySession": "headline",
-      "primaryDirection": "up",
-      "last": 0.96,
-      "chgPct": 6.7,
-      "volume": 286288600,
-      "tv": {
-        "latestEPS": -0.24,
-        "consensusEPS": -0.14,
-        "priorYrEPS": -0.09,
-        "surpriseEPS_pct": -71.4285714285714,
-        "surpriseEPS_dollar": -0.09999999999999998,
-        "latestRev_M": 96.2,
-        "consensusRev_M": 206.15,
-        "priorYrRev_M": 162.92,
-        "surpriseRev_pct": -53.33,
-        "yrYrRev_pct": -40.95261478026024,
-        "epsYoY_pct": -166.66666666666669,
-        "epsEst_next4": [
-          -0.14,
-          -0.02,
-          -0.02,
-          -0.03
-        ],
-        "revEst_next4": [
-          252.8,
-          143.53,
-          157.81,
-          212.16
-        ],
-        "yoyBlock": "-166.67% / -40.95%\n--------------------\n-600.00% / +25.35%\n+94.29% / +44.89%\n+90.48% / +50.40%\n+87.50% / +120.54%",
-        "chart": {
-          "quarters": [
-            "Q4 '24",
-            "Q1 '25",
-            "Q2 '25",
-            "Q3 '25",
-            "Q4 '25",
-            "Q1 '26",
-            "Q2 '26",
-            "Q3 '26",
-            "Q4 '26",
-            "Q1 '27",
-            "Q2 '27",
-            "Q3 '27"
-          ],
-          "eps_reported": [
-            -0.09,
-            -0.12,
-            -0.08,
-            -0.09,
-            -0.02,
-            -0.35,
-            -0.21,
-            -0.24,
-            null,
-            null,
-            null,
-            null
-          ],
-          "eps_estimate": [
-            -0.11,
-            -0.12,
-            -0.06,
-            -0.04,
-            0.04,
-            -0.04,
-            0.02,
-            -0.14,
-            -0.14,
-            -0.02,
-            -0.02,
-            -0.03
-          ],
-          "rev_reported_M": [
-            200.88,
-            134.31,
-            152.64,
-            162.92,
-            201.67,
-            99.06,
-            104.93,
-            96.2,
-            null,
-            null,
-            null,
-            null
-          ],
-          "rev_estimate_M": [
-            196.5,
-            124.65,
-            146.15,
-            211.18,
-            244.69,
-            137.54,
-            151.47,
-            206.15,
-            252.8,
-            143.53,
-            157.81,
-            212.16
-          ],
-          "latest_idx": 7
-        },
-        "latestReportDate": "2026-11-16",
-        "nextReportDate": null,
-        "surpStale": true
-      },
-      "shortFloat": 15.3,
-      "shortRatio": 1.44,
-      "marketCap_M": 179.87,
-      "floatShares_M": 172.9,
-      "perf1M": 51.67,
-      "perf3M": -37.6,
-      "perf6M": 10.26,
-      "perfYTD": -42.91,
-      "perf12M": -45.24,
-      "prevOhlcv": null,
-      "modelPred": {
-        "version": "v12",
-        "gap": 4.28,
-        "predDay": 1.2,
-        "band": [
-          -6.1,
-          6.5
-        ],
-        "tier": "small",
-        "gapScan": 2.85,
-        "lottery": false,
-        "spike": [
-          4.1,
-          5.4,
-          12.0
-        ],
-        "predHi": 9.9,
-        "predHiBand": [
-          8.6,
-          16.8
-        ],
-        "predQuant": 1.2,
-        "qual": {
-          "adj": 0.0,
-          "confidence": "low",
-          "reasoning": "沒有公司新消息的連續噴出或迷因行情,走勢不可預測"
-        },
-        "asOf": "09:36 開盤定格"
-      }
-    },
-    "SKHY": {
-      "symbol": "SKHY",
-      "name": "SK hynix ADR",
-      "type": "policy",
-      "earningsReaction": false,
-      "catalyst": "競爭對手長鑫存儲移出美國軍方企業名單,週一跌 2.4%,盤前小跌",
-      "newsDetail": "> **今日跌因:** 盤前小跌約 0.2%。美國國防部把競爭對手長鑫存儲移出軍方企業名單,週一已先跌 2.4%。\n\n**長鑫移出名單:** 長鑫存儲(CXMT)是中國最大的 DRAM 廠,也是 SK 海力士的直接競爭對手。國防部說,移出名單是依照 8 月 18 日上訴法院在禾賽科技案的判決,日後仍可能用其他理由重新列入。長鑫在上海的股價週二上漲約 1.5%。\n\n**價格預測:** TrendForce 預估 2027 年第一季一般型 DRAM 合約價季增 **3% 至 8%**,高頻寬記憶體(HBM)季增 **10% 至 15%**,兩者漲幅都比本季小。同一份報告預估 NAND 合約價會下跌 3% 至 8%。\n\n**族群背景:** 週一美國記憶體與晶片股受到對中晶片出口管制法影響而走弱。亞洲科技股週二已回穩,SK 海力士美國存託憑證盤前報 **121.30 美元**左右,週一收 121.48 美元。\n\n**公司現況:** 最近一季換算營收約 782 億美元,去年同期約 171 億美元。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=SKHY"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/SKHY"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-SKHY/news/"
-        }
-      ],
-      "publishedAt": "2026-12-28T11:05:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "Investing.com — 長鑫移出名單",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cxmt-shares-rise-u-removes-050425543.html",
-          "publishedAt": "2026-12-29T00:04:00-05:00"
-        },
-        {
-          "label": "GuruFocus — 記憶體價格預估",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-warns-8-nand-price-123521861.html",
-          "publishedAt": "2026-12-29T07:35:00-05:00"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 121.28,
-          "chgPct": -0.17,
-          "volume": 15365400,
+          "last": 727.8,
+          "chgPct": -0.18,
+          "volume": 8693300,
           "session": "headline",
           "direction": "down",
-          "name": "SK hynix ADR",
+          "name": "Meta Platforms",
           "sessionDate": "2026-12-29",
           "targetDate": "2026-12-29"
         }
       ],
       "primarySession": "headline",
       "primaryDirection": "down",
-      "last": 121.28,
-      "chgPct": -0.17,
-      "volume": 15365400,
+      "last": 727.8,
+      "chgPct": -0.18,
+      "volume": 8693300,
       "tv": {
-        "latestEPS": 4.08,
-        "consensusEPS": 6.2,
-        "priorYrEPS": 1.25,
-        "surpriseEPS_pct": -34.11,
-        "surpriseEPS_dollar": -2.12,
-        "latestRev_M": 78210.0,
-        "consensusRev_M": 71350.0,
-        "priorYrRev_M": 17080.0,
-        "surpriseRev_pct": 9.61,
-        "yrYrRev_pct": 357.903981264637,
-        "epsYoY_pct": 226.40000000000003,
+        "latestEPS": 3.83,
+        "consensusEPS": 6.54,
+        "priorYrEPS": 1.05,
+        "surpriseEPS_pct": -41.42,
+        "surpriseEPS_dollar": -2.71,
+        "latestRev_M": 64599.99999999999,
+        "consensusRev_M": 63340.0,
+        "priorYrRev_M": 51240.0,
+        "surpriseRev_pct": 1.99,
+        "yrYrRev_pct": 26.073380171740812,
+        "epsYoY_pct": 264.76190476190476,
         "epsEst_next4": [
-          8.52,
-          8.94,
-          9.64,
-          10.31
+          8.39,
+          7.56,
+          7.76,
+          8.28
         ],
         "revEst_next4": [
-          95590.0,
-          100190.0,
-          106880.0,
-          111940.0
+          75080.0,
+          68610.0,
+          74210.0,
+          78770.0
         ],
-        "yoyBlock": "+226.40% / +357.90%\n--------------------\n+487.59% / +314.17%\n+133.42% / +182.23%\n+6.17% / +95.04%\n+152.70% / +43.13%",
+        "yoyBlock": "+264.76% / +26.07%\n--------------------\n-5.52% / +25.36%\n-27.59% / +21.84%\n+25.57% / +22.06%\n+116.19% / +21.93%",
         "chart": {
           "quarters": [
             "Q4 '24",
@@ -2398,445 +2555,104 @@
             "Q3 '27"
           ],
           "eps_reported": [
-            0.81,
-            0.8,
-            0.68,
-            1.25,
-            1.45,
+            8.02,
+            6.43,
+            7.14,
+            1.05,
+            8.88,
+            10.44,
+            6.18,
             3.83,
-            9.08,
-            4.08,
             null,
             null,
             null,
             null
           ],
           "eps_estimate": [
-            0.62,
-            0.45,
-            0.66,
-            0.9,
-            1.22,
-            2.55,
-            4.79,
-            6.2,
-            8.52,
-            8.94,
-            9.64,
-            10.31
+            6.76,
+            5.23,
+            5.88,
+            6.72,
+            8.21,
+            6.7,
+            7.19,
+            6.54,
+            8.39,
+            7.56,
+            7.76,
+            8.28
           ],
           "rev_reported_M": [
-            13810.0,
-            12290.0,
-            16260.000000000002,
-            17080.0,
-            23080.0,
-            35500.0,
-            54800.0,
-            78210.0,
+            48380.0,
+            42310.0,
+            47520.0,
+            51240.0,
+            59890.0,
+            56310.0,
+            60800.0,
+            64599.99999999999,
             null,
             null,
             null,
             null
           ],
           "rev_estimate_M": [
-            13700.0,
-            11900.0,
-            14930.0,
-            17450.0,
-            21660.0,
-            33950.0,
-            55710.0,
-            71350.0,
-            95590.0,
-            100190.0,
-            106880.0,
-            111940.0
+            47000.0,
+            41340.0,
+            44820.0,
+            49510.0,
+            58460.0,
+            55560.0,
+            60220.0,
+            63340.0,
+            75080.0,
+            68610.0,
+            74210.0,
+            78770.0
           ],
           "latest_idx": 7
         },
-        "latestReportDate": null,
+        "latestReportDate": "2026-10-22",
         "nextReportDate": null,
         "surpStale": true
       },
-      "shortFloat": 0.55,
-      "shortRatio": 1.83,
-      "marketCap_M": 816160,
-      "floatShares_M": 6860,
-      "perf1M": -6.85,
-      "perf3M": -35.53,
-      "perf6M": null,
-      "perfYTD": -30.16,
-      "perf12M": null,
+      "shortFloat": 2.55,
+      "shortRatio": 3.19,
+      "marketCap_M": 1842900,
+      "floatShares_M": 2210,
+      "perf1M": 13.81,
+      "perf3M": -0.58,
+      "perf6M": 17.63,
+      "perfYTD": 9.22,
+      "perf12M": 8.26,
       "prevOhlcv": null,
       "modelPred": {
         "version": "v12",
-        "gap": -0.27,
-        "predDay": -1.5,
+        "gap": -0.26,
+        "predDay": -0.1,
         "band": [
           -2.3,
           2.3
         ],
         "tier": "big",
-        "gapScan": -0.54,
+        "gapScan": -0.4,
         "lottery": false,
         "spike": [
-          0.4,
-          1.3,
-          3.7
+          0,
+          0.3,
+          2.7
         ],
-        "predHi": 1.0,
+        "predHi": 0.0,
         "predHiBand": [
-          0.1,
-          3.4
+          -0.3,
+          2.4
         ],
-        "predQuant": -1.5,
+        "predQuant": -0.1,
         "qual": {
           "adj": 0.0,
           "confidence": "medium",
           "reasoning": "當日消息對股價影響小,跟隨大盤與族群"
         },
-        "asOf": "09:36 開盤定格"
-      }
-    },
-    "USAR": {
-      "symbol": "USAR",
-      "name": "USA Rare Earth",
-      "type": "policy",
-      "earningsReaction": false,
-      "catalyst": "市場押注中國用稀土反制晶片出口管制法,週一漲 13% 後盤前再漲約 2%",
-      "newsDetail": "> **今日漲因:** 盤前再漲約 2%,延續週一 13% 的漲勢。市場押注中國會用稀土反制美國的晶片出口管制法。\n\n**背景:** 川普 12/27 表示會讓對中晶片出口管制法案成為法律,1/1 生效。中國商務部已警告會反制。路透 12/23 報導,北京考慮的選項最嚴重可到**全面禁止稀土出口**。\n\n**供應依賴:** 國際能源總署資料顯示,中國占 2024 年全球燒結永久磁鐵產量的 **94%**。\n\n**公司營運:** 第三季營收 **300 萬美元**,其中磁鐵只有 20 萬美元。財務長表示,業績下滑是因為中國出口限制造成原料短缺,所以全面禁令也可能影響自家磁鐵廠的原料。巴西 Serra Verde 礦 11 月開始銷售,每公斤售價約 97 美元。\n\n**接下來的日期:** 美中休戰延長到 2027/7/10,但中國公布的部分稀土管制暫停措施在 **1/10** 到期。\n\n**股價:** 週一收 6.90 美元左右,盤前約 7.04 美元,約 41% 流通股被放空。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=USAR"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/USAR"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-USAR/news/"
-        }
-      ],
-      "publishedAt": "2026-12-29T07:28:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "TIKR — USA Rare Earth 一週漲 33%",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-33-week-122830567.html",
-          "publishedAt": "2026-12-29T07:28:00-05:00"
-        }
-      ],
-      "seanAnalysis": {
-        "verdict": "WATCH",
-        "summary": "題材最熱但上週已來回翻兩次,守住 $6.4 才看,跌破 $6.2 退出",
-        "sourceDate": "2026-12-28"
-      },
-      "milanAnalysis": {
-        "score": 5,
-        "summary": "出口管制法確定生效,但中國的稀土反制還只是市場猜測",
-        "sourceDate": "2026-12-28"
-      },
-      "sessions": [
-        {
-          "last": 7.07,
-          "chgPct": 2.51,
-          "volume": 144947600,
-          "session": "headline",
-          "direction": "up",
-          "name": "USA Rare Earth",
-          "sessionDate": "2026-12-29",
-          "targetDate": "2026-12-29"
-        }
-      ],
-      "primarySession": "headline",
-      "primaryDirection": "up",
-      "last": 7.07,
-      "chgPct": 2.51,
-      "volume": 144947600,
-      "tv": {
-        "latestEPS": -0.44,
-        "consensusEPS": -0.1,
-        "priorYrEPS": -1.64,
-        "surpriseEPS_pct": -339.99999999999994,
-        "surpriseEPS_dollar": -0.33999999999999997,
-        "latestRev_M": 3.0,
-        "consensusRev_M": 12.86,
-        "priorYrRev_M": 0.0,
-        "surpriseRev_pct": -76.66,
-        "yrYrRev_pct": null,
-        "epsYoY_pct": 73.17073170731707,
-        "epsEst_next4": [
-          -0.2,
-          -0.19,
-          -0.19,
-          -0.18
-        ],
-        "revEst_next4": [
-          27.42,
-          49.95,
-          67.96,
-          101.97
-        ],
-        "yoyBlock": "+73.17% / N/M\n--------------------\n-5.26% / +1571.95%\n-58.33% / +776.32%\n-26.67% / +1067.70%\n+59.09% / +3299.00%",
-        "chart": {
-          "quarters": [
-            "Q4 '24",
-            "Q1 '25",
-            "Q2 '25",
-            "Q3 '25",
-            "Q4 '25",
-            "Q1 '26",
-            "Q2 '26",
-            "Q3 '26",
-            "Q4 '26",
-            "Q1 '27",
-            "Q2 '27",
-            "Q3 '27"
-          ],
-          "eps_reported": [
-            -0.15,
-            0.58,
-            -0.08,
-            -1.64,
-            -0.19,
-            -0.12,
-            -0.15,
-            -0.44,
-            null,
-            null,
-            null,
-            null
-          ],
-          "eps_estimate": [
-            null,
-            -0.04,
-            -0.1,
-            -0.1,
-            -0.2,
-            -0.13,
-            -0.11,
-            -0.1,
-            -0.2,
-            -0.19,
-            -0.19,
-            -0.18
-          ],
-          "rev_reported_M": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            1.64,
-            5.7,
-            5.82,
-            3.0,
-            null,
-            null,
-            null,
-            null
-          ],
-          "rev_estimate_M": [
-            null,
-            null,
-            0.0,
-            0.0,
-            0.0,
-            4.23,
-            8.04,
-            12.86,
-            27.42,
-            49.95,
-            67.96,
-            101.97
-          ],
-          "latest_idx": 7
-        },
-        "latestReportDate": "2026-11-12",
-        "nextReportDate": null,
-        "surpStale": true
-      },
-      "shortFloat": 40.99,
-      "shortRatio": 3.92,
-      "marketCap_M": 3130,
-      "floatShares_M": 247.12,
-      "perf1M": 7.58,
-      "perf3M": -48.43,
-      "perf6M": -63.66,
-      "perfYTD": -38.98,
-      "perf12M": -40.14,
-      "prevOhlcv": null,
-      "modelPred": {
-        "version": "v12",
-        "gap": 2.23,
-        "predDay": 1.5,
-        "band": [
-          -3.3,
-          3.4
-        ],
-        "tier": "mid",
-        "gapScan": 2.54,
-        "lottery": false,
-        "spike": [
-          2.9,
-          3.6,
-          7.1
-        ],
-        "predHi": 5.9,
-        "predHiBand": [
-          5.2,
-          9.5
-        ],
-        "asOf": "09:36 開盤定格"
-      }
-    },
-    "CRML": {
-      "symbol": "CRML",
-      "name": "Critical Metals",
-      "type": "policy",
-      "earningsReaction": false,
-      "catalyst": "稀土反制題材延續,週一漲 19% 後盤前再漲約 4%;沒有公司新消息",
-      "newsDetail": "> **今日漲因:** 盤前再漲約 4%,延續週一 19.4% 的漲勢。稀土反制題材升溫,今天沒有公司自己的新消息。\n\n**背景:** 川普 12/27 表示會讓對中晶片出口管制法案成為法律,1/1 生效。中國商務部已警告會反制。路透 12/23 報導,北京正在評估擴大稀土出口限制,最嚴重可到全面禁止。\n\n**公司概況:** Critical Metals 持有格陵蘭 Tanbreez 稀土礦,目前還沒有營收。市值約 8.8 億美元,約 23% 流通股被放空。\n\n**目前狀況:** 美中休戰已延長到 2027/7/10,中國還沒有宣布新的稀土出口禁令。部分稀土管制的暫停措施則在 1/10 到期,是下一個觀察日期。\n\n**股價:** 週一收 3.51 美元,成交約 1.07 億股,盤前約 3.65 美元。近一個月上漲約 22%,但近三個月仍跌約 51%,波動很大。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=CRML"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/CRML"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-CRML/news/"
-        }
-      ],
-      "publishedAt": "2026-12-29T07:28:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "TIKR — USA Rare Earth 一週漲 33%",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-33-week-122830567.html",
-          "publishedAt": "2026-12-29T07:28:00-05:00"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 3.66,
-          "chgPct": 4.27,
-          "volume": 107205700,
-          "session": "headline",
-          "direction": "up",
-          "name": "Critical Metals",
-          "sessionDate": "2026-12-29",
-          "targetDate": "2026-12-29"
-        }
-      ],
-      "primarySession": "headline",
-      "primaryDirection": "up",
-      "last": 3.66,
-      "chgPct": 4.27,
-      "volume": 107205700,
-      "tv": {
-        "latestEPS": -0.55,
-        "consensusEPS": -0.15,
-        "priorYrEPS": null,
-        "surpriseEPS_pct": -263.33,
-        "surpriseEPS_dollar": -0.4,
-        "latestRev_M": 0.0,
-        "consensusRev_M": 0.0,
-        "priorYrRev_M": null,
-        "surpriseRev_pct": null,
-        "yrYrRev_pct": null,
-        "epsYoY_pct": null,
-        "epsEst_next4": [
-          -0.14,
-          -0.14,
-          0.02,
-          1.32
-        ],
-        "revEst_next4": [
-          0.0,
-          0.0,
-          159.5,
-          54.7
-        ],
-        "yoyBlock": "N/M / N/M\n--------------------\nN/M / N/M\nN/M / N/M\n+111.11% / N/M\n+340.00% / N/M",
-        "chart": {
-          "quarters": [],
-          "eps_reported": [
-            -0.18,
-            -0.55,
-            null,
-            null,
-            null,
-            null
-          ],
-          "eps_estimate": [
-            -0.05,
-            -0.15,
-            -0.14,
-            -0.14,
-            0.02,
-            1.32
-          ],
-          "rev_reported_M": [
-            0.0,
-            0.0,
-            null,
-            null,
-            null,
-            null
-          ],
-          "rev_estimate_M": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            159.5,
-            54.7
-          ],
-          "latest_idx": 1
-        },
-        "latestReportDate": "2026-09-25",
-        "nextReportDate": null,
-        "surpStale": true
-      },
-      "shortFloat": 23.2,
-      "shortRatio": 2.75,
-      "marketCap_M": 1030,
-      "floatShares_M": 145.34,
-      "perf1M": 42.52,
-      "perf3M": -40.91,
-      "perf6M": -56.45,
-      "perfYTD": -38.18,
-      "perf12M": -37.92,
-      "prevOhlcv": null,
-      "modelPred": {
-        "version": "v12",
-        "gap": 4.27,
-        "predDay": 5.6,
-        "band": [
-          -6.1,
-          6.5
-        ],
-        "tier": "small",
-        "gapScan": 5.41,
-        "lottery": false,
-        "spike": [
-          3.2,
-          4.5,
-          11.1
-        ],
-        "predHi": 9.0,
-        "predHiBand": [
-          7.6,
-          15.8
-        ],
         "asOf": "09:36 開盤定格"
       }
     },
@@ -3004,13 +2820,13 @@
       },
       "shortFloat": 22.46,
       "shortRatio": 4.01,
-      "marketCap_M": 3670,
+      "marketCap_M": 3660,
       "floatShares_M": 336.41,
-      "perf1M": 20.31,
-      "perf3M": -31.89,
-      "perf6M": -42.61,
-      "perfYTD": -51.6,
-      "perf12M": -52.16,
+      "perf1M": 19.98,
+      "perf3M": -32.08,
+      "perf6M": -42.77,
+      "perfYTD": -51.74,
+      "perf12M": -52.3,
       "prevOhlcv": null,
       "modelPred": {
         "version": "v12",
@@ -3039,6 +2855,190 @@
           "confidence": "low",
           "reasoning": "驗收營收已含在財測內,走勢主要跟隨 IonQ"
         },
+        "asOf": "09:36 開盤定格"
+      }
+    },
+    "GEMI": {
+      "symbol": "GEMI",
+      "name": "Gemini Space Station",
+      "type": "news",
+      "earningsReaction": false,
+      "catalyst": "創辦人基金以每股 1.25 美元買進約 118 萬股;盤前漲約 9%",
+      "newsDetail": "> **今日漲因:** 盤前漲約 9%。創辦人 Winklevoss 兄弟的基金揭露以每股 1.25 美元買進約 118 萬股。\n\n**買進明細:** Winklevoss Capital Fund 週一盤後申報,以每股 **1.25 美元**買進 **1,183,462 股** A 類股,金額約 **148 萬美元**。交易在 12/23 談定,賣方是那斯達克公司,不是在公開市場買進,也不是公司發新股。\n\n**持股比例:** 基金現在持有約 833 萬股 A 類股。Winklevoss 兄弟與旗下公司合計控制約 **63.7%** 的股份,這個比例包含可轉換的股份。\n\n**與前次比較:** 基金在 5 月以每股 **14 美元**買進約 714 萬股,付出約 1,258 枚比特幣。這次的價格低了 91%。\n\n**股價:** 消息公布後,盤後一度漲約 12%。盤前報 1.46 美元左右,今年以來仍跌約 87%。目前約 35% 流通股被放空。\n\n**營運:** 第三季營收 4,090 萬美元,年減 19%。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=GEMI"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/GEMI"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-GEMI/news/"
+        }
+      ],
+      "publishedAt": "2026-12-28T17:57:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "Stocktwits — Winklevoss 加碼",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/winklevoss-twins-buy-more-gemini-045853455.html",
+          "publishedAt": "2026-12-28T23:58:00-05:00"
+        },
+        {
+          "label": "MT Newswires 更正稿",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/correction-gemini-space-station-apos-094017523.html",
+          "publishedAt": "2026-12-29T04:40:00-05:00"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 1.46,
+          "chgPct": 8.96,
+          "volume": 1850300,
+          "session": "headline",
+          "direction": "up",
+          "name": "Gemini Space Station",
+          "sessionDate": "2026-12-29",
+          "targetDate": "2026-12-29"
+        }
+      ],
+      "primarySession": "headline",
+      "primaryDirection": "up",
+      "last": 1.46,
+      "chgPct": 8.96,
+      "volume": 1850300,
+      "tv": {
+        "latestEPS": -0.46,
+        "consensusEPS": -0.58,
+        "priorYrEPS": -6.67,
+        "surpriseEPS_pct": 20.84,
+        "surpriseEPS_dollar": 0.11999999999999994,
+        "latestRev_M": 39.2,
+        "consensusRev_M": 44.38,
+        "priorYrRev_M": 49.77,
+        "surpriseRev_pct": -11.66,
+        "yrYrRev_pct": -21.237693389592124,
+        "epsYoY_pct": 93.10344827586206,
+        "epsEst_next4": [
+          -0.64,
+          -0.56,
+          -0.5,
+          -0.5
+        ],
+        "revEst_next4": [
+          41.2,
+          45.89,
+          47.19,
+          50.25
+        ],
+        "yoyBlock": "+93.10% / -21.24%\n--------------------\n+47.54% / -26.95%\n+39.78% / -5.54%\n+43.82% / +7.99%\n-8.70% / +28.19%",
+        "chart": {
+          "quarters": [
+            "Q2 '25",
+            "Q3 '25",
+            "Q4 '25",
+            "Q1 '26",
+            "Q2 '26",
+            "Q3 '26",
+            "Q4 '26",
+            "Q1 '27",
+            "Q2 '27",
+            "Q3 '27"
+          ],
+          "eps_reported": [
+            -3.46,
+            -6.67,
+            -1.22,
+            -0.93,
+            -0.89,
+            -0.46,
+            null,
+            null,
+            null,
+            null
+          ],
+          "eps_estimate": [
+            null,
+            -0.77,
+            -1.04,
+            -1.03,
+            -0.7,
+            -0.58,
+            -0.64,
+            -0.56,
+            -0.5,
+            -0.5
+          ],
+          "rev_reported_M": [
+            33.0,
+            49.77,
+            56.4,
+            48.58,
+            43.7,
+            39.2,
+            null,
+            null,
+            null,
+            null
+          ],
+          "rev_estimate_M": [
+            null,
+            46.79,
+            50.02,
+            47.93,
+            43.07,
+            44.38,
+            41.2,
+            45.89,
+            47.19,
+            50.25
+          ],
+          "latest_idx": 5
+        },
+        "latestReportDate": "2026-11-13",
+        "nextReportDate": null,
+        "surpStale": true
+      },
+      "shortFloat": 34.87,
+      "shortRatio": 6.32,
+      "marketCap_M": 204.4,
+      "floatShares_M": 44.63,
+      "perf1M": 12.23,
+      "perf3M": -69.77,
+      "perf6M": -65.94,
+      "perfYTD": -84.27,
+      "perf12M": -84.31,
+      "prevOhlcv": null,
+      "modelPred": {
+        "version": "v12",
+        "gap": 9.7,
+        "predDay": 7.9,
+        "band": [
+          -6.1,
+          6.5
+        ],
+        "tier": "small",
+        "gapScan": 13.11,
+        "lottery": false,
+        "spike": [
+          3.6,
+          4.9,
+          11.6
+        ],
+        "predHi": 15.1,
+        "predHiBand": [
+          13.6,
+          22.4
+        ],
+        "flags": [
+          "dtc_squeeze"
+        ],
+        "flag": "dtc_squeeze",
         "asOf": "09:36 開盤定格"
       }
     },
@@ -17724,7 +17724,7 @@
       },
       {
         "symbol": "CRML",
-        "chg": 4.27,
+        "chg": 4.31,
         "catalyst": "稀土反制題材延續,週一漲 19% 後盤前再漲約 4%;沒有公司新消息",
         "type": "policy"
       },
@@ -17805,16 +17805,16 @@
         "type": "news"
       },
       {
-        "symbol": "TSLA",
-        "chg": -0.17,
-        "catalyst": "美國監管機關把車門把手調查擴大到 370 萬輛,升級為工程分析",
-        "type": "news"
-      },
-      {
         "symbol": "SKHY",
         "chg": -0.17,
         "catalyst": "競爭對手長鑫存儲移出美國軍方企業名單,週一跌 2.4%,盤前小跌",
         "type": "policy"
+      },
+      {
+        "symbol": "TSLA",
+        "chg": -0.17,
+        "catalyst": "美國監管機關把車門把手調查擴大到 370 萬輛,升級為工程分析",
+        "type": "news"
       }
     ]
   }
