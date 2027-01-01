@@ -1,7 +1,7 @@
 {
   "date": "2027-01-04",
-  "scanTime": "21:11",
-  "scanTimestamp": "2027-01-01T21:11",
+  "scanTime": "22:10",
+  "scanTimestamp": "2027-01-01T22:10",
   "stocks": {
     "OCS": {
       "symbol": "OCS",
@@ -159,6 +159,67 @@
       "perf12M": -60.84,
       "prevOhlcv": null
     },
+    "WTF": {
+      "symbol": "WTF",
+      "name": "Waton Financial Ltd",
+      "type": "momentum",
+      "earningsReaction": false,
+      "catalyst": "盤後一度漲 4.5%,盤前轉為小跌約 1%;週三上漲 39%,查不到新的公司消息。",
+      "newsDetail": "> **今日走勢:** 盤後一度漲 4.5%,盤前轉為小跌約 1%;週三上漲 39%,查不到新的公司消息。\n\n**消息查證:** 查不到公司今天發布新公告,也沒有主流媒體說明原因。股本小、股價波動劇烈,報價可能快速反轉。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=WTF"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/WTF"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-WTF/news/"
+        }
+      ],
+      "publishedAt": "2026-12-31T08:21:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "Yahoo Finance 報價",
+          "url": "https://finance.yahoo.com/quote/WTF/",
+          "publishedAt": "2026-12-31T08:21:00-05:00"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 3.35,
+          "chgPct": 8.07,
+          "volume": 879352,
+          "session": "post",
+          "direction": "up",
+          "name": "Waton Financial Ltd",
+          "sessionDate": "2026-12-31",
+          "targetDate": "2027-01-04"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "up",
+      "last": 3.35,
+      "chgPct": 8.07,
+      "volume": 879352,
+      "tv": null,
+      "shortFloat": 2.32,
+      "shortRatio": 0.18,
+      "marketCap_M": 149.54,
+      "floatShares_M": 6.35,
+      "perf1M": 133.08,
+      "perf3M": 20.62,
+      "perf6M": 13.14,
+      "perfYTD": -6.06,
+      "perf12M": -6.06,
+      "prevOhlcv": null
+    },
     "JEM": {
       "symbol": "JEM",
       "name": "707 Cayman Holdings Ltd",
@@ -218,6 +279,122 @@
       "perf6M": -98.94,
       "perfYTD": -99.31,
       "perf12M": -99.31,
+      "prevOhlcv": null
+    },
+    "DFLI": {
+      "symbol": "DFLI",
+      "name": "Dragonfly Energy Hldgs Corp",
+      "type": "news",
+      "earningsReaction": false,
+      "catalyst": "盤前漲約 13%;週三已大漲 174% — 內華達州法院駁回網紅 Will Prowse 的撤案聲請,公司控告他不實批評電池的官司可以繼續。",
+      "newsDetail": "> **今日漲因:** 盤前漲約 13%;週三已大漲 174% — 內華達州法院駁回網紅 Will Prowse 的撤案聲請,公司控告他不實批評電池的官司可以繼續。\n\n**事件內容:** 法院在 12/28 的 42 頁裁定中認為,公司已提出初步證據,證明有機會勝訴,而且對方沒有證明自己的說法屬實。這只是程序上的勝利,**案件還沒有判決,也沒有賠償金額**。\n\n**要注意的事:** 公司市值在大漲前只有約 900 萬美元,流通股約 174 萬股,週三成交約 1.3 億股,屬於短線資金推動。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=DFLI"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/DFLI"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-DFLI/news/"
+        }
+      ],
+      "publishedAt": "2026-12-30T07:30:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "Dragonfly 新聞稿 — 法院裁定",
+          "url": "https://finance.yahoo.com/technology/articles/dragonfly-energy-prevails-key-court-123000245.html",
+          "publishedAt": "2026-12-30T07:30:00-05:00"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 4.69,
+          "chgPct": -8.93,
+          "volume": 846653,
+          "session": "post",
+          "direction": "down",
+          "name": "Dragonfly Energy Hldgs Corp",
+          "sessionDate": "2026-12-31",
+          "targetDate": "2027-01-04"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "down",
+      "last": 4.69,
+      "chgPct": -8.93,
+      "volume": 846653,
+      "tv": null,
+      "shortFloat": 10.05,
+      "shortRatio": 0.08,
+      "marketCap_M": 10.04,
+      "floatShares_M": 1.74,
+      "perf1M": 184.53,
+      "perf3M": -25.21,
+      "perf6M": -66.3,
+      "perfYTD": -79.03,
+      "perf12M": -79.03,
+      "prevOhlcv": null
+    },
+    "WNW": {
+      "symbol": "WNW",
+      "name": "Meiwu Technology Ltd",
+      "type": "?",
+      "earningsReaction": false,
+      "catalyst": "",
+      "newsDetail": null,
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=WNW"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/WNW"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-WNW/news/"
+        }
+      ],
+      "publishedAt": null,
+      "publishedTimezone": null,
+      "sources": null,
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 7.52,
+          "chgPct": 43.24,
+          "volume": 17881628,
+          "session": "post",
+          "direction": "up",
+          "name": "Meiwu Technology Ltd",
+          "sessionDate": "2026-12-31",
+          "targetDate": "2027-01-04"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "up",
+      "last": 7.52,
+      "chgPct": 43.24,
+      "volume": 17881628,
+      "tv": null,
+      "shortFloat": 1.28,
+      "shortRatio": 0.14,
+      "marketCap_M": 137.53,
+      "floatShares_M": 26.06,
+      "perf1M": 118.75,
+      "perf3M": 120.59,
+      "perf6M": 44.23,
+      "perfYTD": -96.22,
+      "perf12M": -96.22,
       "prevOhlcv": null
     },
     "APVO": {
@@ -364,238 +541,6 @@
       "perf6M": -93.71,
       "perfYTD": -97.02,
       "perf12M": -97.02,
-      "prevOhlcv": null
-    },
-    "WTF": {
-      "symbol": "WTF",
-      "name": "Waton Financial Ltd",
-      "type": "momentum",
-      "earningsReaction": false,
-      "catalyst": "盤後一度漲 4.5%,盤前轉為小跌約 1%;週三上漲 39%,查不到新的公司消息。",
-      "newsDetail": "> **今日走勢:** 盤後一度漲 4.5%,盤前轉為小跌約 1%;週三上漲 39%,查不到新的公司消息。\n\n**消息查證:** 查不到公司今天發布新公告,也沒有主流媒體說明原因。股本小、股價波動劇烈,報價可能快速反轉。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=WTF"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/WTF"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-WTF/news/"
-        }
-      ],
-      "publishedAt": "2026-12-31T08:21:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "Yahoo Finance 報價",
-          "url": "https://finance.yahoo.com/quote/WTF/",
-          "publishedAt": "2026-12-31T08:21:00-05:00"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 3.35,
-          "chgPct": 8.07,
-          "volume": 879352,
-          "session": "post",
-          "direction": "up",
-          "name": "Waton Financial Ltd",
-          "sessionDate": "2026-12-31",
-          "targetDate": "2027-01-04"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "up",
-      "last": 3.35,
-      "chgPct": 8.07,
-      "volume": 879352,
-      "tv": null,
-      "shortFloat": 2.32,
-      "shortRatio": 0.18,
-      "marketCap_M": 149.54,
-      "floatShares_M": 6.35,
-      "perf1M": 133.08,
-      "perf3M": 20.62,
-      "perf6M": 13.14,
-      "perfYTD": -6.06,
-      "perf12M": -6.06,
-      "prevOhlcv": null
-    },
-    "EHGO": {
-      "symbol": "EHGO",
-      "name": "Eshallgo International Inc",
-      "type": "?",
-      "earningsReaction": false,
-      "catalyst": "",
-      "newsDetail": "> **今日漲因:** 盤前漲約 20.1%。查不到今天的公司新聞,低流通量個股續漲。\n\n股價上週三由 1.44 美元漲到 2.81 美元,週四收 3.44 美元。流通股約 110 萬股(Finviz),容易急漲急跌。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=EHGO"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/EHGO"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-EHGO/news/"
-        }
-      ],
-      "publishedAt": "2026-12-24T16:00:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 2.85,
-          "chgPct": 26.67,
-          "volume": 463007,
-          "session": "post",
-          "direction": "up",
-          "name": "Eshallgo International Inc",
-          "sessionDate": "2026-12-31",
-          "targetDate": "2027-01-04"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "up",
-      "last": 2.85,
-      "chgPct": 26.67,
-      "volume": 463007,
-      "tv": null,
-      "shortFloat": 2.21,
-      "shortRatio": 0.01,
-      "marketCap_M": 2.66,
-      "floatShares_M": 1.1,
-      "perf1M": 55.17,
-      "perf3M": -33.79,
-      "perf6M": -78.37,
-      "perfYTD": -86.96,
-      "perf12M": -86.96,
-      "prevOhlcv": null
-    },
-    "WNW": {
-      "symbol": "WNW",
-      "name": "Meiwu Technology Ltd",
-      "type": "?",
-      "earningsReaction": false,
-      "catalyst": "",
-      "newsDetail": null,
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=WNW"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/WNW"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-WNW/news/"
-        }
-      ],
-      "publishedAt": null,
-      "publishedTimezone": null,
-      "sources": null,
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 7.52,
-          "chgPct": 43.24,
-          "volume": 17881628,
-          "session": "post",
-          "direction": "up",
-          "name": "Meiwu Technology Ltd",
-          "sessionDate": "2026-12-31",
-          "targetDate": "2027-01-04"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "up",
-      "last": 7.52,
-      "chgPct": 43.24,
-      "volume": 17881628,
-      "tv": null,
-      "shortFloat": 1.28,
-      "shortRatio": 0.14,
-      "marketCap_M": 137.53,
-      "floatShares_M": 26.06,
-      "perf1M": 118.75,
-      "perf3M": 120.59,
-      "perf6M": 44.23,
-      "perfYTD": -96.22,
-      "perf12M": -96.22,
-      "prevOhlcv": null
-    },
-    "DFLI": {
-      "symbol": "DFLI",
-      "name": "Dragonfly Energy Hldgs Corp",
-      "type": "news",
-      "earningsReaction": false,
-      "catalyst": "盤前漲約 13%;週三已大漲 174% — 內華達州法院駁回網紅 Will Prowse 的撤案聲請,公司控告他不實批評電池的官司可以繼續。",
-      "newsDetail": "> **今日漲因:** 盤前漲約 13%;週三已大漲 174% — 內華達州法院駁回網紅 Will Prowse 的撤案聲請,公司控告他不實批評電池的官司可以繼續。\n\n**事件內容:** 法院在 12/28 的 42 頁裁定中認為,公司已提出初步證據,證明有機會勝訴,而且對方沒有證明自己的說法屬實。這只是程序上的勝利,**案件還沒有判決,也沒有賠償金額**。\n\n**要注意的事:** 公司市值在大漲前只有約 900 萬美元,流通股約 174 萬股,週三成交約 1.3 億股,屬於短線資金推動。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=DFLI"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/DFLI"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-DFLI/news/"
-        }
-      ],
-      "publishedAt": "2026-12-30T07:30:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "Dragonfly 新聞稿 — 法院裁定",
-          "url": "https://finance.yahoo.com/technology/articles/dragonfly-energy-prevails-key-court-123000245.html",
-          "publishedAt": "2026-12-30T07:30:00-05:00"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 4.69,
-          "chgPct": -8.93,
-          "volume": 846653,
-          "session": "post",
-          "direction": "down",
-          "name": "Dragonfly Energy Hldgs Corp",
-          "sessionDate": "2026-12-31",
-          "targetDate": "2027-01-04"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "down",
-      "last": 4.69,
-      "chgPct": -8.93,
-      "volume": 846653,
-      "tv": null,
-      "shortFloat": 10.05,
-      "shortRatio": 0.08,
-      "marketCap_M": 10.04,
-      "floatShares_M": 1.74,
-      "perf1M": 184.53,
-      "perf3M": -25.21,
-      "perf6M": -66.3,
-      "perfYTD": -79.03,
-      "perf12M": -79.03,
       "prevOhlcv": null
     },
     "CHRW": {
@@ -761,6 +706,61 @@
       "perf6M": -20.87,
       "perfYTD": -6.55,
       "perf12M": -6.55,
+      "prevOhlcv": null
+    },
+    "EHGO": {
+      "symbol": "EHGO",
+      "name": "Eshallgo International Inc",
+      "type": "?",
+      "earningsReaction": false,
+      "catalyst": "",
+      "newsDetail": "> **今日漲因:** 盤前漲約 20.1%。查不到今天的公司新聞,低流通量個股續漲。\n\n股價上週三由 1.44 美元漲到 2.81 美元,週四收 3.44 美元。流通股約 110 萬股(Finviz),容易急漲急跌。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=EHGO"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/EHGO"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-EHGO/news/"
+        }
+      ],
+      "publishedAt": "2026-12-24T16:00:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 2.85,
+          "chgPct": 26.67,
+          "volume": 463007,
+          "session": "post",
+          "direction": "up",
+          "name": "Eshallgo International Inc",
+          "sessionDate": "2026-12-31",
+          "targetDate": "2027-01-04"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "up",
+      "last": 2.85,
+      "chgPct": 26.67,
+      "volume": 463007,
+      "tv": null,
+      "shortFloat": 2.21,
+      "shortRatio": 0.01,
+      "marketCap_M": 2.66,
+      "floatShares_M": 1.1,
+      "perf1M": 55.17,
+      "perf3M": -33.79,
+      "perf6M": -78.37,
+      "perfYTD": -86.96,
+      "perf12M": -86.96,
       "prevOhlcv": null
     },
     "VEEA": {
