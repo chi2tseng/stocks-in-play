@@ -630,6 +630,8 @@ def _build_data_for(td):
             'volume':           primary['volume'],
         }
     sess_syms = set(filtered_stocks.keys())   # stocks whose sessions route to this date (drives SCANX)
+    # 同一檔可能同時有今日盤前與昨日盤後兩列,分屬不同日包 → SCANX 要連漲跌幅一起比對(2027-01-01)
+    sess_keys = {(sym, x['chgPct']) for sym, v in filtered_stocks.items() for x in v['sessions']}
     if is_scan:
         # Picks made on the scan date may reference stocks whose session rows
         # routed to an older target date (e.g. a morning-after run: 7/1 pre rows
@@ -650,12 +652,12 @@ def _build_data_for(td):
                 'volume':           p_primary['volume'],
             }
     syms_set = set(filtered_stocks.keys())
-    f_gap_up_e = [e for e in gap_up_e if e['symbol'] in sess_syms]
-    f_gap_up_g = [e for e in gap_up_g if e['symbol'] in sess_syms]
-    f_gap_up_o = [e for e in gap_up_o if e['symbol'] in sess_syms]
-    f_gap_dn_e = [e for e in gap_dn_e if e['symbol'] in sess_syms]
-    f_gap_dn_g = [e for e in gap_dn_g if e['symbol'] in sess_syms]
-    f_gap_dn_o = [e for e in gap_dn_o if e['symbol'] in sess_syms]
+    f_gap_up_e = [e for e in gap_up_e if (e['symbol'], e['chg']) in sess_keys]
+    f_gap_up_g = [e for e in gap_up_g if (e['symbol'], e['chg']) in sess_keys]
+    f_gap_up_o = [e for e in gap_up_o if (e['symbol'], e['chg']) in sess_keys]
+    f_gap_dn_e = [e for e in gap_dn_e if (e['symbol'], e['chg']) in sess_keys]
+    f_gap_dn_g = [e for e in gap_dn_g if (e['symbol'], e['chg']) in sess_keys]
+    f_gap_dn_o = [e for e in gap_dn_o if (e['symbol'], e['chg']) in sess_keys]
     cp  = [p for p in claude_picks_clean if p['symbol'] in syms_set] if is_scan else []
     cdx = [p for p in codex_picks_clean  if p['symbol'] in syms_set] if is_scan else []
     gp  = [p for p in gemini_picks_clean if p['symbol'] in syms_set] if is_scan else []
@@ -709,6 +711,16 @@ def _keep_archived(new, old, td):
     for sym, o in (old.get('stocks') or {}).items():
         n = new['stocks'].get(sym)
         if not n:
+            continue
+        if o.get('archived') and td != _now.strftime('%Y-%m-%d'):
+            # 人工補件(2027-01-01):同一檔在兩個日包各有不同新聞,非當日重建一律沿用存檔
+            for k in ('catalyst', 'type', 'earningsReaction', 'newsDetail', 'newsLinks',
+                      'publishedAt', 'publishedTimezone', 'sources', 'tv', 'archived'):
+                n[k] = o.get(k)
+            for lst in new['scanx'].values():
+                for e in lst:
+                    if e['symbol'] == sym:
+                        e['catalyst'], e['type'] = o.get('catalyst'), o.get('type')
             continue
         if o.get('catalyst') and not n.get('catalyst'):
             for k in ('catalyst', 'type', 'earningsReaction'):
@@ -830,8 +842,8 @@ for td in sorted(target_dates_set):
                         new_data[_key] = old[_key]
             _keep_archived(new_data, old, td)
             _carry_scanx(new_data, old)
-        except Exception:
-            pass
+        except Exception as _e:
+            print(f'[!! ARCHIVE-MERGE !!] {td}: {_e!r}')
     # Skip writing empty stock files unless they're the scan date.
     if not new_data['stocks'] and td != DATE:
         continue
