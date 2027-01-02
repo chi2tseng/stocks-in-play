@@ -1,67 +1,72 @@
 {
   "date": "2027-01-04",
-  "scanTime": "22:10",
-  "scanTimestamp": "2027-01-01T22:10",
+  "scanTime": "21:09",
+  "scanTimestamp": "2027-01-02T21:09",
   "stocks": {
-    "OCS": {
-      "symbol": "OCS",
-      "name": "Oculis Holding Ag",
-      "type": "FDA",
+    "DFLI": {
+      "symbol": "DFLI",
+      "name": "Dragonfly Energy Hldgs Corp",
+      "type": "news",
       "earningsReaction": false,
-      "catalyst": "乾眼症新藥 Licaminlimab 臨床試驗未達主要與關鍵次要終點;盤後跌約 11%",
-      "newsDetail": "> **今日跌因:** 12/31 盤後跌約 **11.1%** 至 6.95 美元。乾眼症眼藥水 Licaminlimab 的 PREDICT-1 試驗失敗。\n\n**試驗結果:** 試驗在美國 14 個地點收了 **176 名**患者。用藥第 29 天,帶有特定基因型的患者,眼睛不適程度的改善沒有達到主要終點;全體患者的關鍵次要終點也沒有達標。安全性沒有問題,用藥組沒有出現嚴重不良事件。\n\n**公司下一步:** 資源全部轉往神經眼科與神經疾病,主力是 Privosegtor 的 PIONEER 計畫。視神經炎、急性多發性硬化症復發等重要進度,預計在 **2027 與 2028 年**公布。\n\n**資金:** 公司表示現金足夠支應到 2030 年。市值約 4.8 億美元(Finviz)。",
+      "catalyst": "收盤後公告再借 250 萬美元,優先股股息改以股票形式支付,顯示資金吃緊;盤後跌約 8.9%",
+      "newsDetail": "> **今日跌因:** 12/31 盤後跌約 **8.9%** 至 4.69 美元。公司收盤後公告再向原債權人借款,資金吃緊。\n\n**公告內容:** 新增 **250 萬美元**定期貸款,用於日常營運。到期日由 2027/10/7 延到 **2027/12/31**。最低現金部位要求是 12/31 為 75 萬美元,1/31 升到 400 萬美元,之後每月 500 萬美元。\n\n**優先股股息:** 2026 年第四季的 B 系列優先股股息不付現金,改在 1/4 以增發優先股的方式支付。\n\n**先前走勢:** 公司在對網紅 Will Prowse 的官司取得有利裁定,週三股價大漲 174%,週四再漲 28.8% 收 5.15 美元。",
       "newsLinks": [
         {
           "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=OCS"
+          "url": "https://finviz.com/quote.ashx?t=DFLI"
         },
         {
           "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/OCS"
+          "url": "https://finance.yahoo.com/quote/DFLI"
         },
         {
           "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-OCS/news/"
+          "url": "https://www.tradingview.com/symbols/NASDAQ-DFLI/news/"
         }
       ],
-      "publishedAt": "2026-12-31T16:05:00-05:00",
+      "publishedAt": "2026-12-31T16:30:00-05:00",
       "publishedTimezone": "ET",
       "sources": [
         {
-          "label": "GlobeNewswire(公司新聞稿)",
-          "url": "https://finance.yahoo.com/healthcare/articles/oculis-announces-topline-results-predict-210500541.html",
-          "publishedAt": "2026-12-31T16:05:00-05:00"
+          "label": "SecWatch:8-K 摘要",
+          "url": "https://secwatch.observer/filing/0001493152-26-059072",
+          "publishedAt": "2026-12-31T16:30:38-05:00"
+        },
+        {
+          "label": "SEC 8-K 原文",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001847986/000149315226059072/form8-k.htm",
+          "publishedAt": "2026-12-31T16:30:00-05:00"
         }
       ],
       "seanAnalysis": null,
       "milanAnalysis": null,
       "sessions": [
         {
-          "last": 6.95,
-          "chgPct": -11.13,
-          "volume": 210047,
+          "last": 4.69,
+          "chgPct": -8.93,
+          "volume": 846653,
           "session": "post",
           "direction": "down",
-          "name": "Oculis Holding Ag",
-          "sessionDate": "2026-12-31",
+          "name": "Dragonfly Energy Hldgs Corp",
+          "sessionDate": "2027-01-01",
           "targetDate": "2027-01-04"
         }
       ],
       "primarySession": "post",
       "primaryDirection": "down",
-      "last": 6.95,
-      "chgPct": -11.13,
-      "volume": 210047,
+      "last": 4.69,
+      "chgPct": -8.93,
+      "volume": 846653,
       "tv": null,
-      "shortFloat": 4.11,
-      "shortRatio": 3.83,
-      "marketCap_M": 482.74,
-      "floatShares_M": 40.87,
-      "perf1M": -4.98,
-      "perf3M": -10.73,
-      "perf6M": -44.62,
-      "perfYTD": -60.84,
-      "perf12M": -60.84,
+      "shortFloat": 10.05,
+      "shortRatio": 0.08,
+      "marketCap_M": 10.04,
+      "floatShares_M": 1.74,
+      "perf1M": 184.53,
+      "perf3M": -25.21,
+      "perf6M": -66.3,
+      "perfYTD": -79.03,
+      "perf12M": -79.03,
       "prevOhlcv": null,
       "archived": true
     },
@@ -99,7 +104,7 @@
           "session": "post",
           "direction": "up",
           "name": "Waton Financial Ltd",
-          "sessionDate": "2026-12-31",
+          "sessionDate": "2027-01-01",
           "targetDate": "2027-01-04"
         }
       ],
@@ -161,7 +166,7 @@
           "session": "post",
           "direction": "down",
           "name": "707 Cayman Holdings Ltd",
-          "sessionDate": "2026-12-31",
+          "sessionDate": "2027-01-01",
           "targetDate": "2027-01-04"
         }
       ],
@@ -183,132 +188,69 @@
       "prevOhlcv": null,
       "archived": true
     },
-    "DFLI": {
-      "symbol": "DFLI",
-      "name": "Dragonfly Energy Hldgs Corp",
-      "type": "news",
-      "earningsReaction": false,
-      "catalyst": "收盤後公告再借 250 萬美元,優先股股息改以股票形式支付,顯示資金吃緊;盤後跌約 8.9%",
-      "newsDetail": "> **今日跌因:** 12/31 盤後跌約 **8.9%** 至 4.69 美元。公司收盤後公告再向原債權人借款,資金吃緊。\n\n**公告內容:** 新增 **250 萬美元**定期貸款,用於日常營運。到期日由 2027/10/7 延到 **2027/12/31**。最低現金部位要求是 12/31 為 75 萬美元,1/31 升到 400 萬美元,之後每月 500 萬美元。\n\n**優先股股息:** 2026 年第四季的 B 系列優先股股息不付現金,改在 1/4 以增發優先股的方式支付。\n\n**先前走勢:** 公司在對網紅 Will Prowse 的官司取得有利裁定,週三股價大漲 174%,週四再漲 28.8% 收 5.15 美元。",
+    "EHGO": {
+      "symbol": "EHGO",
+      "name": "Eshallgo International Inc",
+      "type": "earnings",
+      "earningsReaction": true,
+      "catalyst": "公布半年報:淨損縮小 45% 至 416 萬美元,但營收小減、能否持續經營仍有重大疑慮;盤後漲約 27%",
+      "newsDetail": "> **今日漲因:** 12/31 盤後漲約 **27%** 至 2.85 美元。公司收盤後公布 4 至 9 月半年報,淨損大幅縮小。週四正常盤才大跌 **33.2%** 收 2.25 美元。\n\n**半年報數字:** 營收 **767 萬美元**,年減 1.5%。毛利 107 萬美元,年減 20.5%,毛利率由 17.3% 降到 **14.0%**。淨損 **416 萬美元**,比去年同期的 758 萬美元少 45%,主要是股票薪酬費用減少。\n\n**警訊:** 公司表示,連續虧損讓未來一年能否持續經營出現**重大疑慮**。上半年營運用掉約 164 萬美元現金。\n\n市值只有約 270 萬美元(Finviz),股價容易大起大落。",
       "newsLinks": [
         {
           "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=DFLI"
+          "url": "https://finviz.com/quote.ashx?t=EHGO"
         },
         {
           "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/DFLI"
+          "url": "https://finance.yahoo.com/quote/EHGO"
         },
         {
           "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-DFLI/news/"
+          "url": "https://www.tradingview.com/symbols/NASDAQ-EHGO/news/"
         }
       ],
-      "publishedAt": "2026-12-31T16:30:00-05:00",
+      "publishedAt": "2026-12-31T16:40:00-05:00",
       "publishedTimezone": "ET",
       "sources": [
         {
-          "label": "SecWatch:8-K 摘要",
-          "url": "https://secwatch.observer/filing/0001493152-26-059072",
-          "publishedAt": "2026-12-31T16:30:38-05:00"
+          "label": "SEC 6-K 附件:半年報說明",
+          "url": "https://www.sec.gov/Archives/edgar/data/1879754/000118518526006340/ehgoex99-1.htm",
+          "publishedAt": "2026-12-31T16:40:00-05:00"
         },
         {
-          "label": "SEC 8-K 原文",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001847986/000149315226059072/form8-k.htm",
-          "publishedAt": "2026-12-31T16:30:00-05:00"
+          "label": "TipRanks:半年報摘要",
+          "url": "https://www.tipranks.com/news/company-announcements/eshallgo-international-reports-7670749-revenue-and-20-5-gross-profit-decline-for-six-months-ended-september-30-2026"
         }
       ],
       "seanAnalysis": null,
       "milanAnalysis": null,
       "sessions": [
         {
-          "last": 4.69,
-          "chgPct": -8.93,
-          "volume": 846653,
-          "session": "post",
-          "direction": "down",
-          "name": "Dragonfly Energy Hldgs Corp",
-          "sessionDate": "2026-12-31",
-          "targetDate": "2027-01-04"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "down",
-      "last": 4.69,
-      "chgPct": -8.93,
-      "volume": 846653,
-      "tv": null,
-      "shortFloat": 10.05,
-      "shortRatio": 0.08,
-      "marketCap_M": 10.04,
-      "floatShares_M": 1.74,
-      "perf1M": 184.53,
-      "perf3M": -25.21,
-      "perf6M": -66.3,
-      "perfYTD": -79.03,
-      "perf12M": -79.03,
-      "prevOhlcv": null,
-      "archived": true
-    },
-    "WNW": {
-      "symbol": "WNW",
-      "name": "Meiwu Technology Ltd",
-      "type": "momentum",
-      "earningsReaction": false,
-      "catalyst": "查無公司消息,投機買盤推動;週四收盤已漲約 7.6 倍,盤後再漲約 43%",
-      "newsDetail": "> **今日漲因:** 12/31 盤後再漲約 **43%** 至 7.52 美元,查無公司消息。週四正常盤由 0.61 美元漲到 **5.25 美元**,漲幅約 **763%**。\n\n**外界解讀:** TipRanks 找不到能解釋漲勢的公司新聞,認為可能是投機買盤炒作。\n\n**成交與規模:** 週四成交約 **8,282 萬股**,是流通股約 2,606 萬股(Finviz)的三倍多。以收盤價計算,市值約 1.38 億美元。這類沒有消息的暴漲很容易快速回吐。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=WNW"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/WNW"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-WNW/news/"
-        }
-      ],
-      "publishedAt": "2026-12-31T11:07:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "TipRanks:WNW 為何大漲",
-          "url": "https://www.tipranks.com/news/why-is-penny-stock-meiwu-technology-wnw-up-472-today",
-          "publishedAt": "2026-12-31T11:07:00-05:00"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 7.52,
-          "chgPct": 43.24,
-          "volume": 17881628,
+          "last": 2.85,
+          "chgPct": 26.67,
+          "volume": 463007,
           "session": "post",
           "direction": "up",
-          "name": "Meiwu Technology Ltd",
-          "sessionDate": "2026-12-31",
+          "name": "Eshallgo International Inc",
+          "sessionDate": "2027-01-01",
           "targetDate": "2027-01-04"
         }
       ],
       "primarySession": "post",
       "primaryDirection": "up",
-      "last": 7.52,
-      "chgPct": 43.24,
-      "volume": 17881628,
+      "last": 2.85,
+      "chgPct": 26.67,
+      "volume": 463007,
       "tv": null,
-      "shortFloat": 1.28,
-      "shortRatio": 0.14,
-      "marketCap_M": 137.53,
-      "floatShares_M": 26.06,
-      "perf1M": 118.75,
-      "perf3M": 120.59,
-      "perf6M": 44.23,
-      "perfYTD": -96.22,
-      "perf12M": -96.22,
+      "shortFloat": 2.21,
+      "shortRatio": 0.01,
+      "marketCap_M": 2.66,
+      "floatShares_M": 1.1,
+      "perf1M": 55.17,
+      "perf3M": -33.79,
+      "perf6M": -78.37,
+      "perfYTD": -86.96,
+      "perf12M": -86.96,
       "prevOhlcv": null,
       "archived": true
     },
@@ -352,7 +294,7 @@
           "session": "post",
           "direction": "up",
           "name": "Aptevo Therapeutics Inc",
-          "sessionDate": "2026-12-31",
+          "sessionDate": "2027-01-01",
           "targetDate": "2027-01-04"
         }
       ],
@@ -419,7 +361,7 @@
           "session": "post",
           "direction": "down",
           "name": "C.H. Robinson Ww",
-          "sessionDate": "2026-12-31",
+          "sessionDate": "2027-01-01",
           "targetDate": "2027-01-04"
         }
       ],
@@ -438,72 +380,6 @@
       "perf6M": -20.87,
       "perfYTD": -6.55,
       "perf12M": -6.55,
-      "prevOhlcv": null,
-      "archived": true
-    },
-    "EHGO": {
-      "symbol": "EHGO",
-      "name": "Eshallgo International Inc",
-      "type": "earnings",
-      "earningsReaction": true,
-      "catalyst": "公布半年報:淨損縮小 45% 至 416 萬美元,但營收小減、能否持續經營仍有重大疑慮;盤後漲約 27%",
-      "newsDetail": "> **今日漲因:** 12/31 盤後漲約 **27%** 至 2.85 美元。公司收盤後公布 4 至 9 月半年報,淨損大幅縮小。週四正常盤才大跌 **33.2%** 收 2.25 美元。\n\n**半年報數字:** 營收 **767 萬美元**,年減 1.5%。毛利 107 萬美元,年減 20.5%,毛利率由 17.3% 降到 **14.0%**。淨損 **416 萬美元**,比去年同期的 758 萬美元少 45%,主要是股票薪酬費用減少。\n\n**警訊:** 公司表示,連續虧損讓未來一年能否持續經營出現**重大疑慮**。上半年營運用掉約 164 萬美元現金。\n\n市值只有約 270 萬美元(Finviz),股價容易大起大落。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=EHGO"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/EHGO"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-EHGO/news/"
-        }
-      ],
-      "publishedAt": "2026-12-31T16:40:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "SEC 6-K 附件:半年報說明",
-          "url": "https://www.sec.gov/Archives/edgar/data/1879754/000118518526006340/ehgoex99-1.htm",
-          "publishedAt": "2026-12-31T16:40:00-05:00"
-        },
-        {
-          "label": "TipRanks:半年報摘要",
-          "url": "https://www.tipranks.com/news/company-announcements/eshallgo-international-reports-7670749-revenue-and-20-5-gross-profit-decline-for-six-months-ended-september-30-2026"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 2.85,
-          "chgPct": 26.67,
-          "volume": 463007,
-          "session": "post",
-          "direction": "up",
-          "name": "Eshallgo International Inc",
-          "sessionDate": "2026-12-31",
-          "targetDate": "2027-01-04"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "up",
-      "last": 2.85,
-      "chgPct": 26.67,
-      "volume": 463007,
-      "tv": null,
-      "shortFloat": 2.21,
-      "shortRatio": 0.01,
-      "marketCap_M": 2.66,
-      "floatShares_M": 1.1,
-      "perf1M": 55.17,
-      "perf3M": -33.79,
-      "perf6M": -78.37,
-      "perfYTD": -86.96,
-      "perf12M": -86.96,
       "prevOhlcv": null,
       "archived": true
     },
@@ -547,7 +423,7 @@
           "session": "post",
           "direction": "down",
           "name": "Veea Inc",
-          "sessionDate": "2026-12-31",
+          "sessionDate": "2027-01-01",
           "targetDate": "2027-01-04"
         }
       ],
@@ -566,6 +442,130 @@
       "perf6M": -53.36,
       "perfYTD": -83.45,
       "perf12M": -83.45,
+      "prevOhlcv": null,
+      "archived": true
+    },
+    "WNW": {
+      "symbol": "WNW",
+      "name": "Meiwu Technology Ltd",
+      "type": "momentum",
+      "earningsReaction": false,
+      "catalyst": "查無公司消息,投機買盤推動;週四收盤已漲約 7.6 倍,盤後再漲約 43%",
+      "newsDetail": "> **今日漲因:** 12/31 盤後再漲約 **43%** 至 7.52 美元,查無公司消息。週四正常盤由 0.61 美元漲到 **5.25 美元**,漲幅約 **763%**。\n\n**外界解讀:** TipRanks 找不到能解釋漲勢的公司新聞,認為可能是投機買盤炒作。\n\n**成交與規模:** 週四成交約 **8,282 萬股**,是流通股約 2,606 萬股(Finviz)的三倍多。以收盤價計算,市值約 1.38 億美元。這類沒有消息的暴漲很容易快速回吐。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=WNW"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/WNW"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-WNW/news/"
+        }
+      ],
+      "publishedAt": "2026-12-31T11:07:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "TipRanks:WNW 為何大漲",
+          "url": "https://www.tipranks.com/news/why-is-penny-stock-meiwu-technology-wnw-up-472-today",
+          "publishedAt": "2026-12-31T11:07:00-05:00"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 7.52,
+          "chgPct": 43.24,
+          "volume": 17881628,
+          "session": "post",
+          "direction": "up",
+          "name": "Meiwu Technology Ltd",
+          "sessionDate": "2027-01-01",
+          "targetDate": "2027-01-04"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "up",
+      "last": 7.52,
+      "chgPct": 43.24,
+      "volume": 17881628,
+      "tv": null,
+      "shortFloat": 1.28,
+      "shortRatio": 0.14,
+      "marketCap_M": 137.53,
+      "floatShares_M": 26.06,
+      "perf1M": 118.75,
+      "perf3M": 120.59,
+      "perf6M": 44.23,
+      "perfYTD": -96.22,
+      "perf12M": -96.22,
+      "prevOhlcv": null,
+      "archived": true
+    },
+    "OCS": {
+      "symbol": "OCS",
+      "name": "Oculis Holding Ag",
+      "type": "FDA",
+      "earningsReaction": false,
+      "catalyst": "乾眼症新藥 Licaminlimab 臨床試驗未達主要與關鍵次要終點;盤後跌約 11%",
+      "newsDetail": "> **今日跌因:** 12/31 盤後跌約 **11.1%** 至 6.95 美元。乾眼症眼藥水 Licaminlimab 的 PREDICT-1 試驗失敗。\n\n**試驗結果:** 試驗在美國 14 個地點收了 **176 名**患者。用藥第 29 天,帶有特定基因型的患者,眼睛不適程度的改善沒有達到主要終點;全體患者的關鍵次要終點也沒有達標。安全性沒有問題,用藥組沒有出現嚴重不良事件。\n\n**公司下一步:** 資源全部轉往神經眼科與神經疾病,主力是 Privosegtor 的 PIONEER 計畫。視神經炎、急性多發性硬化症復發等重要進度,預計在 **2027 與 2028 年**公布。\n\n**資金:** 公司表示現金足夠支應到 2030 年。市值約 4.8 億美元(Finviz)。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=OCS"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/OCS"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-OCS/news/"
+        }
+      ],
+      "publishedAt": "2026-12-31T16:05:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "GlobeNewswire(公司新聞稿)",
+          "url": "https://finance.yahoo.com/healthcare/articles/oculis-announces-topline-results-predict-210500541.html",
+          "publishedAt": "2026-12-31T16:05:00-05:00"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 6.95,
+          "chgPct": -11.13,
+          "volume": 210047,
+          "session": "post",
+          "direction": "down",
+          "name": "Oculis Holding Ag",
+          "sessionDate": "2027-01-01",
+          "targetDate": "2027-01-04"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "down",
+      "last": 6.95,
+      "chgPct": -11.13,
+      "volume": 210047,
+      "tv": null,
+      "shortFloat": 4.11,
+      "shortRatio": 3.83,
+      "marketCap_M": 482.74,
+      "floatShares_M": 40.87,
+      "perf1M": -4.98,
+      "perf3M": -10.73,
+      "perf6M": -44.62,
+      "perfYTD": -60.84,
+      "perf12M": -60.84,
       "prevOhlcv": null,
       "archived": true
     }
