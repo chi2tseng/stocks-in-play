@@ -260,6 +260,15 @@ def parse_file(path):
         },
     }
 
+# 2027-01-02: TradingView 逐步改版,新版頁面解析不出季度表 → 沿用上次成功的那一列,別把它從 tv-summary 洗掉。
+# (沿用列的 NextReportDate 不變,財報後 TV-STALE 閘門仍會提醒。)
+_prev = {}
+try:
+    with open(os.path.join(DIR, 'tv-summary.json'), encoding='utf-8') as f:
+        _prev = {r['Ticker']: r for r in json.load(f)}
+except Exception:
+    pass
+
 results = []
 for fn in sorted(os.listdir(DIR)):
     if not fn.endswith('-earnings-fq.md'): continue
@@ -270,7 +279,13 @@ for fn in sorted(os.listdir(DIR)):
     if r:
         results.append(r)
     else:
-        print(f'FAIL: {fn}')
+        _old = _prev.get(fn.replace('-earnings-fq.md', ''))
+        if _old:    # 頁面上的最新一季 EPS 對不上 → 舊列已過期,寧可留白
+            _m = re.search(r'the company reported (\S+) USD', BIDI_RE.sub('', open(path, encoding='utf-8').read()))
+            _eps = parse_num(_m.group(1)) if _m else None
+            if _eps is not None and (_old['LatestEPS'] is None or abs(_eps - _old['LatestEPS']) > 0.011): _old = None
+        if _old: results.append(_old)
+        print(f'FAIL: {fn}' + (' (kept previous row)' if _old else ''))
 
 print(f'Parsed {len(results)} tickers')
 

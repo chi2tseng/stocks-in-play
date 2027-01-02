@@ -642,6 +642,8 @@ def _build_data_for(td):
             if psym in filtered_stocks or psym not in stocks:
                 continue
             s = stocks[psym]
+            if min((x.get('targetDate') or DATE) for x in s['sessions']) > td:
+                continue    # 只剩下個交易日的列 → 沿用存檔,別把別日報價混進今日包(2027-01-02)
             p_primary = max(s['sessions'], key=lambda c: abs(c['chgPct']))
             filtered_stocks[psym] = {
                 **s,
@@ -715,7 +717,8 @@ def _keep_archived(new, old, td):
         if o.get('archived') and td != _now.strftime('%Y-%m-%d'):
             # 人工補件(2027-01-01):同一檔在兩個日包各有不同新聞,非當日重建一律沿用存檔
             for k in ('catalyst', 'type', 'earningsReaction', 'newsDetail', 'newsLinks',
-                      'publishedAt', 'publishedTimezone', 'sources', 'tv', 'archived'):
+                      'publishedAt', 'publishedTimezone', 'sources', 'tv', 'archived',
+                      'seanAnalysis', 'milanAnalysis'):
                 n[k] = o.get(k)
             for lst in new['scanx'].values():
                 for e in lst:
@@ -741,7 +744,8 @@ for td in sorted(target_dates_set):
     if os.path.exists(out_path):
         try:
             with open(out_path, encoding='utf-8') as f:
-                old = json.load(f)
+                _old_raw = f.read()
+            old = json.loads(_old_raw)
             if td != DATE:
                 # Older dates: preserve picks/rawGappers/scanx committed by a previous
                 # scan — a later scan only refreshes stocks/sessions for those days.
@@ -840,7 +844,9 @@ for td in sorted(target_dates_set):
                 for _key in ('rawGappers', 'rawGappersFilter'):
                     if not new_data.get(_key) and old.get(_key):
                         new_data[_key] = old[_key]
-            _keep_archived(new_data, old, td)
+            # union 會把 old 的 stock 物件直接放進 new_data,上面的新聞刷新等於連 old 一起改掉
+            # → 保護規則要用未被動過的存檔副本(2027-01-02)
+            _keep_archived(new_data, json.loads(_old_raw), td)
             _carry_scanx(new_data, old)
         except Exception as _e:
             print(f'[!! ARCHIVE-MERGE !!] {td}: {_e!r}')

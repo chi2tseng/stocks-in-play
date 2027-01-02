@@ -47,12 +47,12 @@
   "XOM": {
     "Type": "macro",
     "EarningsReaction": false,
-    "Catalyst": "盤前漲約 2% — 紐約時報報導川普考慮再次打擊伊朗,油價大漲約 6%,帶動石油股。"
+    "Catalyst": "美以元旦空襲伊朗,伊朗禁止油輪在波斯灣靠港,布蘭特原油可能重回 100 美元;盤後價尚未反映"
   },
   "CVX": {
     "Type": "macro",
     "EarningsReaction": false,
-    "Catalyst": "盤前漲約 1.6% — 紐約時報報導川普考慮再次打擊伊朗,油價大漲約 6%,帶動石油股。"
+    "Catalyst": "美以元旦空襲伊朗推升油價,布蘭特原油可能重回 100 美元;盤後價尚未反映"
   },
   "COP": {
     "Type": "macro",
@@ -62,17 +62,17 @@
   "OXY": {
     "Type": "macro",
     "EarningsReaction": false,
-    "Catalyst": "盤前漲約 2.3% — 紐約時報報導川普考慮再次打擊伊朗,油價大漲約 6%,帶動石油股。"
+    "Catalyst": "美以元旦空襲伊朗推升油價,布蘭特原油可能重回 100 美元;盤後價尚未反映"
   },
   "DAL": {
     "Type": "macro",
     "EarningsReaction": false,
-    "Catalyst": "盤前跌約 2.1% — 油價因伊朗局勢大漲約 6%,燃油成本壓力升高,航空股走弱。"
+    "Catalyst": "油價因美以空襲伊朗大漲,燃油成本壓力升高;中東多國關閉領空;盤後價尚未反映"
   },
   "UAL": {
     "Type": "macro",
     "EarningsReaction": false,
-    "Catalyst": "盤前跌約 2.7% — 油價因伊朗局勢大漲約 6%,燃油成本壓力升高,航空股走弱。"
+    "Catalyst": "油價因美以空襲伊朗大漲,燃油成本壓力升高;中東多國關閉領空;盤後價尚未反映"
   },
   "RBRK": {
     "Type": "news",
@@ -102,7 +102,7 @@
   "COIN": {
     "Type": "macro",
     "EarningsReaction": false,
-    "Catalyst": "盤前漲約 3.6% — 比特幣重回 51,000 美元附近,帶動交易所與加密貨幣概念股。"
+    "Catalyst": "美以空襲伊朗後加密貨幣下跌,比特幣一度跌 2.9% 至 46,409 美元;盤後價尚未反映"
   },
   "BMNR": {
     "Type": "macro",
@@ -155,14 +155,14 @@
     "Catalyst": "盤前再跌約 2% — 記憶體漲價速度放慢、中國競爭與出口管制三個疑慮同時壓抑,股價可能連跌第九天。"
   },
   "NVDA": {
-    "Type": "news",
+    "Type": "policy",
     "EarningsReaction": false,
-    "Catalyst": "盤前跌約 1.5% — 晶片出口管制法即將生效,加上油價與升息疑慮,晶片股在年底最後一天續跌。"
+    "Catalyst": "美國限制中國取得先進晶片的法案 1/2 成為法律,北京揚言反制;盤後價尚未反映"
   },
   "AMD": {
-    "Type": "news",
+    "Type": "policy",
     "EarningsReaction": false,
-    "Catalyst": "盤前跌約 1.7% — 晶片出口管制法即將生效,加上油價與升息疑慮,晶片股在年底最後一天續跌。"
+    "Catalyst": "美國限制中國取得先進晶片的法案 1/2 成為法律,路透點名超微銷售可能受影響;盤後價尚未反映"
   },
   "AVGO": {
     "Type": "news",
@@ -170,9 +170,9 @@
     "Catalyst": "盤前跌約 1.4% — 晶片出口管制法即將生效,加上油價與升息疑慮,晶片股在年底最後一天續跌。"
   },
   "ASML": {
-    "Type": "news",
+    "Type": "policy",
     "EarningsReaction": false,
-    "Catalyst": "盤前跌約 0.2% — 美國出口管制法即將生效,可能限制對中國出口曝光機;SK 海力士的大單則提供支撐。"
+    "Catalyst": "美國新法 1/2 成為法律,將收緊盟友對中國出口晶片設備的限制,細則待商務部訂定;盤後價尚未反映"
   },
   "GOOGL": {
     "Type": "news",
@@ -262,7 +262,7 @@
   "FRO": {
     "Type": "macro",
     "EarningsReaction": false,
-    "Catalyst": "盤前漲約 2.6% — 市場擔心美國再次打擊伊朗,荷莫茲海峽航運風險升高,油輪股上漲。"
+    "Catalyst": "伊朗揚言攻擊波斯灣內船隻並禁止油輪靠港,航運風險與運費可能升高;盤後價尚未反映"
   },
   "INSW": {
     "Type": "macro",
@@ -368,5 +368,30 @@
     "Type": "news",
     "EarningsReaction": false,
     "Catalyst": "執行長表示會優先投入資安、即使拖慢模型開發,加上 1/5 起大批股票解除禁售;全日跌 5.7%"
+  },
+  "LNG": {
+    "Type": "macro",
+    "EarningsReaction": false,
+    "Catalyst": "卡達暫停兩大能源港作業並要求船隻離開,全球液化天然氣供應受衝擊;盤後價尚未反映"
+  },
+  "CCL": {
+    "Type": "macro",
+    "EarningsReaction": false,
+    "Catalyst": "油價因美以空襲伊朗大漲,郵輪燃油成本壓力升高;盤後價尚未反映"
+  },
+  "XPEV": {
+    "Type": "news",
+    "EarningsReaction": false,
+    "Catalyst": "12 月交車 60,252 輛創新高、年增 61%,第四季 170,530 輛符合公司預測;盤後價尚未反映"
+  },
+  "NIO": {
+    "Type": "news",
+    "EarningsReaction": false,
+    "Catalyst": "第四季交車 104,150 輛,略高於公司預測上限;但 12 月年減約 26%;盤後價尚未反映"
+  },
+  "LI": {
+    "Type": "news",
+    "EarningsReaction": false,
+    "Catalyst": "12 月交車 41,553 輛,年減 6%;第四季 115,828 輛,高於公司預測上限;盤後價尚未反映"
   }
 }

@@ -196,6 +196,22 @@ def main():
                 print(f'  [{done}/{len(tasks)}] ok={len(out)} fail={len(fail)}')
 
     out_path = DIR / 'dashboard' / 'candles.json'
+    # 2027-01-02: 聯集合併,不再整檔覆寫 — 原本每次重建只留「這次」的名單,近兩日日包的走勢圖會消失
+    # (12/26、1/1、1/2 各發生一次)。保留近 10 個日包仍在用的名字;同一天以新抓的為準。
+    try:
+        old = json.loads(out_path.read_text(encoding='utf-8'))
+        keep = set()
+        for f in sorted((DIR / 'dashboard' / 'data').glob('20*.json'))[-10:]:
+            keep |= set(json.loads(f.read_text(encoding='utf-8')).get('stocks') or {})
+        for sym, bars in old.items():
+            if sym in out:
+                m = {b['date']: b for b in bars}
+                m.update({b['date']: b for b in out[sym]})
+                out[sym] = [m[k] for k in sorted(m)]
+            elif sym in keep:
+                out[sym] = bars
+    except Exception as e:
+        print(f'[!! CANDLES-MERGE !!] {type(e).__name__}: {e}')
     out_path.write_text(json.dumps(out, separators=(',', ':')), encoding='utf-8')
     sz = out_path.stat().st_size
     bar_total = sum(len(b) for b in out.values())
