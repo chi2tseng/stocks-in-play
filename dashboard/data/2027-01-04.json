@@ -1,8 +1,451 @@
 {
   "date": "2027-01-04",
-  "scanTime": "21:09",
-  "scanTimestamp": "2027-01-02T21:09",
+  "scanTime": "22:07",
+  "scanTimestamp": "2027-01-02T22:07",
   "stocks": {
+    "JEM": {
+      "symbol": "JEM",
+      "name": "707 Cayman Holdings Ltd",
+      "type": "momentum",
+      "earningsReaction": false,
+      "catalyst": "週四收盤大漲 74% 後回吐,查無公司消息;盤後跌約 9.1%",
+      "newsDetail": "> **今日跌因:** 12/31 盤後跌約 **9.1%** 至 5.30 美元,屬於大漲後回吐,查無公司消息。\n\n**週四走勢:** 開盤 4.76 美元,盤中最高 7.49 美元,收 5.83 美元,漲 **73.5%**,成交約 1,852 萬股。\n\n**背景:** 公司 12/29 才完成 **20 股併 1 股**,目的是保住那斯達克上市資格。流通股只剩約 54 萬股,少量買賣就能造成大幅波動。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=JEM"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/JEM"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-JEM/news/"
+        }
+      ],
+      "publishedAt": "2026-12-31T16:18:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "Quiver Quantitative:JEM 走勢分析",
+          "url": "https://www.quiverquant.com/news/JEM+stock+jumps+as+reverse+split+and+speculative+trading+appear+to+drive+rebound",
+          "publishedAt": "2026-12-31T16:18:22-05:00"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 5.3,
+          "chgPct": -9.09,
+          "volume": 837602,
+          "session": "post",
+          "direction": "down",
+          "name": "707 Cayman Holdings Ltd",
+          "sessionDate": "2027-01-01",
+          "targetDate": "2027-01-04"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "down",
+      "last": 5.3,
+      "chgPct": -9.09,
+      "volume": 837602,
+      "tv": null,
+      "shortFloat": null,
+      "shortRatio": 0.14,
+      "marketCap_M": null,
+      "floatShares_M": null,
+      "perf1M": -97.92,
+      "perf3M": -91.7,
+      "perf6M": -98.94,
+      "perfYTD": -99.31,
+      "perf12M": -99.31,
+      "prevOhlcv": null,
+      "archived": true
+    },
+    "OCS": {
+      "symbol": "OCS",
+      "name": "Oculis Holding Ag",
+      "type": "FDA",
+      "earningsReaction": false,
+      "catalyst": "乾眼症新藥 Licaminlimab 臨床試驗未達主要與關鍵次要終點;盤後跌約 11%",
+      "newsDetail": "> **今日跌因:** 12/31 盤後跌約 **11.1%** 至 6.95 美元。乾眼症眼藥水 Licaminlimab 的 PREDICT-1 試驗失敗。\n\n**試驗結果:** 試驗在美國 14 個地點收了 **176 名**患者。用藥第 29 天,帶有特定基因型的患者,眼睛不適程度的改善沒有達到主要終點;全體患者的關鍵次要終點也沒有達標。安全性沒有問題,用藥組沒有出現嚴重不良事件。\n\n**公司下一步:** 資源全部轉往神經眼科與神經疾病,主力是 Privosegtor 的 PIONEER 計畫。視神經炎、急性多發性硬化症復發等重要進度,預計在 **2027 與 2028 年**公布。\n\n**資金:** 公司表示現金足夠支應到 2030 年。市值約 4.8 億美元(Finviz)。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=OCS"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/OCS"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-OCS/news/"
+        }
+      ],
+      "publishedAt": "2026-12-31T16:05:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "GlobeNewswire(公司新聞稿)",
+          "url": "https://finance.yahoo.com/healthcare/articles/oculis-announces-topline-results-predict-210500541.html",
+          "publishedAt": "2026-12-31T16:05:00-05:00"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 6.95,
+          "chgPct": -11.13,
+          "volume": 210047,
+          "session": "post",
+          "direction": "down",
+          "name": "Oculis Holding Ag",
+          "sessionDate": "2027-01-01",
+          "targetDate": "2027-01-04"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "down",
+      "last": 6.95,
+      "chgPct": -11.13,
+      "volume": 210047,
+      "tv": null,
+      "shortFloat": 4.11,
+      "shortRatio": 3.83,
+      "marketCap_M": 482.74,
+      "floatShares_M": 40.87,
+      "perf1M": -4.98,
+      "perf3M": -10.73,
+      "perf6M": -44.62,
+      "perfYTD": -60.84,
+      "perf12M": -60.84,
+      "prevOhlcv": null,
+      "archived": true
+    },
+    "WNW": {
+      "symbol": "WNW",
+      "name": "Meiwu Technology Ltd",
+      "type": "momentum",
+      "earningsReaction": false,
+      "catalyst": "查無公司消息,投機買盤推動;週四收盤已漲約 7.6 倍,盤後再漲約 43%",
+      "newsDetail": "> **今日漲因:** 12/31 盤後再漲約 **43%** 至 7.52 美元,查無公司消息。週四正常盤由 0.61 美元漲到 **5.25 美元**,漲幅約 **763%**。\n\n**外界解讀:** TipRanks 找不到能解釋漲勢的公司新聞,認為可能是投機買盤炒作。\n\n**成交與規模:** 週四成交約 **8,282 萬股**,是流通股約 2,606 萬股(Finviz)的三倍多。以收盤價計算,市值約 1.38 億美元。這類沒有消息的暴漲很容易快速回吐。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=WNW"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/WNW"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-WNW/news/"
+        }
+      ],
+      "publishedAt": "2026-12-31T11:07:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "TipRanks:WNW 為何大漲",
+          "url": "https://www.tipranks.com/news/why-is-penny-stock-meiwu-technology-wnw-up-472-today",
+          "publishedAt": "2026-12-31T11:07:00-05:00"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 7.52,
+          "chgPct": 43.24,
+          "volume": 17881628,
+          "session": "post",
+          "direction": "up",
+          "name": "Meiwu Technology Ltd",
+          "sessionDate": "2027-01-01",
+          "targetDate": "2027-01-04"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "up",
+      "last": 7.52,
+      "chgPct": 43.24,
+      "volume": 17881628,
+      "tv": null,
+      "shortFloat": 1.28,
+      "shortRatio": 0.14,
+      "marketCap_M": 137.53,
+      "floatShares_M": 26.06,
+      "perf1M": 118.75,
+      "perf3M": 120.59,
+      "perf6M": 44.23,
+      "perfYTD": -96.22,
+      "perf12M": -96.22,
+      "prevOhlcv": null,
+      "archived": true
+    },
+    "APVO": {
+      "symbol": "APVO",
+      "name": "Aptevo Therapeutics Inc",
+      "type": "momentum",
+      "earningsReaction": false,
+      "catalyst": "查無公司消息,反向分割後流通股極少;週四收盤漲 81%,盤後再漲約 7.8%",
+      "newsDetail": "> **今日漲因:** 12/31 盤後再漲約 **7.8%** 至 2.73 美元,查無公司消息。週四正常盤漲 **81.4%** 收 2.53 美元,盤中最高 4.40 美元。\n\n**為什麼波動大:** 公司 12/21 起以 **9 股併 1 股**後的價格交易,流通在外股數只剩約 **55 萬股**。週四成交約 3,718 萬股。\n\n**增資風險:** 公司 12/28 送件,準備發行普通股、預付認股權證與一般認股權證籌資。以目前的股數計算,發行後原股東持股可能被大幅稀釋。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=APVO"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/APVO"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-APVO/news/"
+        }
+      ],
+      "publishedAt": "2026-12-31T12:33:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "Quiver Quantitative:APVO 大漲分析",
+          "url": "https://www.quiverquant.com/news/Aptevo+Therapeutics+Jumps+109%25+as+Traders+Swarm+Low-Float+Biotech+After+Reverse+Split",
+          "publishedAt": "2026-12-31T12:33:32-05:00"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 2.73,
+          "chgPct": 7.77,
+          "volume": 1611865,
+          "session": "post",
+          "direction": "up",
+          "name": "Aptevo Therapeutics Inc",
+          "sessionDate": "2027-01-01",
+          "targetDate": "2027-01-04"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "up",
+      "last": 2.73,
+      "chgPct": 7.77,
+      "volume": 1611865,
+      "tv": null,
+      "shortFloat": null,
+      "shortRatio": 0.47,
+      "marketCap_M": 1.4,
+      "floatShares_M": null,
+      "perf1M": -21.26,
+      "perf3M": -84.03,
+      "perf6M": -93.71,
+      "perfYTD": -97.02,
+      "perf12M": -97.02,
+      "prevOhlcv": null,
+      "archived": true
+    },
+    "EHGO": {
+      "symbol": "EHGO",
+      "name": "Eshallgo International Inc",
+      "type": "earnings",
+      "earningsReaction": true,
+      "catalyst": "公布半年報:淨損縮小 45% 至 416 萬美元,但營收小減、能否持續經營仍有重大疑慮;盤後漲約 27%",
+      "newsDetail": "> **今日漲因:** 12/31 盤後漲約 **27%** 至 2.85 美元。公司收盤後公布 4 至 9 月半年報,淨損大幅縮小。週四正常盤才大跌 **33.2%** 收 2.25 美元。\n\n**半年報數字:** 營收 **767 萬美元**,年減 1.5%。毛利 107 萬美元,年減 20.5%,毛利率由 17.3% 降到 **14.0%**。淨損 **416 萬美元**,比去年同期的 758 萬美元少 45%,主要是股票薪酬費用減少。\n\n**警訊:** 公司表示,連續虧損讓未來一年能否持續經營出現**重大疑慮**。上半年營運用掉約 164 萬美元現金。\n\n市值只有約 270 萬美元(Finviz),股價容易大起大落。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=EHGO"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/EHGO"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-EHGO/news/"
+        }
+      ],
+      "publishedAt": "2026-12-31T16:40:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "SEC 6-K 附件:半年報說明",
+          "url": "https://www.sec.gov/Archives/edgar/data/1879754/000118518526006340/ehgoex99-1.htm",
+          "publishedAt": "2026-12-31T16:40:00-05:00"
+        },
+        {
+          "label": "TipRanks:半年報摘要",
+          "url": "https://www.tipranks.com/news/company-announcements/eshallgo-international-reports-7670749-revenue-and-20-5-gross-profit-decline-for-six-months-ended-september-30-2026"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 2.85,
+          "chgPct": 26.67,
+          "volume": 463007,
+          "session": "post",
+          "direction": "up",
+          "name": "Eshallgo International Inc",
+          "sessionDate": "2027-01-01",
+          "targetDate": "2027-01-04"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "up",
+      "last": 2.85,
+      "chgPct": 26.67,
+      "volume": 463007,
+      "tv": null,
+      "shortFloat": 2.21,
+      "shortRatio": 0.01,
+      "marketCap_M": 2.66,
+      "floatShares_M": 1.1,
+      "perf1M": 55.17,
+      "perf3M": -33.79,
+      "perf6M": -78.37,
+      "perfYTD": -86.96,
+      "perf12M": -86.96,
+      "prevOhlcv": null,
+      "archived": true
+    },
+    "VEEA": {
+      "symbol": "VEEA",
+      "name": "Veea Inc",
+      "type": "momentum",
+      "earningsReaction": false,
+      "catalyst": "併購消息的漲幅全部吐回,查無新利空;週四收盤跌 7%,盤後再跌約 7.6%",
+      "newsDetail": "> **今日跌因:** 12/31 盤後再跌約 **7.6%** 至 1.95 美元,查無新的利空消息。\n\n**利多出盡:** 公司週三(12/30)收盤後宣布完成與再生醫學公司 NovaGen Longevity 的換股合併,週四開盤跳高 28% 到 2.91 美元,之後一路走低,收 **2.11 美元**、跌 7.0%。成交約 1,666 萬股。\n\n市值約 860 萬美元(Finviz),屬於波動很大的微型股。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=VEEA"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/VEEA"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-VEEA/news/"
+        }
+      ],
+      "publishedAt": "2026-12-31T06:18:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "MT Newswires:完成 NovaGen 交易",
+          "url": "https://finance.yahoo.com/healthcare/articles/veea-completes-novagen-longevity-deal-111824927.html",
+          "publishedAt": "2026-12-31T06:18:00-05:00"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 1.95,
+          "chgPct": -7.58,
+          "volume": 269242,
+          "session": "post",
+          "direction": "down",
+          "name": "Veea Inc",
+          "sessionDate": "2027-01-01",
+          "targetDate": "2027-01-04"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "down",
+      "last": 1.95,
+      "chgPct": -7.58,
+      "volume": 269242,
+      "tv": null,
+      "shortFloat": 4.09,
+      "shortRatio": 0.02,
+      "marketCap_M": 8.59,
+      "floatShares_M": 2.56,
+      "perf1M": -62.88,
+      "perf3M": -39.19,
+      "perf6M": -53.36,
+      "perfYTD": -83.45,
+      "perf12M": -83.45,
+      "prevOhlcv": null,
+      "archived": true
+    },
+    "CHRW": {
+      "symbol": "CHRW",
+      "name": "C.H. Robinson Ww",
+      "type": "news",
+      "earningsReaction": false,
+      "catalyst": "盤後回吐約 4.2%,查無新利空;白天才因 2027 年保費增幅低於預期上漲 3.3%",
+      "newsDetail": "> **今日跌因:** 12/31 盤後跌約 **4.2%** 至 143.90 美元,查無新的利空消息。盤後成交約 10.7 萬股,價格參考性有限。\n\n**白天的消息是正面的:** 公司宣布 2027 年責任保險費只增加約 **1,500 萬美元**,股價收盤漲 3.3% 至 150.23 美元。美銀原本預估會增加 3,000 萬至 4,000 萬美元。\n\n**還沒解決的問題:** 7 月的車禍官司判賠超過 **7 億美元**。陪審團把公司認定為肇事司機的雇主,公司否認,如果其他案件跟進,貨運仲介業的訴訟風險會提高。",
+      "newsLinks": [
+        {
+          "label": "Finviz",
+          "url": "https://finviz.com/quote.ashx?t=CHRW"
+        },
+        {
+          "label": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/CHRW"
+        },
+        {
+          "label": "TradingView News",
+          "url": "https://www.tradingview.com/symbols/NASDAQ-CHRW/news/"
+        }
+      ],
+      "publishedAt": "2026-12-31T16:21:00-05:00",
+      "publishedTimezone": "ET",
+      "sources": [
+        {
+          "label": "Business Wire(公司新聞稿)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/c-h-robinson-provides-2027-140000077.html",
+          "publishedAt": "2026-12-31T09:00:00-05:00"
+        },
+        {
+          "label": "FreightWaves(Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/c-h-robinson-2027-insurance-212123974.html",
+          "publishedAt": "2026-12-31T16:21:00-05:00"
+        }
+      ],
+      "seanAnalysis": null,
+      "milanAnalysis": null,
+      "sessions": [
+        {
+          "last": 143.9,
+          "chgPct": -4.21,
+          "volume": 107047,
+          "session": "post",
+          "direction": "down",
+          "name": "C.H. Robinson Ww",
+          "sessionDate": "2027-01-01",
+          "targetDate": "2027-01-04"
+        }
+      ],
+      "primarySession": "post",
+      "primaryDirection": "down",
+      "last": 143.9,
+      "chgPct": -4.21,
+      "volume": 107047,
+      "tv": null,
+      "shortFloat": 7.14,
+      "shortRatio": 4.06,
+      "marketCap_M": 17430,
+      "floatShares_M": 115.39,
+      "perf1M": 3.27,
+      "perf3M": -1.9,
+      "perf6M": -20.87,
+      "perfYTD": -6.55,
+      "perf12M": -6.55,
+      "prevOhlcv": null,
+      "archived": true
+    },
     "DFLI": {
       "symbol": "DFLI",
       "name": "Dragonfly Energy Hldgs Corp",
@@ -123,449 +566,6 @@
       "perf6M": 13.14,
       "perfYTD": -6.06,
       "perf12M": -6.06,
-      "prevOhlcv": null,
-      "archived": true
-    },
-    "JEM": {
-      "symbol": "JEM",
-      "name": "707 Cayman Holdings Ltd",
-      "type": "momentum",
-      "earningsReaction": false,
-      "catalyst": "週四收盤大漲 74% 後回吐,查無公司消息;盤後跌約 9.1%",
-      "newsDetail": "> **今日跌因:** 12/31 盤後跌約 **9.1%** 至 5.30 美元,屬於大漲後回吐,查無公司消息。\n\n**週四走勢:** 開盤 4.76 美元,盤中最高 7.49 美元,收 5.83 美元,漲 **73.5%**,成交約 1,852 萬股。\n\n**背景:** 公司 12/29 才完成 **20 股併 1 股**,目的是保住那斯達克上市資格。流通股只剩約 54 萬股,少量買賣就能造成大幅波動。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=JEM"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/JEM"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-JEM/news/"
-        }
-      ],
-      "publishedAt": "2026-12-31T16:18:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "Quiver Quantitative:JEM 走勢分析",
-          "url": "https://www.quiverquant.com/news/JEM+stock+jumps+as+reverse+split+and+speculative+trading+appear+to+drive+rebound",
-          "publishedAt": "2026-12-31T16:18:22-05:00"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 5.3,
-          "chgPct": -9.09,
-          "volume": 837602,
-          "session": "post",
-          "direction": "down",
-          "name": "707 Cayman Holdings Ltd",
-          "sessionDate": "2027-01-01",
-          "targetDate": "2027-01-04"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "down",
-      "last": 5.3,
-      "chgPct": -9.09,
-      "volume": 837602,
-      "tv": null,
-      "shortFloat": null,
-      "shortRatio": 0.14,
-      "marketCap_M": null,
-      "floatShares_M": null,
-      "perf1M": -97.92,
-      "perf3M": -91.7,
-      "perf6M": -98.94,
-      "perfYTD": -99.31,
-      "perf12M": -99.31,
-      "prevOhlcv": null,
-      "archived": true
-    },
-    "EHGO": {
-      "symbol": "EHGO",
-      "name": "Eshallgo International Inc",
-      "type": "earnings",
-      "earningsReaction": true,
-      "catalyst": "公布半年報:淨損縮小 45% 至 416 萬美元,但營收小減、能否持續經營仍有重大疑慮;盤後漲約 27%",
-      "newsDetail": "> **今日漲因:** 12/31 盤後漲約 **27%** 至 2.85 美元。公司收盤後公布 4 至 9 月半年報,淨損大幅縮小。週四正常盤才大跌 **33.2%** 收 2.25 美元。\n\n**半年報數字:** 營收 **767 萬美元**,年減 1.5%。毛利 107 萬美元,年減 20.5%,毛利率由 17.3% 降到 **14.0%**。淨損 **416 萬美元**,比去年同期的 758 萬美元少 45%,主要是股票薪酬費用減少。\n\n**警訊:** 公司表示,連續虧損讓未來一年能否持續經營出現**重大疑慮**。上半年營運用掉約 164 萬美元現金。\n\n市值只有約 270 萬美元(Finviz),股價容易大起大落。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=EHGO"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/EHGO"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-EHGO/news/"
-        }
-      ],
-      "publishedAt": "2026-12-31T16:40:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "SEC 6-K 附件:半年報說明",
-          "url": "https://www.sec.gov/Archives/edgar/data/1879754/000118518526006340/ehgoex99-1.htm",
-          "publishedAt": "2026-12-31T16:40:00-05:00"
-        },
-        {
-          "label": "TipRanks:半年報摘要",
-          "url": "https://www.tipranks.com/news/company-announcements/eshallgo-international-reports-7670749-revenue-and-20-5-gross-profit-decline-for-six-months-ended-september-30-2026"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 2.85,
-          "chgPct": 26.67,
-          "volume": 463007,
-          "session": "post",
-          "direction": "up",
-          "name": "Eshallgo International Inc",
-          "sessionDate": "2027-01-01",
-          "targetDate": "2027-01-04"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "up",
-      "last": 2.85,
-      "chgPct": 26.67,
-      "volume": 463007,
-      "tv": null,
-      "shortFloat": 2.21,
-      "shortRatio": 0.01,
-      "marketCap_M": 2.66,
-      "floatShares_M": 1.1,
-      "perf1M": 55.17,
-      "perf3M": -33.79,
-      "perf6M": -78.37,
-      "perfYTD": -86.96,
-      "perf12M": -86.96,
-      "prevOhlcv": null,
-      "archived": true
-    },
-    "APVO": {
-      "symbol": "APVO",
-      "name": "Aptevo Therapeutics Inc",
-      "type": "momentum",
-      "earningsReaction": false,
-      "catalyst": "查無公司消息,反向分割後流通股極少;週四收盤漲 81%,盤後再漲約 7.8%",
-      "newsDetail": "> **今日漲因:** 12/31 盤後再漲約 **7.8%** 至 2.73 美元,查無公司消息。週四正常盤漲 **81.4%** 收 2.53 美元,盤中最高 4.40 美元。\n\n**為什麼波動大:** 公司 12/21 起以 **9 股併 1 股**後的價格交易,流通在外股數只剩約 **55 萬股**。週四成交約 3,718 萬股。\n\n**增資風險:** 公司 12/28 送件,準備發行普通股、預付認股權證與一般認股權證籌資。以目前的股數計算,發行後原股東持股可能被大幅稀釋。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=APVO"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/APVO"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-APVO/news/"
-        }
-      ],
-      "publishedAt": "2026-12-31T12:33:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "Quiver Quantitative:APVO 大漲分析",
-          "url": "https://www.quiverquant.com/news/Aptevo+Therapeutics+Jumps+109%25+as+Traders+Swarm+Low-Float+Biotech+After+Reverse+Split",
-          "publishedAt": "2026-12-31T12:33:32-05:00"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 2.73,
-          "chgPct": 7.77,
-          "volume": 1611865,
-          "session": "post",
-          "direction": "up",
-          "name": "Aptevo Therapeutics Inc",
-          "sessionDate": "2027-01-01",
-          "targetDate": "2027-01-04"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "up",
-      "last": 2.73,
-      "chgPct": 7.77,
-      "volume": 1611865,
-      "tv": null,
-      "shortFloat": null,
-      "shortRatio": 0.47,
-      "marketCap_M": 1.4,
-      "floatShares_M": null,
-      "perf1M": -21.26,
-      "perf3M": -84.03,
-      "perf6M": -93.71,
-      "perfYTD": -97.02,
-      "perf12M": -97.02,
-      "prevOhlcv": null,
-      "archived": true
-    },
-    "CHRW": {
-      "symbol": "CHRW",
-      "name": "C.H. Robinson Ww",
-      "type": "news",
-      "earningsReaction": false,
-      "catalyst": "盤後回吐約 4.2%,查無新利空;白天才因 2027 年保費增幅低於預期上漲 3.3%",
-      "newsDetail": "> **今日跌因:** 12/31 盤後跌約 **4.2%** 至 143.90 美元,查無新的利空消息。盤後成交約 10.7 萬股,價格參考性有限。\n\n**白天的消息是正面的:** 公司宣布 2027 年責任保險費只增加約 **1,500 萬美元**,股價收盤漲 3.3% 至 150.23 美元。美銀原本預估會增加 3,000 萬至 4,000 萬美元。\n\n**還沒解決的問題:** 7 月的車禍官司判賠超過 **7 億美元**。陪審團把公司認定為肇事司機的雇主,公司否認,如果其他案件跟進,貨運仲介業的訴訟風險會提高。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=CHRW"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/CHRW"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-CHRW/news/"
-        }
-      ],
-      "publishedAt": "2026-12-31T16:21:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "Business Wire(公司新聞稿)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/c-h-robinson-provides-2027-140000077.html",
-          "publishedAt": "2026-12-31T09:00:00-05:00"
-        },
-        {
-          "label": "FreightWaves(Yahoo Finance)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/c-h-robinson-2027-insurance-212123974.html",
-          "publishedAt": "2026-12-31T16:21:00-05:00"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 143.9,
-          "chgPct": -4.21,
-          "volume": 107047,
-          "session": "post",
-          "direction": "down",
-          "name": "C.H. Robinson Ww",
-          "sessionDate": "2027-01-01",
-          "targetDate": "2027-01-04"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "down",
-      "last": 143.9,
-      "chgPct": -4.21,
-      "volume": 107047,
-      "tv": null,
-      "shortFloat": 7.14,
-      "shortRatio": 4.06,
-      "marketCap_M": 17430,
-      "floatShares_M": 115.39,
-      "perf1M": 3.27,
-      "perf3M": -1.9,
-      "perf6M": -20.87,
-      "perfYTD": -6.55,
-      "perf12M": -6.55,
-      "prevOhlcv": null,
-      "archived": true
-    },
-    "VEEA": {
-      "symbol": "VEEA",
-      "name": "Veea Inc",
-      "type": "momentum",
-      "earningsReaction": false,
-      "catalyst": "併購消息的漲幅全部吐回,查無新利空;週四收盤跌 7%,盤後再跌約 7.6%",
-      "newsDetail": "> **今日跌因:** 12/31 盤後再跌約 **7.6%** 至 1.95 美元,查無新的利空消息。\n\n**利多出盡:** 公司週三(12/30)收盤後宣布完成與再生醫學公司 NovaGen Longevity 的換股合併,週四開盤跳高 28% 到 2.91 美元,之後一路走低,收 **2.11 美元**、跌 7.0%。成交約 1,666 萬股。\n\n市值約 860 萬美元(Finviz),屬於波動很大的微型股。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=VEEA"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/VEEA"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-VEEA/news/"
-        }
-      ],
-      "publishedAt": "2026-12-31T06:18:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "MT Newswires:完成 NovaGen 交易",
-          "url": "https://finance.yahoo.com/healthcare/articles/veea-completes-novagen-longevity-deal-111824927.html",
-          "publishedAt": "2026-12-31T06:18:00-05:00"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 1.95,
-          "chgPct": -7.58,
-          "volume": 269242,
-          "session": "post",
-          "direction": "down",
-          "name": "Veea Inc",
-          "sessionDate": "2027-01-01",
-          "targetDate": "2027-01-04"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "down",
-      "last": 1.95,
-      "chgPct": -7.58,
-      "volume": 269242,
-      "tv": null,
-      "shortFloat": 4.09,
-      "shortRatio": 0.02,
-      "marketCap_M": 8.59,
-      "floatShares_M": 2.56,
-      "perf1M": -62.88,
-      "perf3M": -39.19,
-      "perf6M": -53.36,
-      "perfYTD": -83.45,
-      "perf12M": -83.45,
-      "prevOhlcv": null,
-      "archived": true
-    },
-    "WNW": {
-      "symbol": "WNW",
-      "name": "Meiwu Technology Ltd",
-      "type": "momentum",
-      "earningsReaction": false,
-      "catalyst": "查無公司消息,投機買盤推動;週四收盤已漲約 7.6 倍,盤後再漲約 43%",
-      "newsDetail": "> **今日漲因:** 12/31 盤後再漲約 **43%** 至 7.52 美元,查無公司消息。週四正常盤由 0.61 美元漲到 **5.25 美元**,漲幅約 **763%**。\n\n**外界解讀:** TipRanks 找不到能解釋漲勢的公司新聞,認為可能是投機買盤炒作。\n\n**成交與規模:** 週四成交約 **8,282 萬股**,是流通股約 2,606 萬股(Finviz)的三倍多。以收盤價計算,市值約 1.38 億美元。這類沒有消息的暴漲很容易快速回吐。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=WNW"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/WNW"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-WNW/news/"
-        }
-      ],
-      "publishedAt": "2026-12-31T11:07:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "TipRanks:WNW 為何大漲",
-          "url": "https://www.tipranks.com/news/why-is-penny-stock-meiwu-technology-wnw-up-472-today",
-          "publishedAt": "2026-12-31T11:07:00-05:00"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 7.52,
-          "chgPct": 43.24,
-          "volume": 17881628,
-          "session": "post",
-          "direction": "up",
-          "name": "Meiwu Technology Ltd",
-          "sessionDate": "2027-01-01",
-          "targetDate": "2027-01-04"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "up",
-      "last": 7.52,
-      "chgPct": 43.24,
-      "volume": 17881628,
-      "tv": null,
-      "shortFloat": 1.28,
-      "shortRatio": 0.14,
-      "marketCap_M": 137.53,
-      "floatShares_M": 26.06,
-      "perf1M": 118.75,
-      "perf3M": 120.59,
-      "perf6M": 44.23,
-      "perfYTD": -96.22,
-      "perf12M": -96.22,
-      "prevOhlcv": null,
-      "archived": true
-    },
-    "OCS": {
-      "symbol": "OCS",
-      "name": "Oculis Holding Ag",
-      "type": "FDA",
-      "earningsReaction": false,
-      "catalyst": "乾眼症新藥 Licaminlimab 臨床試驗未達主要與關鍵次要終點;盤後跌約 11%",
-      "newsDetail": "> **今日跌因:** 12/31 盤後跌約 **11.1%** 至 6.95 美元。乾眼症眼藥水 Licaminlimab 的 PREDICT-1 試驗失敗。\n\n**試驗結果:** 試驗在美國 14 個地點收了 **176 名**患者。用藥第 29 天,帶有特定基因型的患者,眼睛不適程度的改善沒有達到主要終點;全體患者的關鍵次要終點也沒有達標。安全性沒有問題,用藥組沒有出現嚴重不良事件。\n\n**公司下一步:** 資源全部轉往神經眼科與神經疾病,主力是 Privosegtor 的 PIONEER 計畫。視神經炎、急性多發性硬化症復發等重要進度,預計在 **2027 與 2028 年**公布。\n\n**資金:** 公司表示現金足夠支應到 2030 年。市值約 4.8 億美元(Finviz)。",
-      "newsLinks": [
-        {
-          "label": "Finviz",
-          "url": "https://finviz.com/quote.ashx?t=OCS"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/OCS"
-        },
-        {
-          "label": "TradingView News",
-          "url": "https://www.tradingview.com/symbols/NASDAQ-OCS/news/"
-        }
-      ],
-      "publishedAt": "2026-12-31T16:05:00-05:00",
-      "publishedTimezone": "ET",
-      "sources": [
-        {
-          "label": "GlobeNewswire(公司新聞稿)",
-          "url": "https://finance.yahoo.com/healthcare/articles/oculis-announces-topline-results-predict-210500541.html",
-          "publishedAt": "2026-12-31T16:05:00-05:00"
-        }
-      ],
-      "seanAnalysis": null,
-      "milanAnalysis": null,
-      "sessions": [
-        {
-          "last": 6.95,
-          "chgPct": -11.13,
-          "volume": 210047,
-          "session": "post",
-          "direction": "down",
-          "name": "Oculis Holding Ag",
-          "sessionDate": "2027-01-01",
-          "targetDate": "2027-01-04"
-        }
-      ],
-      "primarySession": "post",
-      "primaryDirection": "down",
-      "last": 6.95,
-      "chgPct": -11.13,
-      "volume": 210047,
-      "tv": null,
-      "shortFloat": 4.11,
-      "shortRatio": 3.83,
-      "marketCap_M": 482.74,
-      "floatShares_M": 40.87,
-      "perf1M": -4.98,
-      "perf3M": -10.73,
-      "perf6M": -44.62,
-      "perfYTD": -60.84,
-      "perf12M": -60.84,
       "prevOhlcv": null,
       "archived": true
     }
